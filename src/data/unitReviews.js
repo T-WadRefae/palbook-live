@@ -1,0 +1,15 @@
+// Printable unit reviews (مراجعة الوحدة) — one PDF per unit, shown under the
+// unit's lessons, after the last one. Built from /worksheets/unit_reviews/ with
+// worksheets/build_unit_reviews.py and served from /public/worksheets/unit-reviews.
+// To publish a new unit's review: build + export it, then add the unit number here.
+const REVIEW_UNITS = {
+  9: [1, 2, 3, 4, 5, 6],
+};
+
+export const getUnitReview = (grade, unit) => {
+  const g = Number(grade);
+  const u = Number(unit);
+  if (!(REVIEW_UNITS[g] || []).includes(u)) return null;
+  const base = `/worksheets/unit-reviews/g${g}-u${u}-review`;
+  return { pdf: `${base}.pdf`, html: `${base}.html` };
+};

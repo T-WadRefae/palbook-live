@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 2 Review — A Guest Is Coming | Grade 9 | T. Wad Refae</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Patrick+Hand&family=Aref+Ruqaa:wght@400;700&family=Marhey:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#ffffff; --outer:#e8e2d2;
+    --rule:#cfe0f2; --margin:#f0a8a4;
+    --blue:#1e4e9c; --blue-d:#173e7e; --red:#c22b1c;
+    --hl-y:#fff3a1; --hl-p:#ffd9e0; --hl-g:#d8f3c9;
+    --grey:#6d6a63;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--outer)}
+  body{font-family:'Aref Ruqaa',serif;color:#222;direction:rtl}
+
+  .page{
+    position:relative;width:210mm;height:297mm;margin:12px auto;background:var(--paper);
+    background-image:repeating-linear-gradient(to bottom,transparent 0 32px,var(--rule) 32px 33px);
+    box-shadow:0 6px 22px rgba(0,0,0,.18);overflow:hidden;padding:13mm 13mm 9mm 19mm;
+  }
+  .page::before{content:"";position:absolute;top:0;bottom:0;right:13mm;width:2px;background:var(--margin)}
+  .holes{position:absolute;left:5mm;top:0;bottom:0;width:8mm;display:flex;flex-direction:column;justify-content:space-around;align-items:center;padding:22px 0}
+  .holes span{width:11px;height:11px;border-radius:50%;background:var(--outer);box-shadow:inset 0 0 0 2px #d8d1bf}
+  .washi{position:absolute;top:4mm;left:50%;transform:translateX(-50%) rotate(-2deg);width:140px;height:22px;background:repeating-linear-gradient(45deg,#bcd7c4 0 10px,#a9c9b3 10px 20px);opacity:.85;border-radius:2px;box-shadow:0 2px 4px rgba(0,0,0,.12)}
+
+  .content{position:relative;z-index:2;height:100%;display:flex;flex-direction:column}
+
+  .lesson-head{text-align:center;margin-top:4px}
+  h1{font-family:'Caveat',cursive;color:var(--blue);font-size:42px;margin:2px 0 1px;text-align:center;direction:ltr;line-height:1.05}
+  .subtitle{font-family:'Marhey',cursive;text-align:center;color:var(--red);font-size:15px;margin:0 0 2px}
+  .squiggle{display:block;margin:0 auto 5px;width:280px;height:11px}
+  .levelline{font-family:'Caveat',cursive;color:var(--red);font-weight:700;font-size:23px;direction:ltr;margin:1px 0 4px;text-align:center}
+  .namedate{display:flex;justify-content:center;gap:46px;direction:ltr;font-family:'Patrick Hand',cursive;font-size:16px;color:#333;
+    border-top:1px dashed #cbb8b5;border-bottom:1px dashed #cbb8b5;padding:5px 0;margin:0 0 3px}
+
+  .ptitle{font-family:'Caveat',cursive;color:var(--blue);font-size:30px;text-align:center;direction:ltr;margin:4px 0 1px}
+
+  .section,.q{position:relative;margin:6px 0;break-inside:avoid;page-break-inside:avoid}
+  .sec-head{display:flex;align-items:center;gap:9px;margin-bottom:4px;direction:ltr;text-align:left}
+  .badge{flex:none;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    font-family:'Caveat',cursive;font-weight:700;font-size:18px;color:#fff;box-shadow:0 2px 4px rgba(0,0,0,.2)}
+  .badge.red{background:var(--red)} .badge.blue{background:var(--blue)}
+  .sec-title{font-family:'Marhey',cursive;font-size:18px;color:var(--blue-d)}
+
+  .box{background:#fff;border:2px solid var(--blue);padding:8px 12px;margin:5px 0;break-inside:avoid;
+    border-radius:255px 15px 225px 15px/15px 225px 15px 255px}
+  .box.soft{border-color:#c9b9a0;border-style:solid}
+  .formula{font-family:'Patrick Hand',cursive;direction:ltr;text-align:center;font-size:18px;color:var(--red);
+    border:2px dashed var(--red);padding:5px 10px;border-radius:15px 225px 15px 255px/255px 15px 225px 15px;background:#fff;margin-top:5px}
+  .def{font-size:15.5px;line-height:1.54;color:#333;margin:0}
+  .def .en-fact{margin-top:2px}
+
+  .hl-y{background:var(--hl-y);padding:0 3px;border-radius:4px}
+  .hl-p{background:var(--hl-p);padding:0 3px;border-radius:4px}
+  .hl-g{background:var(--hl-g);padding:0 3px;border-radius:4px}
+  .en{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive}
+  .ing{color:var(--red);font-weight:700}
+  .en-fact{display:block;direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;color:var(--blue-d);font-size:13px;line-height:1.25}
+
+  ul.facts{list-style:none;margin:4px 0;padding:0}
+  ul.facts li{position:relative;padding:2px 20px 3px 0;font-size:14px;line-height:1.35}
+  ul.facts li::before{content:"\2605";position:absolute;right:0;color:var(--red);font-size:13px;top:4px}
+
+  table{width:100%;border-collapse:collapse;margin:6px 0;font-size:13px;background:#fff}
+  th,td{border:2px solid var(--blue);padding:3px 6px;text-align:center}
+  th{background:#eaf1fb;font-family:'Marhey',cursive;color:var(--blue-d)}
+  td .en{display:inline-block}
+
+  .examples{display:flex;flex-direction:column;gap:5px;margin-top:5px}
+  .ex{position:relative;border:2px dashed var(--blue);border-radius:14px;padding:10px 12px 6px;background:#fff;break-inside:avoid}
+  .ex .tag{position:absolute;top:-12px;right:14px;background:var(--red);color:#fff;font-family:'Marhey',cursive;
+    font-size:12px;padding:2px 10px;border-radius:10px;box-shadow:0 2px 3px rgba(0,0,0,.2)}
+  .ex .flow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;direction:ltr}
+  .ex .base{font-family:'Patrick Hand',cursive;font-size:15px;color:#555}
+  .ex .arrow{color:var(--red);font-size:19px}
+  .ex .after{font-family:'Patrick Hand',cursive;font-size:16px;color:var(--blue)}
+
+  .sticky{background:var(--hl-y);width:84%;margin:7px auto 2px;padding:9px 16px;transform:rotate(-1.5deg);
+    box-shadow:2px 4px 8px rgba(0,0,0,.18);border-radius:4px 4px 10px 4px}
+  .sticky .lbl{font-family:'Marhey',cursive;color:var(--red);font-size:15px;margin-bottom:3px}
+  .sticky .txt{font-size:15px;line-height:1.63}
+
+  .q-instr{margin-bottom:4px;direction:ltr;text-align:left}
+  .q-instr .en-line{display:block;font-family:'Patrick Hand',cursive;color:var(--blue-d);font-size:14.5px;line-height:1.3}
+  .q-instr .ar-line{display:block;direction:rtl;text-align:left;font-size:14.5px;line-height:1.35;color:#333;margin-top:1px}
+  .q-instr .en{display:inline}
+  ol.enlist{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:16px;line-height:1.83;padding-left:24px;margin:4px 0}
+  ol.enlist li{margin-bottom:1px}
+  .choices{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:15px}
+  .choices .opt{display:inline-block;margin-right:15px}
+  .blank{display:inline-block;min-width:82px;border-bottom:2px dotted var(--blue);margin:0 4px}
+  .wordbank{border:2px dashed var(--red);border-radius:12px;padding:6px 12px;margin:6px 0;background:#fff;
+    direction:ltr;text-align:center;font-family:'Patrick Hand',cursive;font-size:15px;color:var(--blue-d)}
+  .wordbank b{font-family:'Marhey',cursive;color:var(--red);font-size:12px;display:block;margin-bottom:2px;direction:rtl}
+  .match{display:flex;gap:20px;direction:ltr;font-family:'Patrick Hand',cursive;font-size:16px}
+  .match .col{flex:1}
+  .match .col .row{padding:5px 0;border-bottom:1px dotted #bbb;display:flex;justify-content:space-between}
+  .writeline{border-bottom:2px dotted var(--blue);height:21px;margin:7px 0}
+  .para{border:2px solid #c9b9a0;border-radius:12px;padding:11px 14px;background:#fff;direction:ltr;text-align:left;
+    font-family:'Patrick Hand',cursive;font-size:16px;line-height:1.88;color:#333}
+
+  .answerkey{border:3px double var(--red);border-radius:14px;padding:14px 18px;margin-top:8px;background:#fffdf5;break-inside:avoid}
+  .answerkey .ak-title{font-family:'Marhey',cursive;color:var(--red);font-size:19px;margin-bottom:10px;text-align:center}
+  .ak-row{direction:ltr;text-align:left;margin-bottom:9px;font-size:15px;line-height:1.77;color:#333}
+  .ak-row .n{font-family:'Marhey',cursive;color:var(--blue);font-size:14px;direction:rtl;display:inline-block;margin-left:6px}
+  .ak-row .v{font-family:'Patrick Hand',cursive}
+
+  .foot{margin-top:auto;border-top:2px dashed #cbb8b5;padding-top:5px;display:flex;justify-content:space-between;align-items:center;
+    direction:ltr;font-family:'Marhey',cursive;font-size:12px;color:var(--grey)}
+  .foot .nm{font-family:'Caveat',cursive;color:var(--grey);font-size:18px}
+  .foot .lic{flex:1;text-align:center;font-size:10px;padding:0 8px;white-space:nowrap;color:var(--grey)}
+  .foot .lic a{color:inherit;text-decoration:none}
+
+  @media print{
+    html,body{background:#fff}
+    .page{margin:0;box-shadow:none;page-break-after:always}
+    .page:last-child{page-break-after:auto}
+  }
+  @page{size:A4;margin:0}
+
+  /* ---- unit-review additions (same tokens) ---- */
+  table{direction:ltr}
+  table.vocab{font-size:13.5px;margin:4px 0}
+  table.vocab th{font-size:13px;padding:3px 5px}
+  table.vocab td{padding:2px 6px;line-height:1.3}
+  table.vocab td.n{width:22px;color:var(--red);font-family:'Caveat',cursive;font-weight:700;font-size:16px}
+  table.vocab td.w{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:15.5px;color:var(--blue);white-space:nowrap}
+  table.vocab td.m{direction:rtl;text-align:right;font-size:14px}
+  table.vocab td.sa{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:14px;color:#333}
+  table.vocab tr:nth-child(even) td{background:#f7faff}
+  .sy{color:#1b7a3a;font-weight:700} .an{color:var(--red);font-weight:700}
+  .legend{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:13.5px;color:var(--grey);margin:2px 0 0}
+  .passage{border:2px solid #c9b9a0;border-radius:14px 225px 14px 255px/255px 14px 225px 14px;padding:10px 16px;background:#fff;direction:ltr;text-align:left;
+    font-family:'Patrick Hand',cursive;font-size:15.5px;line-height:1.62;color:#222}
+  .passage .pt{font-family:'Caveat',cursive;font-weight:700;color:var(--blue);font-size:25px;text-align:center;margin:0 0 2px}
+  .passage p{margin:0 0 5px;text-indent:18px} .passage p:last-child{margin-bottom:0}
+  .passage .pn{font-family:'Caveat',cursive;color:var(--red);font-weight:700;margin-right:4px}
+  ol.enlist.tight{line-height:1.6}
+  .tf{display:inline-block;margin-left:8px;font-family:'Patrick Hand',cursive;color:var(--blue-d);white-space:nowrap}
+  .ans{display:block;border-bottom:2px dotted var(--blue);height:24px;margin:0 0 3px}
+  .rule-ex{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:15px;line-height:1.5;color:var(--blue);margin:3px 0 0;padding-left:4px}
+  .rule-ex b{color:var(--red)}
+  .box .def + .formula{margin-top:6px}
+  .gtitle{font-family:'Caveat',cursive;font-weight:700;color:var(--red);font-size:24px;direction:ltr;text-align:left;margin:2px 0 0}
+  .ak-row .v b{color:var(--red)}
+  .ak-row .n{unicode-bidi:isolate}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="washi"></div>
+<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
+<div class="content">
+<div class="lesson-head">
+<h1>Unit 2 Review</h1>
+<p class="subtitle">مراجعة الوحدة الثانية — ضيفٌ قادم</p>
+<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#c22b1c" stroke-width="2.5" stroke-linecap="round"/></svg>
+<p class="levelline">English for Palestine 9 · A Guest Is Coming</p>
+<div class="namedate"><span>Name: ______________</span><span>Date: ______________</span></div>
+</div>
+<div class="section">
+<div class="sec-head"><div class="badge red">1</div><div class="sec-title">Vocabulary · مفردات الوحدة</div></div>
+<table class="vocab"><tr><th>#</th><th>Word</th><th>المعنى</th><th>Synonym <span class="sy">=</span> / Antonym <span class="an">≠</span></th></tr><tr><td class="n">1</td><td class="w">carpet</td><td class="m">سجّادة</td><td class="sa"><span class="sy">=</span> rug · <span class="an">≠</span> bare floor</td></tr><tr><td class="n">2</td><td class="w">curtain</td><td class="m">سِتارة</td><td class="sa"><span class="sy">=</span> drape</td></tr><tr><td class="n">3</td><td class="w">dining room</td><td class="m">غرفةُ الطعام</td><td class="sa">the room where we eat meals</td></tr><tr><td class="n">4</td><td class="w">hall</td><td class="m">الصالةُ · المدخل</td><td class="sa"><span class="sy">=</span> entrance hall</td></tr><tr><td class="n">5</td><td class="w">in time</td><td class="m">في الوقتِ المناسب</td><td class="sa"><span class="sy">=</span> not too late · <span class="an">≠</span> late</td></tr><tr><td class="n">6</td><td class="w">put up</td><td class="m">يُعلِّقُ · يُثبِّت</td><td class="sa"><span class="sy">=</span> hang up · <span class="an">≠</span> take down</td></tr><tr><td class="n">7</td><td class="w">wardrobe</td><td class="m">خِزانةُ الملابس</td><td class="sa"><span class="sy">=</span> closet</td></tr><tr><td class="n">8</td><td class="w">away</td><td class="m">بعيدًا · مسافِر</td><td class="sa"><span class="sy">=</span> not here · <span class="an">≠</span> here, at home</td></tr><tr><td class="n">9</td><td class="w">continue</td><td class="m">يستمرُّ · يُواصِل</td><td class="sa"><span class="sy">=</span> go on · <span class="an">≠</span> stop</td></tr><tr><td class="n">10</td><td class="w">dry</td><td class="m">جافّ · يُجفِّف</td><td class="sa"><span class="sy">=</span> not wet · <span class="an">≠</span> wet</td></tr><tr><td class="n">11</td><td class="w">keep out</td><td class="m">يمنعُ الدخول · ابقَ خارجًا</td><td class="sa"><span class="sy">=</span> stay out · <span class="an">≠</span> let in</td></tr><tr><td class="n">12</td><td class="w">relax</td><td class="m">يسترخي</td><td class="sa"><span class="sy">=</span> rest · <span class="an">≠</span> worry</td></tr><tr><td class="n">13</td><td class="w">special</td><td class="m">خاصّ · مُميَّز</td><td class="sa"><span class="sy">=</span> unusual · <span class="an">≠</span> ordinary</td></tr><tr><td class="n">14</td><td class="w">wall</td><td class="m">جِدار</td><td class="sa">the side of a room or a building</td></tr><tr><td class="n">15</td><td class="w">wet</td><td class="m">مُبلَّل · ماطِر</td><td class="sa"><span class="sy">=</span> damp · <span class="an">≠</span> dry</td></tr></table><p class="legend"><span class="sy">=</span> synonym (مرادف) &nbsp; · &nbsp; <span class="an">≠</span> antonym (ضدّ)</p></div>
+<div class="foot"><span class="nm">T. Wad Refae</span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 2 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ١ من ٧</span></span></div>
+
+</div>
+</div>
+<div class="page">
+<div class="washi"></div>
+<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
+<div class="content">
+<div class="ptitle">Let's Practise!</div>
+<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
+<div class="q">
+<div class="sec-head"><div class="badge blue">2</div><div class="sec-title">Fill in the blanks · املأ الفراغ</div></div>
+<p class="q-instr"><span class="en-line">Fill in the blanks with words from the word bank.</span><span class="ar-line">املأ/ي الفراغاتِ بكلماتٍ مناسبةٍ من بنكِ الكلمات.</span></p>
+<div class="wordbank"><b>بنك الكلمات · Word bank</b>wardrobe &nbsp;·&nbsp; curtains &nbsp;·&nbsp; in time &nbsp;·&nbsp; relax &nbsp;·&nbsp; wet &nbsp;·&nbsp; special &nbsp;·&nbsp; continue &nbsp;·&nbsp; put up</div><ol class="enlist"><li>Mum hung her clothes in the new <span class="blank"></span> in the bedroom.</li><li>Please close the <span class="blank"></span> — the sun is too bright.</li><li>We finished cleaning the house just <span class="blank"></span> — the guests arrived a minute later.</li><li>After a long day at school, I like to sit in the garden and <span class="blank"></span>.</li><li>Take your umbrella, or you will get <span class="blank"></span> in the rain.</li><li>Grandma made a <span class="blank"></span> cake for my brother’s birthday.</li><li>The workers stopped for lunch. They will <span class="blank"></span> the work at two o’clock.</li><li>Dad is going to <span class="blank"></span> some pictures on the living-room wall.</li></ol></div>
+<div class="section">
+<div class="sec-head"><div class="badge red">3</div><div class="sec-title">Reading · القطعة</div></div>
+<p class="q-instr"><span class="en-line">Read the passage carefully, then answer the questions.</span><span class="ar-line">اقرأ/ي القطعةَ بعناية، ثمَّ أجب/أجيبي عن الأسئلةِ التي تليها.</span></p><div class="passage"><div class="pt">Getting Ready for Grandma</div><p><span class="pn">1</span>Grandma is coming from Nablus to stay with the Khalil family in Ramallah. She has been planning this visit for months, and the family have been working hard since Monday to get the house ready.</p><p><span class="pn">2</span>Mrs Khalil has already cleaned the dining room and put up new curtains in the hall. Hani has already moved the old wardrobe out of the spare room, but he still hasn’t put the new carpet down. “I’ve been looking for the right carpet for two weeks,” he says.</p><p><span class="pn">3</span>Last year, Grandma stayed with them for a month. She loved the garden, but it rained a lot, and the house was wet and cold. This year, Mr Khalil has fixed the roof, so the walls are dry now.</p><p><span class="pn">4</span>It is four o’clock, and Grandma’s bus arrives at six. Lina still hasn’t finished the special cake, so she is hurrying. Will they finish in time? Everybody is tired, but they are happy. “A home is a special place when the people you love are in it,” says Mrs Khalil. Tonight, they are going to relax and listen to Grandma’s stories.</p></div></div>
+<div class="foot"><span></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 2 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٢ من ٧</span></span></div>
+
+</div>
+</div>
+<div class="page">
+<div class="washi"></div>
+<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
+<div class="content">
+<div class="ptitle">Reading Check</div>
+<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
+<div class="q">
+<div class="sec-head"><div class="badge blue">4</div><div class="sec-title">True or False · صح أم خطأ</div></div>
+<p class="q-instr"><span class="en-line">Write ✔ for true or ✘ for false. Correct the false sentences.</span><span class="ar-line">ضع/ي ✔ للعبارةِ الصحيحة و✘ للخاطئة، ثمَّ صحّح/ي الخاطئة.</span></p>
+<ol class="enlist tight"><li>Grandma is coming from Hebron. <span class="tf">( ✔ / ✘ )</span></li><li>Mrs Khalil has already put up new curtains in the hall. <span class="tf">( ✔ / ✘ )</span></li><li>Hani has put the new carpet down. <span class="tf">( ✔ / ✘ )</span></li><li>Last year, the house was wet and cold. <span class="tf">( ✔ / ✘ )</span></li><li>Lina has already finished the cake. <span class="tf">( ✔ / ✘ )</span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">5</div><div class="sec-title">Comprehension · أسئلة الفهم</div></div>
+<p class="q-instr"><span class="en-line">Answer the questions from the passage.</span><span class="ar-line">أجب/أجيبي عن الأسئلةِ من القطعة.</span></p>
+<ol class="enlist tight"><li>How long has Grandma been planning this visit?<span class="ans"></span></li><li>What has Hani already done?<span class="ans"></span></li><li>Why are the walls dry now?<span class="ans"></span></li><li>What are the family going to do tonight?<span class="ans"></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">6</div><div class="sec-title">Synonyms & Antonyms · المرادف والضدّ</div></div>
+<p class="q-instr"><span class="en-line">Find words in the passage that mean the same or the opposite.</span><span class="ar-line">استخرج/ي من القطعةِ كلماتٍ بمعنى الكلماتِ التالية أو بعكسِها.</span></p>
+<ol class="enlist tight"><li>A word that means “rug” (paragraph 2): ____________</li><li>The opposite of “dry” (paragraph 3): ____________</li><li>A word that means “unusual, not ordinary” (paragraph 4): ____________</li><li>The opposite of “late” (paragraph 4): ____________</li></ol></div>
+<div class="foot"><span></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 2 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٣ من ٧</span></span></div>
+
+</div>
+</div>
+<div class="page">
+<div class="washi"></div>
+<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
+<div class="content">
+<div class="ptitle">Grammar · القواعد</div>
+<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
+<div class="section">
+<div class="sec-head"><div class="badge red">7</div><div class="sec-title">already · still … not · present perfect continuous</div></div>
+<div class="box"><p class="def"><span class="en">already</span> في الجملةِ المثبتة: حدثٌ تمَّ <span class="hl-y">أبكرَ ممّا توقّعنا</span>، ويأتي بين <span class="en">have/has</span> والتصريفِ الثالث. <span class="en">still … not</span> في النفي: حدثٌ <span class="hl-p">لم يحدثْ بعد</span> ونستغربُ تأخُّرَه. والمضارعُ التامُّ المستمرّ لحدثٍ <span class="hl-g">بدأ في الماضي وما زالَ مستمرًّا</span> حتّى الآن.<span class="en-fact">already = earlier than expected · still … not = it hasn’t happened, and that surprises us · present perfect continuous = an action that started in the past and is still going on.</span></p><div class="formula">have/has <span class="ing">already</span> + V3 &nbsp;|&nbsp; <span class="ing">still</span> haven’t/hasn’t + V3 &nbsp;|&nbsp; have/has <span class="ing">been</span> + V-ing</div></div><div class="rule-ex">✔ Mum <b>has already cleaned</b> the dining room.<br>✔ Hani <b>still hasn’t put</b> the carpet down.<br>✔ They <b>have been working</b> hard since Monday.</div></div>
+<div class="section">
+<div class="sec-head"><div class="badge red">8</div><div class="sec-title">Past Simple or Present Perfect? · for / since</div></div>
+<div class="box"><p class="def"><span class="hl-y">الماضي البسيط</span> لحدثٍ انتهى في وقتٍ محدَّدٍ من الماضي، ومعه كلماتٌ مثل <span class="en">ago · last year · in 2020 · long ago</span>. <span class="hl-g">المضارعُ التامّ</span> لحدثٍ يربطُ الماضي بالحاضر، ومعه <span class="en">for</span> + مدّة، و<span class="en">since</span> + نقطةُ البداية.<span class="en-fact">Past simple: a finished action at a stated past time. Present perfect: the past joined to now — with for (a period) or since (a starting point).</span></p><div class="formula">Past: V2 (+ ago / last … / in …) &nbsp;|&nbsp; Present perfect: have/has + V3 (+ <span class="ing">for</span> / <span class="ing">since</span>)</div></div><table><tr><th>Past simple</th><th>Present perfect</th></tr><tr><td class="en">They <b>arrived</b> in London fifteen months <b>ago</b>.</td><td class="en">They <b>have lived</b> there <b>for</b> fifteen months.</td></tr><tr><td class="en">Grandma <b>stayed</b> with us <b>last</b> year.</td><td class="en">We <b>have had</b> this carpet <b>since</b> 2019.</td></tr></table></div>
+<div class="sticky"><div class="lbl">&#10022; تذكّر/ي دائمًا · Remember</div><div class="txt">مبكرًا ← <span class="en">already</span> · لم يحدثْ بعد ← <span class="en">still … not</span> · ما زال مستمرًّا ← <span class="en">have been + V-ing</span> · وقتٌ منتهٍ ← الماضي البسيط · حتّى الآن ← <span class="en">have + V3 + for / since</span><span class="en-fact">Finished time → past simple · up to now → present perfect (for / since).</span></div></div><div class="foot"><span></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 2 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٤ من ٧</span></span></div>
+
+</div>
+</div>
+<div class="page">
+<div class="washi"></div>
+<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
+<div class="content">
+<div class="ptitle">Grammar Practice</div>
+<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
+<div class="q">
+<div class="sec-head"><div class="badge blue">9</div><div class="sec-title">The List · القائمة</div></div>
+<p class="q-instr"><span class="en-line">Look at the list. Write sentences with already (✔) or still … not (✘).</span><span class="ar-line">انظر/ي إلى القائمة، واكتب/ي جملًا بـ already للمُنجَز (✔) أو still … not لغيرِ المُنجَز (✘).</span></p>
+<ol class="enlist"><li>Mum / clean the dining room ✔<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>Hani / buy the flowers ✘<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>Dad / put up the curtains ✔<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>Lina / finish the cake ✘<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">10</div><div class="sec-title">Still going on · ما زال مستمرًّا</div></div>
+<p class="q-instr"><span class="en-line">Complete with the present perfect continuous: have / has been + V-ing.</span><span class="ar-line">أكمل/ي بالمضارعِ التامِّ المستمرّ.</span></p>
+<ol class="enlist"><li>We <span class="blank"></span> (wait) for the bus for half an hour.</li><li>Hani <span class="blank"></span> (paint) his room since Saturday.</li><li>It <span class="blank"></span> (rain) all morning.</li><li>How long <span class="blank"></span> you <span class="blank"></span> (learn) English?</li></ol></div>
+<div class="foot"><span></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 2 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٥ من ٧</span></span></div>
+
+</div>
+</div>
+<div class="page">
+<div class="washi"></div>
+<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
+<div class="content">
+<div class="ptitle">Grammar Practice</div>
+<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
+<div class="q">
+<div class="sec-head"><div class="badge blue">11</div><div class="sec-title">Choose · اختر</div></div>
+<p class="q-instr"><span class="en-line">Choose the correct answer.</span><span class="ar-line">اختر/ي الإجابةَ الصحيحة.</span></p>
+<ol class="enlist tight"><li>The Qadiri family (arrived / have arrived) in London fifteen months ago.</li><li>They (lived / have lived) in the same house since they arrived.</li><li>I (didn’t see / haven’t seen) my cousin for two years.</li><li>Grandma (visited / has visited) us last summer.</li><li>We have had this carpet (for / since) 2019.</li><li>They have been working (for / since) three hours.</li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">12</div><div class="sec-title">Correct the verbs · صحّح الأفعال</div></div>
+<p class="q-instr"><span class="en-line">Correct the verbs between brackets.</span><span class="ar-line">صحّح/ي الأفعالَ بين القوسين حسبَ القاعدة.</span></p>
+<ol class="enlist"><li>Lina (already / clean) <span class="blank"></span> her room.</li><li>They (move) <span class="blank"></span> to Ramallah two years ago.</li><li>We (live) <span class="blank"></span> in this house since 2015.</li><li>Hani (still / not / finish) <span class="blank"></span> his homework.</li><li>Mum (cook) <span class="blank"></span> since early this morning.</li><li>(you / ever / visit) <span class="blank"></span> Nablus?</li></ol></div>
+<div class="foot"><span></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 2 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٦ من ٧</span></span></div>
+
+</div>
+</div>
+<div class="page">
+<div class="washi"></div>
+<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
+<div class="content">
+<div class="ptitle" style="color:var(--red)">Answer Key</div>
+<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#c22b1c" stroke-width="2.5" stroke-linecap="round"/></svg>
+<div class="answerkey"><div class="ak-title">🔑 Answer Key · مفتاح الإجابات للمعلمة</div><div class="ak-row"><span class="n">تمرين ٢ (الفراغات):</span> <span class="v">1 wardrobe · 2 curtains · 3 in time · 4 relax · 5 wet · 6 special · 7 continue · 8 put up</span></div><div class="ak-row"><span class="n">تمرين ٤ (صح/خطأ):</span> <span class="v">1 ✘ She is coming from Nablus. · 2 ✔ · 3 ✘ He still hasn’t put it down. · 4 ✔ · 5 ✘ She still hasn’t finished it.</span></div><div class="ak-row"><span class="n">تمرين ٥ (أسئلة الفهم):</span> <span class="v">1) For months.<br>2) He has moved the old wardrobe out of the spare room.<br>3) Because Mr Khalil has fixed the roof.<br>4) They are going to relax and listen to Grandma’s stories.</span></div><div class="ak-row"><span class="n">تمرين ٦ (المرادف والضدّ):</span> <span class="v">1 carpet · 2 wet · 3 special · 4 in time</span></div><div class="ak-row"><span class="n">تمرين ٩ (القائمة):</span> <span class="v">1 Mum has already cleaned the dining room. · 2 Hani still hasn’t bought the flowers. · 3 Dad has already put up the curtains. · 4 Lina still hasn’t finished the cake.</span></div><div class="ak-row"><span class="n">تمرين ١٠ (ما زال مستمرًّا):</span> <span class="v">1 have been waiting · 2 has been painting · 3 has been raining · 4 have … been learning</span></div><div class="ak-row"><span class="n">تمرين ١١ (اختر):</span> <span class="v">1 arrived · 2 have lived · 3 haven’t seen · 4 visited · 5 since · 6 for</span></div><div class="ak-row"><span class="n">تمرين ١٢ (صحّح الأفعال):</span> <span class="v">1 has already cleaned · 2 moved · 3 have lived · 4 still hasn’t finished · 5 has been cooking · 6 Have you ever visited</span></div></div><div class="foot"><span class="nm">T. Wad Refae</span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 2 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٧ من ٧</span></span></div>
+
+</div>
+</div>
+</body>
+</html>

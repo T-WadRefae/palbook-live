@@ -4,11 +4,13 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { FiArrowLeft } from 'react-icons/fi';
 import PageTransition from '../../components/common/PageTransition';
 import LessonRow from '../../components/common/LessonRow';
+import UnitReviewRow from '../../components/common/UnitReviewRow';
 import LessonViewer from '../../components/common/LessonViewer';
 import Loader from '../../components/common/Loader';
 import EmptyState from '../../components/common/EmptyState';
 import { getMergedLessons } from '../../data/lessonsService';
 import { getUnitMeta } from '../../data/palbookMeta';
+import { getUnitReview } from '../../data/unitReviews';
 import useUrlState from '../../hooks/useUrlState';
 import { GRADES } from '../../utils/constants';
 
@@ -28,6 +30,7 @@ const PalBookPage = () => {
   // When a unit with book metadata is open, the hero shows that unit instead
   // of the generic PalBook title.
   const unitMeta = grade && unit ? getUnitMeta(grade, unit) : null;
+  const unitReview = grade && unit ? getUnitReview(grade, unit) : null;
 
   useEffect(() => {
     (async () => {
@@ -278,6 +281,9 @@ const PalBookPage = () => {
                       onOpen={(l) => push({ grade, unit, lesson: l.id })}
                     />
                   ))}
+                  {unitReview && (
+                    <UnitReviewRow review={unitReview} unit={unit} index={lessonsForUnit.length} />
+                  )}
                 </div>
               )}
             </motion.div>

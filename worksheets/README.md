@@ -37,3 +37,22 @@
 - عند تعدّد المستويات (ورقة لكل صف): `<الموضوع>-1.pdf` للأسهل ثم `-2.pdf` للأصعب — مثال: `present-continuous-1/2/3.pdf`
 
 > مرجع التصميم الكامل لأي ورقة جديدة موجود في ملف نظام التصميم أعلاه.
+
+## مراجعات الوحدات (Unit Reviews)
+
+ملفُّ مراجعةٍ PDF لكلِّ وحدة، يظهرُ في التطبيق تحتَ دروسِ الوحدة **بعدَ آخرِ درس** (بطاقة «مراجعة الوحدة»).
+
+- **المحتوى:** `worksheets/unit_reviews/g<الصف>_u<الوحدة>.py` (قاموس `UNIT` لكلّ وحدة).
+- **البناء:** `python3 worksheets/build_unit_reviews.py` ← يكتبُ `public/worksheets/unit-reviews/g<الصف>-u<الوحدة>-review.html`.
+- **التصدير:** `NODE_PATH=$(npm root -g) node worksheets/export_unit_reviews.mjs` ← يُصدّرُ PDF بصفحات A4 ويتحقّقُ ألّا يفيضَ أيُّ تمرينٍ عن صفحتِه.
+- **الظهور في التطبيق:** أضف/أضيفي رقمَ الوحدة في `src/data/unitReviews.js`.
+- **الترتيب الثابت:** جدولُ المفردات (المعنى + المرادف/الضدّ) ← املأ الفراغ ← القطعة ← صح/خطأ ← أسئلةُ الفهم ← المرادفُ والضدُّ من القطعة ← شرحُ القواعد ← تمارينُ على نمطِ الكتاب + «صحّح الأفعال» ← مفتاحُ الإجابات في الصفحةِ الأخيرة.
+
+| الملف | الوحدة |
+|---|---|
+| `g9-u1-review` | Grade 9 · Unit 1 — Getting to Palestine |
+| `g9-u2-review` | Grade 9 · Unit 2 — A Guest Is Coming |
+| `g9-u3-review` | Grade 9 · Unit 3 — Something Is Not Right |
+| `g9-u4-review` | Grade 9 · Unit 4 — A Great Leader |
+| `g9-u5-review` | Grade 9 · Unit 5 — A Day in Istanbul |
+| `g9-u6-review` | Grade 9 · Unit 6 — Palestinian Success Stories |

@@ -100,7 +100,10 @@
     "noLessons": "No lessons available for this unit yet",
     "period": "Period",
     "page": "Page",
-    "pages": "Pages"
+    "pages": "Pages",
+    "unitReview": "Unit Review",
+    "unitReviewSub": "Words · Reading · Grammar — printable PDF",
+    "openPdf": "Open PDF"
   },
   "games": {
     "title": "Educational Games",
