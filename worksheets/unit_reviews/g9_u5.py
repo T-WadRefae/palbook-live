@@ -120,3 +120,44 @@ UNIT = dict(
         ],
     ],
 )
+
+# ---- enrichment (2026-12): more reading and grammar questions + a writing task
+UNIT['tf'].append(('Huda and her mother visited Topkapi Palace in the afternoon.', 'T', ''))
+UNIT['mcq'] = [
+    ('How did Huda and her mother cross the Bosphorus?', ['by boat', 'by bus', 'by plane'], 'a'),
+    ('What did Huda want to buy for her grandmother?', ['a carpet', 'a present', 'a purse'], 'b'),
+    ('How did Huda feel at the end of the day?', ['bored and sad', 'tired but happy', 'hungry and angry'], 'b'),
+]
+UNIT['comp'] += [
+    ('Why didn’t they buy the carpet?', 'Because it was very expensive and they didn’t have much money left.'),
+    ('What made the city rich?', 'Trade.'),
+]
+UNIT['ref'] = [
+    ('“It” in “It is one of the oldest markets” (paragraph 2): ____________', 'the Grand Bazaar'),
+    ('“They” in “They didn’t have much money left” (paragraph 3): ____________', 'Huda and her mother'),
+    ('“he” in “he said” (paragraph 4): ____________', 'the guide'),
+]
+UNIT['synant'] += [
+    ('The opposite of “cheap” (paragraph 3): ____________', 'expensive'),
+    ('The opposite of “newest” (paragraph 2): ____________', 'oldest'),
+]
+UNIT['gpages'][0].insert(0, dict(kind='list', title='Countable or uncountable? · معدود أم غيرُ معدود؟', en='Write C (countable) or U (uncountable).',
+    ar='اكتب/ي C للاسمِ المعدود و U لغيرِ المعدود.', tight=True,
+    items=['money ____', 'coin ____', 'water ____', 'shop ____', 'jewellery ____', 'customer ____'],
+    key_label='معدود أم غير معدود', key='1 U · 2 C · 3 U · 4 C · 5 U · 6 C'))
+UNIT['gpages'][1].insert(1, dict(kind='para', title='a lot of · a few · a little', en='Complete the text with a lot of, a few or a little.',
+    ar='أكمل/ي النصَّ بـ a lot of أو a few أو a little.',
+    para='There were (1) ____ tourists on the boat — hundreds of them! I only had (2) ____ money, so I bought (3) ____ small things: '
+         'a pen, a postcard and a bracelet. I was very thirsty, so I drank (4) ____ water.',
+    key_label='a lot of / a few / a little', key='1 a lot of · 2 a little · 3 a few · 4 a lot of'))
+UNIT['gpages'][1][-1]['items'] += ['A sun is very hot today. ____', 'How many money did you pay? ____']
+UNIT['writing'] = dict(
+    title='A tour for visitors',
+    goal_ar='اكتبْ جولةً قصيرةً لزوّارٍ يأتونَ إلى مدينتِك أو قريتِك، في فقرتين: الأماكنُ أوّلًا، ثمَّ طريقُ الوصولِ إليها.',
+    goal_en='Write a short tour for visitors to your town or village in two paragraphs: the places, then the directions.',
+    steps=[('Write a heading, for example: A morning in Hebron', 'اكتبْ عنوانًا للجولة.'),
+           ('Paragraph 1: Name two places and a café. Say where they are and why they are special.', 'الفقرةُ الأولى: اذكرْ مكانين ومقهًى، وأين يقعُ كلٌّ منها، ولماذا هو مميّز.'),
+           ('Paragraph 2: Give the directions from the start to each place.', 'الفقرةُ الثانية: صِفِ الطريقَ من نقطةِ البدايةِ إلى كلِّ مكان.'),
+           ('Use a / an for something new and the for something the reader knows.', 'استعملْ a / an للشيءِ الجديد، وthe للشيءِ المعروف.')],
+    useful=['A good place to start is …', 'It is near …', 'Go across …', 'Turn left / right at the crossroads.', 'Walk past …', 'You will see …'],
+    prompt_en='Write your tour (two short paragraphs).', prompt_ar='اكتبْ جولتَك (فقرتانِ قصيرتان).', lines=13)

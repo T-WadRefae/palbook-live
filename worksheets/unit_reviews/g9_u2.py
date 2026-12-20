@@ -117,3 +117,44 @@ UNIT = dict(
         ],
     ],
 )
+
+# ---- enrichment (2026-12): more reading and grammar questions + a writing task
+UNIT['tf'].append(('Grandma stayed with the family for a month last year.', 'T', ''))
+UNIT['mcq'] = [
+    ('Where does the Khalil family live?', ['in Nablus', 'in Ramallah', 'in London'], 'b'),
+    ('What has Mrs Khalil already done?', ['cleaned the dining room', 'moved the wardrobe', 'finished the cake'], 'a'),
+    ('What time does Grandma’s bus arrive?', ['at four o’clock', 'at five o’clock', 'at six o’clock'], 'c'),
+]
+UNIT['comp'] += [
+    ('What has Hani been looking for?', 'The right carpet (for two weeks).'),
+    ('Why is Lina hurrying?', 'Because she still hasn’t finished the special cake.'),
+]
+UNIT['ref'] = [
+    ('“She” in “She has been planning this visit” (paragraph 1): ____________', 'Grandma'),
+    ('“he” in “he still hasn’t put the new carpet down” (paragraph 2): ____________', 'Hani'),
+    ('“it” in “when the people you love are in it” (paragraph 4): ____________', 'a home'),
+]
+UNIT['synant'] += [
+    ('The opposite of “sad” (paragraph 4): ____________', 'happy'),
+    ('A word that means “rest” (paragraph 4): ____________', 'relax'),
+]
+UNIT['gpages'][0].insert(0, dict(kind='list', title='already or still? · already أم still؟', en='Complete with already or still.',
+    ar='أكمل/ي بـ already أو still.', tight=True,
+    items=['Don’t cook dinner for me. I have ____ eaten.', 'It’s ten o’clock, and Sami ____ hasn’t got up!',
+           'We have ____ bought the tickets for the trip.', 'My cousin ____ hasn’t answered my email.'],
+    key_label='already / still', key='1 already · 2 still · 3 already · 4 still'))
+UNIT['gpages'][1].insert(1, dict(kind='list', title='for or since? · for أم since؟', en='Complete with for or since.',
+    ar='أكمل/ي بـ for (مدّة) أو since (بداية).', tight=True,
+    items=['I have known Lina ____ 2018.', 'They have been waiting ____ two hours.',
+           'He has lived here ____ he was a child.', 'We haven’t seen Grandma ____ a long time.'],
+    key_label='for / since', key='1 since · 2 for · 3 since · 4 for'))
+UNIT['gpages'][1][-1]['items'] += ['Last summer, we (go) ____ to Jericho.', 'My brother (play) ____ football for three hours. He must be tired.']
+UNIT['writing'] = dict(
+    title='My progress report',
+    goal_ar='اكتبْ تقريرًا قصيرًا عن تقدُّمِك في هذا الفصلِ الدراسيّ، مثلَ تقريرِ وليد، في ثلاثِ فقراتٍ قصيرة.',
+    goal_en='Write a short report about your progress this term, like Waleed’s report, in three short paragraphs.',
+    steps=[('Paragraph 1: What have you been trying to do? When did you start? How is it going?', 'الفقرةُ الأولى: ماذا تحاولُ أن تفعلَ مؤخَّرًا؟ متى بدأت؟ وكيف تسيرُ أمورُك؟ (have been + V-ing)'),
+           ('Paragraph 2: What have you already done? Write two or three things.', 'الفقرةُ الثانية: ماذا أنجزتَ (already)؟ اذكرْ شيئين أو ثلاثة.'),
+           ('Paragraph 3: What still haven’t you done? Write two or three things.', 'الفقرةُ الثالثة: ما الذي لم تُنجزْه بعد (still haven’t)؟ اذكرْ شيئين أو ثلاثة.')],
+    useful=['I have been trying to …', 'since September', 'for three months', 'I have already …', 'I still haven’t …', 'I hope to …'],
+    prompt_en='Write your report (three short paragraphs).', prompt_ar='اكتبْ تقريرَك (ثلاثُ فقراتٍ قصيرة).', lines=13)

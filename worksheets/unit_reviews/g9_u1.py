@@ -129,3 +129,48 @@ UNIT = dict(
         ],
     ],
 )
+
+# ---- enrichment (2026-12): more reading and grammar questions + a writing task
+UNIT['tf'].append(('Rami and his family are visiting a small museum in Jerusalem.', 'T', ''))
+UNIT['mcq'] = [
+    ('Where do Rami’s grandparents live?', ['in Chicago', 'in a village near Ramallah', 'in Amman'], 'b'),
+    ('Who gives Rami a landing card?', ['the captain', 'the guide', 'a friendly attendant'], 'c'),
+    ('What time does the mini-bus leave the hotel?', ['at eight o’clock', 'at nine o’clock', 'at ten o’clock'], 'a'),
+]
+UNIT['comp'] += [
+    ('Why is Rami very excited?', 'Because it is his first visit.'),
+    ('What does Rami see out of the window?', 'He sees the desert below.'),
+]
+UNIT['ref'] = [
+    ('“He” in “He completes it carefully” (paragraph 2): ____________', 'Rami'),
+    ('“it” in “He completes it carefully” (paragraph 2): ____________', 'the landing card'),
+    ('“he” in “he says” (paragraph 4): ____________', 'Rami’s grandfather'),
+]
+UNIT['synant'] += [
+    ('A word that means “trip” (paragraph 1): ____________', 'visit'),
+    ('The opposite of “late” (paragraph 4): ____________', 'early'),
+]
+UNIT['gpages'][0].insert(0, dict(kind='list', title='Choose · اختر', en='Choose the correct form.', ar='اختر/ي الصيغةَ الصحيحة.', tight=True,
+    items=['The train to Jericho (leaves / is leaving) at 7:00 every morning.', 'Shh! The baby (sleeps / is sleeping).',
+           'We (fly / are flying) to Amman tomorrow. We booked the tickets last week.', 'My father (drives / is driving) to work every day.',
+           'Look! It (rains / is raining).'],
+    key_label='اختر', key='1 leaves · 2 is sleeping · 3 are flying · 4 drives · 5 is raining'))
+UNIT['gpages'][1].insert(1, dict(kind='rewrite', title='Negatives & questions · النفي والسؤال', en='Change the sentences as shown in brackets.',
+    ar='حوِّل/ي الجملَ كما هو مطلوبٌ بين القوسين.',
+    items=['They are visiting the museum tomorrow. (negative)', 'The bus leaves at 8:00. (question)',
+           'Rami is staying with his grandparents. (question)', 'The museum opens on Fridays. (negative)'],
+    key_label='النفي والسؤال', key=''))
+UNIT['gpages'][1][-1]['items'] += ['The plane (land) ____ in Amman at 3:15 tomorrow afternoon. It’s on the timetable.',
+                                   'Hurry up! Everybody (wait) ____ for you.']
+UNIT['writing'] = dict(
+    title='An email about your trip',
+    goal_ar='تخيّلْ أنّك وصلتَ إلى فلسطينَ في رحلة. اكتبْ رسالةً إلكترونيّةً قصيرةً إلى صديقٍ أو قريب: أخبرْه أنّك وصلتَ بسلام، وماذا ستفعلُ في الأيّامِ القادمة.',
+    goal_en='Imagine you have arrived in Palestine on a trip. Write a short email to a friend or a relative.',
+    steps=[('Start: To … / Subject … / Dear …,', 'ابدأْ بالبيانات: إلى مَن؟ وما الموضوع؟ ثمَّ التحيّة Dear …,'),
+           ('Paragraph 1: Say that you have arrived. Write about the journey.', 'الفقرةُ الأولى: قلْ إنّك وصلتَ بسلام، وصِفِ الرحلةَ باختصار.'),
+           ('Paragraph 2: Write your plans for the next days and the times on your schedule.', 'الفقرةُ الثانية: خططُك للأيّامِ القادمة (am / is / are + V-ing)، ومواعيدُ الجدول (المضارعُ البسيط).'),
+           ('Finish: Best wishes, + your name.', 'الخاتمة: Best wishes ثمَّ اسمُك.')],
+    useful=['We have arrived safely.', 'The journey was long, but …', 'Tomorrow we are visiting …', 'Next week I am staying with …',
+            'The bus leaves at …', 'The tour starts at …'],
+    frame='To: ______________ &nbsp;&nbsp; Subject: ______________<br>Dear ______________,',
+    prompt_en='Write your email (8–10 sentences).', prompt_ar='اكتبْ رسالتَك (8–10 جمل).', lines=10)

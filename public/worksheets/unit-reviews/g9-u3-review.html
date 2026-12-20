@@ -147,118 +147,144 @@
   .box .def + .formula{margin-top:6px}
   .gtitle{font-family:'Caveat',cursive;font-weight:700;color:var(--red);font-size:24px;direction:ltr;text-align:left;margin:2px 0 0}
   .ak-row .v b{color:var(--red)}
+  #flow{position:absolute;left:-9999px;top:0;width:210mm}
+  .wtask{border:2px dashed var(--blue);border-radius:15px 225px 15px 255px/255px 15px 225px 15px;padding:6px 12px;margin:6px 0;background:#fff}
+  .wtask .wt-h{font-family:'Marhey',cursive;color:var(--red);font-size:15px;direction:ltr;text-align:left}
+  ol.steps{direction:ltr;text-align:left;margin:3px 0;padding-left:22px}
+  ol.steps li{margin:2px 0;line-height:1.3}
+  .en-step{display:block;font-family:'Patrick Hand',cursive;font-size:15px;color:var(--blue-d)}
+  .ar-step{display:block;direction:rtl;text-align:left;font-size:13.5px;color:#444}
+  .para.frame{font-size:15px;line-height:1.7;padding:7px 12px}
+  .wlines .writeline{height:26px;margin:4px 0}
+  table.mini{width:auto;margin:2px auto;font-size:14px} table.mini td,table.mini th{padding:2px 10px}
   .ak-row .n{unicode-bidi:isolate}
 </style>
 </head>
 <body>
-<div class="page">
+<template id="page-tpl"><div class="page">
 <div class="washi"></div>
 <div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
 <div class="content">
-<div class="lesson-head">
+<div class="foot"><span class="nmslot"></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span class="pl" data-label="Unit 3 Review"></span></div>
+</div>
+</div>
+</template>
+<template id="first-head"><div class="lesson-head">
 <h1>Unit 3 Review</h1>
 <p class="subtitle">مراجعة الوحدة الثالثة — هناك شيءٌ ليس على ما يُرام</p>
 <svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#c22b1c" stroke-width="2.5" stroke-linecap="round"/></svg>
 <p class="levelline">English for Palestine 9 · Something Is Not Right</p>
 <div class="namedate"><span>Name: ______________</span><span>Date: ______________</span></div>
 </div>
+</template>
+<div id="flow">
 <div class="section">
 <div class="sec-head"><div class="badge red">1</div><div class="sec-title">Vocabulary · مفردات الوحدة</div></div>
 <table class="vocab"><tr><th>#</th><th>Word</th><th>المعنى</th><th>Synonym <span class="sy">=</span> / Antonym <span class="an">≠</span></th></tr><tr><td class="n">1</td><td class="w">calm down</td><td class="m">يهدأ · اهدأْ</td><td class="sa"><span class="sy">=</span> relax</td></tr><tr><td class="n">2</td><td class="w">collapse</td><td class="m">يسقطُ مغشيًّا عليه</td><td class="sa"><span class="sy">=</span> fall down</td></tr><tr><td class="n">3</td><td class="w">cover</td><td class="m">يُغطّي</td><td class="sa">—</td></tr><tr><td class="n">4</td><td class="w">first aid kit</td><td class="m">حقيبةُ الإسعافِ الأوّليّ</td><td class="sa">—</td></tr><tr><td class="n">5</td><td class="w">ground</td><td class="m">الأرض · أرضُ الملعب</td><td class="sa"><span class="sy">=</span> floor</td></tr><tr><td class="n">6</td><td class="w">lie</td><td class="m">يستلقي</td><td class="sa"><span class="an">≠</span> get up</td></tr><tr><td class="n">7</td><td class="w">pulse</td><td class="m">النبض</td><td class="sa"><span class="sy">=</span> heartbeat</td></tr><tr><td class="n">8</td><td class="w">right</td><td class="m">صحيح · على ما يُرام</td><td class="sa"><span class="sy">=</span> correct · <span class="an">≠</span> wrong</td></tr><tr><td class="n">9</td><td class="w">sweat</td><td class="m">يتعرَّق · العَرَق</td><td class="sa">—</td></tr><tr><td class="n">10</td><td class="w">thermal blanket</td><td class="m">بطّانيّةٌ تحفظُ حرارةَ الجسم</td><td class="sa">—</td></tr><tr><td class="n">11</td><td class="w">beat</td><td class="m">نبضة · ينبِض</td><td class="sa">—</td></tr><tr><td class="n">12</td><td class="w">chart</td><td class="m">مخطَّطٌ بيانيّ</td><td class="sa"><span class="sy">=</span> graph</td></tr><tr><td class="n">13</td><td class="w">gentle</td><td class="m">لطيف · خفيف</td><td class="sa"><span class="sy">=</span> soft</td></tr><tr><td class="n">14</td><td class="w">heart</td><td class="m">القلب</td><td class="sa">—</td></tr><tr><td class="n">15</td><td class="w">injury</td><td class="m">إصابة</td><td class="sa">—</td></tr><tr><td class="n">16</td><td class="w">out of breath</td><td class="m">لاهِث · مُنقطِعُ النَّفَس</td><td class="sa">—</td></tr><tr><td class="n">17</td><td class="w">rate</td><td class="m">مُعدَّل (heart rate)</td><td class="sa"><span class="sy">=</span> speed</td></tr><tr><td class="n">18</td><td class="w">sensible</td><td class="m">عاقل · حكيم</td><td class="sa"><span class="sy">=</span> wise · <span class="an">≠</span> silly</td></tr><tr><td class="n">19</td><td class="w">warm up</td><td class="m">يُحمّي جسمَه قبلَ الرياضة</td><td class="sa"><span class="an">≠</span> cool down</td></tr></table><p class="legend"><span class="sy">=</span> synonym (مرادف) &nbsp; · &nbsp; <span class="an">≠</span> antonym (ضدّ)</p></div>
-<div class="foot"><span class="nm">T. Wad Refae</span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 3 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ١ من ٦</span></span></div>
-
-</div>
-</div>
-<div class="page">
-<div class="washi"></div>
-<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
-<div class="content">
-<div class="ptitle">Let's Practise!</div>
-<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
-<div class="q">
+<div data-title="<div class=&quot;ptitle&quot;>Let's Practise!</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
 <div class="sec-head"><div class="badge blue">2</div><div class="sec-title">Fill in the blanks · املأ الفراغ</div></div>
 <p class="q-instr"><span class="en-line">Fill in the blanks with words from the word bank.</span><span class="ar-line">املأ/ي الفراغاتِ بكلماتٍ مناسبةٍ من بنكِ الكلمات.</span></p>
 <div class="wordbank"><b>بنك الكلمات · Word bank</b>out of breath &nbsp;·&nbsp; pulse &nbsp;·&nbsp; warm up &nbsp;·&nbsp; first aid kit &nbsp;·&nbsp; Calm down &nbsp;·&nbsp; sensible &nbsp;·&nbsp; collapse &nbsp;·&nbsp; injury</div><ol class="enlist"><li>After running up the stairs, I was completely <span class="blank"></span>.</li><li>The nurse put two fingers on my wrist to take my <span class="blank"></span>.</li><li>Always <span class="blank"></span> for ten minutes before you play football.</li><li>Our teacher keeps a <span class="blank"></span> in the classroom for small accidents.</li><li>“Don’t panic! <span class="blank"></span> and tell me what happened,” said the doctor.</li><li>It’s <span class="blank"></span> to drink plenty of water on a hot day.</li><li>The runner felt dizzy, and I was afraid he would <span class="blank"></span>.</li><li>Khalid can’t play today because of a knee <span class="blank"></span>.</li></ol></div>
 <div class="section">
 <div class="sec-head"><div class="badge red">3</div><div class="sec-title">Reading · القطعة</div></div>
 <p class="q-instr"><span class="en-line">Read the passage carefully, then answer the questions.</span><span class="ar-line">اقرأ/ي القطعةَ بعناية، ثمَّ أجب/أجيبي عن الأسئلةِ التي تليها.</span></p><div class="passage"><div class="pt">First Aid on Sports Day</div><p><span class="pn">1</span>It was the coldest morning of the year, but the school sports day went on as planned. Majed was running in the 800-metre race. He was faster than most of the other boys, but he didn’t warm up before the race, and he didn’t eat breakfast because he was too nervous.</p><p><span class="pn">2</span>Near the end of the race, Majed suddenly stopped. He was sweating and out of breath, and then he collapsed on the ground. “Calm down, everybody!” said Mr Hassan, the sports teacher, and he ran over with the first aid kit.</p><p><span class="pn">3</span>Mr Hassan checked Majed’s pulse. It was much faster than normal. He told Majed to lie still and covered him with a thermal blanket because the wind was too cold. After ten minutes, Majed felt better and sat up slowly.</p><p><span class="pn">4</span>Later, the school nurse explained, “Your heart was working too hard, and you weren’t strong enough to finish without food. The most sensible thing is to eat a good breakfast and to warm up gently before a race.” Majed smiled. “Next year I’ll be more careful — and I’ll still try to be the fastest runner in the school!”</p></div></div>
-<div class="foot"><span></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 3 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٢ من ٦</span></span></div>
-
-</div>
-</div>
-<div class="page">
-<div class="washi"></div>
-<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
-<div class="content">
-<div class="ptitle">Reading Check</div>
-<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
-<div class="q">
+<div data-title="<div class=&quot;ptitle&quot;>Reading Check</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
 <div class="sec-head"><div class="badge blue">4</div><div class="sec-title">True or False · صح أم خطأ</div></div>
 <p class="q-instr"><span class="en-line">Write ✔ for true or ✘ for false. Correct the false sentences.</span><span class="ar-line">ضع/ي ✔ للعبارةِ الصحيحة و✘ للخاطئة، ثمَّ صحّح/ي الخاطئة.</span></p>
-<ol class="enlist tight"><li>It was a very hot day. <span class="tf">( ✔ / ✘ )</span></li><li>Majed was faster than most of the other boys. <span class="tf">( ✔ / ✘ )</span></li><li>Majed ate a big breakfast before the race. <span class="tf">( ✔ / ✘ )</span></li><li>Mr Hassan covered Majed with a thermal blanket. <span class="tf">( ✔ / ✘ )</span></li><li>Majed’s pulse was slower than normal. <span class="tf">( ✔ / ✘ )</span></li></ol></div>
+<ol class="enlist tight"><li>It was a very hot day. <span class="tf">( ✔ / ✘ )</span></li><li>Majed was faster than most of the other boys. <span class="tf">( ✔ / ✘ )</span></li><li>Majed ate a big breakfast before the race. <span class="tf">( ✔ / ✘ )</span></li><li>Mr Hassan covered Majed with a thermal blanket. <span class="tf">( ✔ / ✘ )</span></li><li>Majed’s pulse was slower than normal. <span class="tf">( ✔ / ✘ )</span></li><li>Mr Hassan is the school nurse. <span class="tf">( ✔ / ✘ )</span></li></ol></div>
 <div class="q">
-<div class="sec-head"><div class="badge blue">5</div><div class="sec-title">Comprehension · أسئلة الفهم</div></div>
+<div class="sec-head"><div class="badge blue">5</div><div class="sec-title">Choose · اختر</div></div>
+<p class="q-instr"><span class="en-line">Choose the correct answer according to the passage.</span><span class="ar-line">اختر/ي الإجابةَ الصحيحةَ حسبَ القطعة.</span></p>
+<ol class="enlist tight"><li>Which race was Majed running in?<br><span class="choices"><span class="opt">a) the 100-metre race</span><span class="opt">b) the 400-metre race</span><span class="opt">c) the 800-metre race</span></span></li><li>Who ran over with the first aid kit?<br><span class="choices"><span class="opt">a) the school nurse</span><span class="opt">b) Mr Hassan</span><span class="opt">c) Majed’s father</span></span></li><li>How long was it before Majed felt better?<br><span class="choices"><span class="opt">a) two minutes</span><span class="opt">b) ten minutes</span><span class="opt">c) an hour</span></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">6</div><div class="sec-title">Comprehension · أسئلة الفهم</div></div>
 <p class="q-instr"><span class="en-line">Answer the questions from the passage.</span><span class="ar-line">أجب/أجيبي عن الأسئلةِ من القطعة.</span></p>
-<ol class="enlist tight"><li>Why didn’t Majed eat breakfast?<span class="ans"></span></li><li>What happened to Majed near the end of the race?<span class="ans"></span></li><li>Why did Mr Hassan cover Majed with a thermal blanket?<span class="ans"></span></li><li>What advice did the school nurse give?<span class="ans"></span></li></ol></div>
+<ol class="enlist tight"><li>Why didn’t Majed eat breakfast?<span class="ans"></span></li><li>What happened to Majed near the end of the race?<span class="ans"></span></li><li>Why did Mr Hassan cover Majed with a thermal blanket?<span class="ans"></span></li><li>What advice did the school nurse give?<span class="ans"></span></li><li>What did Mr Hassan check first?<span class="ans"></span></li><li>What does Majed want to be next year?<span class="ans"></span></li></ol></div>
 <div class="q">
-<div class="sec-head"><div class="badge blue">6</div><div class="sec-title">Synonyms & Antonyms · المرادف والضدّ</div></div>
+<div class="sec-head"><div class="badge blue">7</div><div class="sec-title">What does it refer to? · على مَن/ماذا يعود؟</div></div>
+<p class="q-instr"><span class="en-line">What do the words in “ ” refer to?</span><span class="ar-line">على مَن أو على ماذا تعودُ الكلماتُ بين علامتَي التنصيص؟</span></p>
+<ol class="enlist tight"><li>“He” in “He was faster than most of the other boys” (paragraph 1): ____________</li><li>“It” in “It was much faster than normal” (paragraph 3): ____________</li><li>“you” in “you weren’t strong enough” (paragraph 4): ____________</li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">8</div><div class="sec-title">Synonyms & Antonyms · المرادف والضدّ</div></div>
 <p class="q-instr"><span class="en-line">Find words in the passage that mean the same or the opposite.</span><span class="ar-line">استخرج/ي من القطعةِ كلماتٍ بمعنى الكلماتِ التالية أو بعكسِها.</span></p>
-<ol class="enlist tight"><li>A word that means “fell down suddenly” (paragraph 2): ____________</li><li>A word that means “heartbeat” (paragraph 3): ____________</li><li>The opposite of “silly” (paragraph 4): ____________</li><li>A word that means “softly” (paragraph 4): ____________</li></ol></div>
-<div class="foot"><span></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 3 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٣ من ٦</span></span></div>
-
-</div>
-</div>
-<div class="page">
-<div class="washi"></div>
-<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
-<div class="content">
-<div class="ptitle">Grammar · القواعد</div>
-<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
-<div class="section">
-<div class="sec-head"><div class="badge red">7</div><div class="sec-title">Comparatives & Superlatives · المقارنة والتفضيل</div></div>
+<ol class="enlist tight"><li>A word that means “fell down suddenly” (paragraph 2): ____________</li><li>A word that means “heartbeat” (paragraph 3): ____________</li><li>The opposite of “silly” (paragraph 4): ____________</li><li>A word that means “softly” (paragraph 4): ____________</li><li>The opposite of “quickly” (paragraph 3): ____________</li><li>The opposite of “worse” (paragraph 3): ____________</li></ol></div>
+<div data-title="<div class=&quot;ptitle&quot;>Grammar · القواعد</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="section">
+<div class="sec-head"><div class="badge red">9</div><div class="sec-title">Comparatives & Superlatives · المقارنة والتفضيل</div></div>
 <div class="box"><p class="def">للمقارنةِ بينَ اثنين نستعملُ صيغةَ المقارنة + <span class="en">than</span>، وللأوّلِ بينَ الجميع <span class="en">the + -est / the most</span>. الصفاتُ والظروفُ <span class="hl-y">القصيرة</span> تأخذُ <span class="en">-er / -est</span>، و<span class="hl-g">الطويلة</span> وأغلبُ الظروف <span class="en">more / most</span>. وللتساوي نستعملُ <span class="en">as … as</span>، ولعدمِه <span class="en">not as … as</span>.<span class="en-fact">Short words: -er / -est · long words and -ly adverbs: more / most · equal: as … as · not equal: not as … as.</span></p><div class="formula">fast → fast<span class="ing">er</span> than → the fast<span class="ing">est</span> &nbsp;|&nbsp; carefully → <span class="ing">more</span> carefully → the <span class="ing">most</span> carefully</div></div><table><tr><th>Adjective / Adverb</th><th>Comparative</th><th>Superlative</th></tr><tr><td class="en">fast</td><td class="en">faster</td><td class="en">the fastest</td></tr><tr><td class="en">healthy</td><td class="en">healthier</td><td class="en">the healthiest</td></tr><tr><td class="en">carefully</td><td class="en">more carefully</td><td class="en">the most carefully</td></tr><tr><td class="en">good / well</td><td class="en"><b>better</b></td><td class="en"><b>the best</b></td></tr><tr><td class="en">bad / badly</td><td class="en"><b>worse</b></td><td class="en"><b>the worst</b></td></tr></table><div class="rule-ex">✔ Majed runs <b>faster than</b> Fuad.<br>✔ Yasser doesn’t swim <b>as well as</b> Majed.</div></div>
 <div class="section">
-<div class="sec-head"><div class="badge red">8</div><div class="sec-title">too · (not) … enough</div></div>
+<div class="sec-head"><div class="badge red">10</div><div class="sec-title">too · (not) … enough</div></div>
 <div class="box"><p class="def"><span class="en">too</span> + صفة/ظرف = <span class="hl-p">أكثرُ من اللازم</span> (فيه مشكلة). <span class="en">not</span> + صفة/ظرف + <span class="en">enough</span> = <span class="hl-y">أقلُّ من اللازم</span>. و<span class="en">enough</span> + اسم = كمّيّةٌ كافية. ويمكنُ أن نضيفَ <span class="en">for</span> + شخص، أو <span class="en">to</span> + فعل.<span class="en-fact">too + adj/adv = more than the right amount · not + adj/adv + enough = less than the right amount · enough + noun.</span></p><div class="formula"><span class="ing">too</span> + adj/adv (+ for sb / to + verb) &nbsp;|&nbsp; (not) + adj/adv + <span class="ing">enough</span> (+ to + verb)</div></div><div class="rule-ex">✔ This shirt is <b>too big for</b> me.<br>✔ He isn’t <b>strong enough to</b> lift the box.<br>✔ We didn’t drink <b>enough water</b>.</div></div>
-<div class="sticky"><div class="lbl">&#10022; تذكّر/ي دائمًا · Remember</div><div class="txt">اثنان ← <span class="en">-er / more … than</span> · الجميع ← <span class="en">the -est / the most</span> · أكثرُ من اللازم ← <span class="en">too</span> · أقلُّ من اللازم ← <span class="en">not … enough</span><span class="en-fact">Two things → comparative + than · all → the superlative · too much → too · too little → not … enough.</span></div></div><div class="foot"><span></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 3 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٤ من ٦</span></span></div>
-
-</div>
-</div>
-<div class="page">
-<div class="washi"></div>
-<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
-<div class="content">
-<div class="ptitle">Grammar Practice</div>
-<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
-<div class="q">
-<div class="sec-head"><div class="badge blue">9</div><div class="sec-title">Choose · اختر</div></div>
+<div class="sticky"><div class="lbl">&#10022; تذكّر/ي دائمًا · Remember</div><div class="txt">اثنان ← <span class="en">-er / more … than</span> · الجميع ← <span class="en">the -est / the most</span> · أكثرُ من اللازم ← <span class="en">too</span> · أقلُّ من اللازم ← <span class="en">not … enough</span><span class="en-fact">Two things → comparative + than · all → the superlative · too much → too · too little → not … enough.</span></div></div><div data-title="<div class=&quot;ptitle&quot;>Grammar Practice</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
+<div class="sec-head"><div class="badge blue">11</div><div class="sec-title">Choose · اختر</div></div>
 <p class="q-instr"><span class="en-line">Choose the correct form.</span><span class="ar-line">اختر/ي الصيغةَ الصحيحة.</span></p>
 <ol class="enlist tight"><li>Yasser is (taller / tallest) than Fuad.</li><li>Majed is the (better / best) player in the team.</li><li>Fuad runs (more slowly / slowlier) than Majed.</li><li>This is the (most healthy / healthiest) meal on the menu.</li><li>Yasser can’t swim as (fast / faster) as Majed.</li></ol></div>
 <div class="q">
-<div class="sec-head"><div class="badge blue">10</div><div class="sec-title">Complete · أكمل</div></div>
+<div class="sec-head"><div class="badge blue">12</div><div class="sec-title">Complete · أكمل</div></div>
 <p class="q-instr"><span class="en-line">Complete with the comparative or the superlative of the words in brackets.</span><span class="ar-line">أكمل/ي بصيغةِ المقارنةِ أو التفضيلِ للكلماتِ بين القوسين.</span></p>
 <ol class="enlist"><li>My pulse is <span class="blank"></span> (fast) after running than before.</li><li>Walking is <span class="blank"></span> (good) for your heart than watching TV.</li><li>That was the <span class="blank"></span> (bad) injury of the season.</li><li>Please drive <span class="blank"></span> (carefully) — the road is wet.</li></ol></div>
 <div class="q">
-<div class="sec-head"><div class="badge blue">11</div><div class="sec-title">too or enough? · too أم enough؟</div></div>
+<div class="sec-head"><div class="badge blue">13</div><div class="sec-title">too or enough? · too أم enough؟</div></div>
 <p class="q-instr"><span class="en-line">Join the sentences with too or enough.</span><span class="ar-line">اربط/ي الجملتين باستعمالِ الكلمةِ بين القوسين.</span></p>
 <ol class="enlist"><li>The shirt is very small. I can’t wear it. (too)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>Sami isn’t tall. He can’t reach the shelf. (enough)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>The tea is very hot. I can’t drink it. (too)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li></ol></div>
-<div class="foot"><span></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 3 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٥ من ٦</span></span></div>
-
-</div>
-</div>
-<div class="page">
-<div class="washi"></div>
-<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
-<div class="content">
-<div class="ptitle">Grammar Practice</div>
-<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
 <div class="q">
-<div class="sec-head"><div class="badge blue">12</div><div class="sec-title">Correct the words · صحّح الكلمات</div></div>
+<div class="sec-head"><div class="badge blue">14</div><div class="sec-title">as … as · مثل</div></div>
+<p class="q-instr"><span class="en-line">Write sentences with as … as or not as … as.</span><span class="ar-line">اكتب/ي جملًا بـ as … as أو not as … as.</span></p>
+<ol class="enlist"><li>Sami: 150 cm · Ali: 150 cm (tall)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>Fuad: 100 m in 15 seconds · Majed: 100 m in 13 seconds (Fuad / run / fast)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>My bag: 3 kg · your bag: 5 kg (heavy)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">15</div><div class="sec-title">too or enough? · too أم enough؟</div></div>
+<p class="q-instr"><span class="en-line">Complete with too or enough.</span><span class="ar-line">أكمل/ي بـ too أو enough.</span></p>
+<ol class="enlist tight"><li>I can’t buy this phone. It’s <span class="blank"></span> expensive.</li><li>The water isn’t warm <span class="blank"></span> to swim in.</li><li>He was <span class="blank"></span> tired to finish the race.</li><li>Do we have <span class="blank"></span> chairs for everybody?</li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">16</div><div class="sec-title">Correct the words · صحّح الكلمات</div></div>
 <p class="q-instr"><span class="en-line">Correct the words between brackets.</span><span class="ar-line">صحّح/ي الكلماتِ بين القوسين حسبَ القاعدة.</span></p>
-<ol class="enlist"><li>Majed is the (fast) <span class="blank"></span> runner in our class.</li><li>Today I feel (good) <span class="blank"></span> than yesterday.</li><li>This box is (heavy) <span class="blank"></span> for me. I can’t carry it.</li><li>He didn’t run (fast / enough) <span class="blank"></span> to win the race.</li><li>Yasser speaks English (fluently) <span class="blank"></span> than his brother.</li><li>Is your cold (bad) <span class="blank"></span> today than yesterday?</li></ol></div>
-<div class="foot"><span class="nm">T. Wad Refae</span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 3 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٦ من ٦</span></span></div>
-
+<ol class="enlist"><li>Majed is the (fast) <span class="blank"></span> runner in our class.</li><li>Today I feel (good) <span class="blank"></span> than yesterday.</li><li>This box is (heavy) <span class="blank"></span> for me. I can’t carry it.</li><li>He didn’t run (fast / enough) <span class="blank"></span> to win the race.</li><li>Yasser speaks English (fluently) <span class="blank"></span> than his brother.</li><li>Is your cold (bad) <span class="blank"></span> today than yesterday?</li><li>This is the (good) <span class="blank"></span> day of my life!</li><li>Kate runs (slowly) <span class="blank"></span> than Steve.</li></ol></div>
+<div data-title="<div class=&quot;ptitle&quot; style=&quot;color:var(--red)&quot;>Writing · الكتابة</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#c22b1c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="section">
+<div class="sec-head"><div class="badge red">17</div><div class="sec-title">Writing · الكتابة — A report on two heart tests</div></div>
+<div class="box"><p class="def">اكتبْ فقرةً تقارنُ فيها بينَ نتائجِ فحصِ القلبِ لعليٍّ وسامي، معتمدًا على الجدولِ أدناه.<span class="en-fact">Write a paragraph that compares the heart tests of Ali and Sami. Use the table.</span></p></div><div class="wtask"><div class="wt-h">What do I need to do? · ماذا أكتب؟</div><ol class="steps"><li><span class="en-step">Write the title: Checking heart rates and fitness</span><span class="ar-step">اكتبِ العنوان.</span></li><li><span class="en-step">Start with a topic sentence: The tests on Ali and Sami produced the following information.</span><span class="ar-step">ابدأْ بجملةٍ تقدِّمُ موضوعَ الفقرة.</span></li><li><span class="en-step">Compare them before exercise, after exercise, and the time to get back to normal.</span><span class="ar-step">قارِنْ بالترتيب: قبلَ التمرين، ثمَّ بعدَه، ثمَّ المدّةُ حتّى يعودَ النبضُ طبيعيًّا.</span></li><li><span class="en-step">Finish: Who is fitter? Why?</span><span class="ar-step">اختمْ: مَن الأكثرُ لياقة؟ ولماذا؟</span></li></ol></div><div class="wordbank"><b>عباراتٌ تساعدُك · Useful language</b>Before exercise, … &nbsp;·&nbsp; After exercise, … &nbsp;·&nbsp; … , but … &nbsp;·&nbsp; However, … &nbsp;·&nbsp; faster / slower than &nbsp;·&nbsp; higher / lower than &nbsp;·&nbsp; … is fitter than …</div></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">18</div><div class="sec-title">Write · اكتب</div></div>
+<p class="q-instr"><span class="en-line">Write your paragraph (6–8 sentences).</span><span class="ar-line">اكتبْ فقرتَك (6–8 جمل).</span></p>
+<div class="para frame"><table class="mini"><tr><th></th><th>Ali</th><th>Sami</th></tr><tr><td>Heart rate before exercise</td><td>70</td><td>64</td></tr><tr><td>Heart rate after exercise</td><td>150</td><td>128</td></tr><tr><td>Back to normal after</td><td>4 minutes</td><td>2 minutes</td></tr></table></div><div class="wlines"><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div></div></div>
 </div>
-</div>
+<script>
+(function(){
+  function paginate(){
+    var flow=document.getElementById('flow'); if(!flow) return;
+    var tpl=document.getElementById('page-tpl').innerHTML, blocks=[].slice.call(flow.children), pages=[], cur=null, title='';
+    function newPage(t, first){
+      var w=document.createElement('div'); w.innerHTML=tpl; var pg=w.firstElementChild; document.body.insertBefore(pg, flow);
+      var c=pg.querySelector('.content'), f=c.querySelector('.foot');
+      if(first){ var h=document.getElementById('first-head'); c.insertBefore(h.content.cloneNode(true), f); }
+      else { var d=document.createElement('div'); d.innerHTML=t; while(d.firstChild) c.insertBefore(d.firstChild, f); }
+      cur={pg:pg,c:c,f:f,n:0}; pages.push(cur); return cur;
+    }
+    function over(p){ return p.c.scrollHeight > p.c.clientHeight + 1; }
+    newPage('', true);
+    blocks.forEach(function(b){
+      if(b.dataset.title){ title=b.dataset.title; if(cur.n) newPage(title); }
+      cur.c.insertBefore(b, cur.f); cur.n++;
+      if(over(cur) && cur.n>1){ cur.c.removeChild(b); cur.n--; newPage(title); cur.c.insertBefore(b, cur.f); cur.n++; }
+    });
+    flow.remove();
+    var total=pages.length, ar=function(n){ return String(n).replace(/[0-9]/g,function(d){ return '٠١٢٣٤٥٦٧٨٩'[d]; }); };
+    pages.forEach(function(p,i){
+      p.f.querySelector('.pl').innerHTML=p.f.querySelector('.pl').dataset.label+' · <span dir="rtl" style="unicode-bidi:isolate">صفحة '+ar(i+1)+' من '+ar(total)+'</span>';
+      if(i===0||i===total-1) p.f.querySelector('.nmslot').innerHTML='<span class="nm">T. Wad Refae</span>';
+    });
+    document.body.dataset.paginated='1';
+  }
+  (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(paginate);
+})();
+</script>
 </body>
 </html>

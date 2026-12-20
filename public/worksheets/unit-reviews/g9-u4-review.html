@@ -147,118 +147,144 @@
   .box .def + .formula{margin-top:6px}
   .gtitle{font-family:'Caveat',cursive;font-weight:700;color:var(--red);font-size:24px;direction:ltr;text-align:left;margin:2px 0 0}
   .ak-row .v b{color:var(--red)}
+  #flow{position:absolute;left:-9999px;top:0;width:210mm}
+  .wtask{border:2px dashed var(--blue);border-radius:15px 225px 15px 255px/255px 15px 225px 15px;padding:6px 12px;margin:6px 0;background:#fff}
+  .wtask .wt-h{font-family:'Marhey',cursive;color:var(--red);font-size:15px;direction:ltr;text-align:left}
+  ol.steps{direction:ltr;text-align:left;margin:3px 0;padding-left:22px}
+  ol.steps li{margin:2px 0;line-height:1.3}
+  .en-step{display:block;font-family:'Patrick Hand',cursive;font-size:15px;color:var(--blue-d)}
+  .ar-step{display:block;direction:rtl;text-align:left;font-size:13.5px;color:#444}
+  .para.frame{font-size:15px;line-height:1.7;padding:7px 12px}
+  .wlines .writeline{height:26px;margin:4px 0}
+  table.mini{width:auto;margin:2px auto;font-size:14px} table.mini td,table.mini th{padding:2px 10px}
   .ak-row .n{unicode-bidi:isolate}
 </style>
 </head>
 <body>
-<div class="page">
+<template id="page-tpl"><div class="page">
 <div class="washi"></div>
 <div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
 <div class="content">
-<div class="lesson-head">
+<div class="foot"><span class="nmslot"></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span class="pl" data-label="Unit 4 Review"></span></div>
+</div>
+</div>
+</template>
+<template id="first-head"><div class="lesson-head">
 <h1>Unit 4 Review</h1>
 <p class="subtitle">مراجعة الوحدة الرابعة — قائدٌ عظيم</p>
 <svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#c22b1c" stroke-width="2.5" stroke-linecap="round"/></svg>
 <p class="levelline">English for Palestine 9 · A Great Leader</p>
 <div class="namedate"><span>Name: ______________</span><span>Date: ______________</span></div>
 </div>
+</template>
+<div id="flow">
 <div class="section">
 <div class="sec-head"><div class="badge red">1</div><div class="sec-title">Vocabulary · مفردات الوحدة</div></div>
 <table class="vocab"><tr><th>#</th><th>Word</th><th>المعنى</th><th>Synonym <span class="sy">=</span> / Antonym <span class="an">≠</span></th></tr><tr><td class="n">1</td><td class="w">anyway</td><td class="m">على أيّةِ حال</td><td class="sa">—</td></tr><tr><td class="n">2</td><td class="w">as well as</td><td class="m">بالإضافةِ إلى · فضلًا عن</td><td class="sa">—</td></tr><tr><td class="n">3</td><td class="w">behave</td><td class="m">يتصرَّف · يسلك</td><td class="sa">—</td></tr><tr><td class="n">4</td><td class="w">certainly</td><td class="m">بالتأكيد · حقًّا</td><td class="sa"><span class="sy">=</span> definitely</td></tr><tr><td class="n">5</td><td class="w">enemy</td><td class="m">عدوّ</td><td class="sa"><span class="an">≠</span> friend</td></tr><tr><td class="n">6</td><td class="w">fair</td><td class="m">عادلٌ · مُنصِف</td><td class="sa"><span class="an">≠</span> unfair</td></tr><tr><td class="n">7</td><td class="w">get on (a bus)</td><td class="m">يصعدُ (الحافلة)</td><td class="sa"><span class="an">≠</span> get off</td></tr><tr><td class="n">8</td><td class="w">leader</td><td class="m">قائد</td><td class="sa">—</td></tr><tr><td class="n">9</td><td class="w">remind</td><td class="m">يُذكِّر</td><td class="sa">—</td></tr><tr><td class="n">10</td><td class="w">ruler</td><td class="m">حاكم</td><td class="sa"><span class="sy">=</span> king</td></tr><tr><td class="n">11</td><td class="w">battle</td><td class="m">معركة</td><td class="sa"><span class="sy">=</span> fight</td></tr><tr><td class="n">12</td><td class="w">defeat</td><td class="m">يَهزِم</td><td class="sa"><span class="sy">=</span> beat</td></tr><tr><td class="n">13</td><td class="w">die</td><td class="m">يموت</td><td class="sa"><span class="an">≠</span> live</td></tr><tr><td class="n">14</td><td class="w">God</td><td class="m">الله · إله</td><td class="sa">—</td></tr><tr><td class="n">15</td><td class="w">peace</td><td class="m">سلام</td><td class="sa"><span class="an">≠</span> war</td></tr><tr><td class="n">16</td><td class="w">prophet</td><td class="m">نبيّ</td><td class="sa">—</td></tr><tr><td class="n">17</td><td class="w">respect</td><td class="m">يحترم · احترام</td><td class="sa">—</td></tr><tr><td class="n">18</td><td class="w">crusade</td><td class="m">حملةٌ صليبيّة</td><td class="sa">—</td></tr><tr><td class="n">19</td><td class="w">believe</td><td class="m">يؤمن · يعتقد</td><td class="sa"><span class="sy">=</span> think</td></tr><tr><td class="n">20</td><td class="w">free</td><td class="m">حُرّ · يُحرِّر</td><td class="sa">—</td></tr></table><p class="legend"><span class="sy">=</span> synonym (مرادف) &nbsp; · &nbsp; <span class="an">≠</span> antonym (ضدّ)</p></div>
-<div class="foot"><span class="nm">T. Wad Refae</span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 4 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ١ من ٦</span></span></div>
-
-</div>
-</div>
-<div class="page">
-<div class="washi"></div>
-<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
-<div class="content">
-<div class="ptitle">Let's Practise!</div>
-<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
-<div class="q">
+<div data-title="<div class=&quot;ptitle&quot;>Let's Practise!</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
 <div class="sec-head"><div class="badge blue">2</div><div class="sec-title">Fill in the blanks · املأ الفراغ</div></div>
 <p class="q-instr"><span class="en-line">Fill in the blanks with words from the word bank.</span><span class="ar-line">املأ/ي الفراغاتِ بكلماتٍ مناسبةٍ من بنكِ الكلمات.</span></p>
 <div class="wordbank"><b>بنك الكلمات · Word bank</b>leader &nbsp;·&nbsp; enemies &nbsp;·&nbsp; fair &nbsp;·&nbsp; battle &nbsp;·&nbsp; defeated &nbsp;·&nbsp; peace &nbsp;·&nbsp; reminds &nbsp;·&nbsp; behave</div><ol class="enlist"><li>A good <span class="blank"></span> listens to the people and makes wise decisions.</li><li>Salah Al-Din was <span class="blank"></span> to everyone — rich and poor.</li><li>The two armies met in a great <span class="blank"></span> near Tiberias.</li><li>Salah Al-Din’s army <span class="blank"></span> the Crusaders at Hittin in 1187.</li><li>Even his <span class="blank"></span> respected him because he kept his word.</li><li>After many years of war, people wanted to live in <span class="blank"></span>.</li><li>This old photo <span class="blank"></span> me of my first day at school.</li><li>Our teacher asked us to <span class="blank"></span> well on the school trip.</li></ol></div>
 <div class="section">
 <div class="sec-head"><div class="badge red">3</div><div class="sec-title">Reading · القطعة</div></div>
 <p class="q-instr"><span class="en-line">Read the passage carefully, then answer the questions.</span><span class="ar-line">اقرأ/ي القطعةَ بعناية، ثمَّ أجب/أجيبي عن الأسئلةِ التي تليها.</span></p><div class="passage"><div class="pt">A Fair Leader</div><p><span class="pn">1</span>Salah Al-Din was born in Tikrit in 1137. When he was a young man, he joined his uncle’s army, and soon people noticed that he was a brave and fair leader. By 1174, he had become the ruler of Egypt and Syria.</p><p><span class="pn">2</span>At that time, the Crusaders were ruling Jerusalem. They had taken the city in 1099, and many people there were living in fear. Salah Al-Din believed that the city should be free again.</p><p><span class="pn">3</span>In July 1187, while the Crusader army was marching across the hot, dry hills near Tiberias, Salah Al-Din’s soldiers attacked it. The Crusaders were very thirsty because they had not found any water. Salah Al-Din defeated them at the Battle of Hittin, and a few months later he entered Jerusalem.</p><p><span class="pn">4</span>Salah Al-Din behaved very differently from the Crusaders. They had killed many people when they captured the city, but he let the people leave safely, and he respected the holy places of all religions. Even his enemies respected him. When he died in Damascus in 1193, he had given most of his money to the poor.</p></div></div>
-<div class="foot"><span></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 4 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٢ من ٦</span></span></div>
-
-</div>
-</div>
-<div class="page">
-<div class="washi"></div>
-<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
-<div class="content">
-<div class="ptitle">Reading Check</div>
-<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
-<div class="q">
+<div data-title="<div class=&quot;ptitle&quot;>Reading Check</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
 <div class="sec-head"><div class="badge blue">4</div><div class="sec-title">True or False · صح أم خطأ</div></div>
 <p class="q-instr"><span class="en-line">Write ✔ for true or ✘ for false. Correct the false sentences.</span><span class="ar-line">ضع/ي ✔ للعبارةِ الصحيحة و✘ للخاطئة، ثمَّ صحّح/ي الخاطئة.</span></p>
-<ol class="enlist tight"><li>Salah Al-Din was born in Damascus. <span class="tf">( ✔ / ✘ )</span></li><li>The Crusaders had taken Jerusalem in 1099. <span class="tf">( ✔ / ✘ )</span></li><li>The Crusader soldiers had plenty of water at Hittin. <span class="tf">( ✔ / ✘ )</span></li><li>Salah Al-Din let the people of Jerusalem leave safely. <span class="tf">( ✔ / ✘ )</span></li><li>Salah Al-Din’s enemies did not respect him. <span class="tf">( ✔ / ✘ )</span></li></ol></div>
+<ol class="enlist tight"><li>Salah Al-Din was born in Damascus. <span class="tf">( ✔ / ✘ )</span></li><li>The Crusaders had taken Jerusalem in 1099. <span class="tf">( ✔ / ✘ )</span></li><li>The Crusader soldiers had plenty of water at Hittin. <span class="tf">( ✔ / ✘ )</span></li><li>Salah Al-Din let the people of Jerusalem leave safely. <span class="tf">( ✔ / ✘ )</span></li><li>Salah Al-Din’s enemies did not respect him. <span class="tf">( ✔ / ✘ )</span></li><li>Salah Al-Din died in Damascus. <span class="tf">( ✔ / ✘ )</span></li></ol></div>
 <div class="q">
-<div class="sec-head"><div class="badge blue">5</div><div class="sec-title">Comprehension · أسئلة الفهم</div></div>
+<div class="sec-head"><div class="badge blue">5</div><div class="sec-title">Choose · اختر</div></div>
+<p class="q-instr"><span class="en-line">Choose the correct answer according to the passage.</span><span class="ar-line">اختر/ي الإجابةَ الصحيحةَ حسبَ القطعة.</span></p>
+<ol class="enlist tight"><li>When did the Crusaders take Jerusalem?<br><span class="choices"><span class="opt">a) in 1099</span><span class="opt">b) in 1137</span><span class="opt">c) in 1187</span></span></li><li>Where did the Battle of Hittin happen?<br><span class="choices"><span class="opt">a) near Damascus</span><span class="opt">b) near Tiberias</span><span class="opt">c) near Tikrit</span></span></li><li>What did Salah Al-Din give to the poor?<br><span class="choices"><span class="opt">a) his horses</span><span class="opt">b) most of his money</span><span class="opt">c) his palace</span></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">6</div><div class="sec-title">Comprehension · أسئلة الفهم</div></div>
 <p class="q-instr"><span class="en-line">Answer the questions from the passage.</span><span class="ar-line">أجب/أجيبي عن الأسئلةِ من القطعة.</span></p>
-<ol class="enlist tight"><li>What had Salah Al-Din become by 1174?<span class="ans"></span></li><li>What was the Crusader army doing when Salah Al-Din’s soldiers attacked it?<span class="ans"></span></li><li>Why were the Crusaders thirsty?<span class="ans"></span></li><li>How did Salah Al-Din behave differently from the Crusaders?<span class="ans"></span></li></ol></div>
+<ol class="enlist tight"><li>What had Salah Al-Din become by 1174?<span class="ans"></span></li><li>What was the Crusader army doing when Salah Al-Din’s soldiers attacked it?<span class="ans"></span></li><li>Why were the Crusaders thirsty?<span class="ans"></span></li><li>How did Salah Al-Din behave differently from the Crusaders?<span class="ans"></span></li><li>Whose army did Salah Al-Din join when he was a young man?<span class="ans"></span></li><li>What had the Crusaders done when they captured the city?<span class="ans"></span></li></ol></div>
 <div class="q">
-<div class="sec-head"><div class="badge blue">6</div><div class="sec-title">Synonyms & Antonyms · المرادف والضدّ</div></div>
+<div class="sec-head"><div class="badge blue">7</div><div class="sec-title">What does it refer to? · على مَن/ماذا يعود؟</div></div>
+<p class="q-instr"><span class="en-line">What do the words in “ ” refer to?</span><span class="ar-line">على مَن أو على ماذا تعودُ الكلماتُ بين علامتَي التنصيص؟</span></p>
+<ol class="enlist tight"><li>“he” in “he joined his uncle’s army” (paragraph 1): ____________</li><li>“They” in “They had taken the city in 1099” (paragraph 2): ____________</li><li>“it” in “Salah Al-Din’s soldiers attacked it” (paragraph 3): ____________</li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">8</div><div class="sec-title">Synonyms & Antonyms · المرادف والضدّ</div></div>
 <p class="q-instr"><span class="en-line">Find words in the passage that mean the same or the opposite.</span><span class="ar-line">استخرج/ي من القطعةِ كلماتٍ بمعنى الكلماتِ التالية أو بعكسِها.</span></p>
-<ol class="enlist tight"><li>A word that means “treating everyone in the same way” (paragraph 1): ____________</li><li>A word that means “not ruled by others” (paragraph 2): ____________</li><li>A word that means “beat (in a battle)” (paragraph 3): ____________</li><li>The opposite of “friends” (paragraph 4): ____________</li></ol></div>
-<div class="foot"><span></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 4 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٣ من ٦</span></span></div>
-
-</div>
-</div>
-<div class="page">
-<div class="washi"></div>
-<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
-<div class="content">
-<div class="ptitle">Grammar · القواعد</div>
-<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
-<div class="section">
-<div class="sec-head"><div class="badge red">7</div><div class="sec-title">Past Continuous & Past Simple · long & short actions</div></div>
+<ol class="enlist tight"><li>A word that means “treating everyone in the same way” (paragraph 1): ____________</li><li>A word that means “not ruled by others” (paragraph 2): ____________</li><li>A word that means “beat (in a battle)” (paragraph 3): ____________</li><li>The opposite of “friends” (paragraph 4): ____________</li><li>A word that means “not afraid” (paragraph 1): ____________</li><li>The opposite of “wet” (paragraph 3): ____________</li></ol></div>
+<div data-title="<div class=&quot;ptitle&quot;>Grammar · القواعد</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="section">
+<div class="sec-head"><div class="badge red">9</div><div class="sec-title">Past Continuous & Past Simple · long & short actions</div></div>
 <div class="box"><p class="def"><span class="hl-y">الماضي المستمرّ</span> لحدثٍ <span class="hl-y">طويلٍ</span> كانَ يجري في الماضي، و<span class="hl-g">الماضي البسيط</span> لحدثٍ <span class="hl-g">قصيرٍ</span> قطعَه أو حدثَ في أثنائه. نستعملُ <span class="en">while</span> مع الحدثِ الطويل، و<span class="en">when</span> مع الحدثِ القصيرِ غالبًا.<span class="en-fact">Past continuous = the long action in progress · past simple = the short action that happened during it. while + long action · when + short action.</span></p><div class="formula">while + was/were + V<span class="ing">-ing</span>, … + V2 &nbsp;|&nbsp; … was/were + V-ing <span class="ing">when</span> … + V2</div></div><div class="rule-ex">✔ <b>While</b> the army <b>was marching</b>, the soldiers <b>attacked</b>.<br>✔ I <b>was reading</b> <b>when</b> my brother <b>called</b>.</div></div>
 <div class="section">
-<div class="sec-head"><div class="badge red">8</div><div class="sec-title">Past Perfect · الماضي التامّ (earlier & later actions)</div></div>
+<div class="sec-head"><div class="badge red">10</div><div class="sec-title">Past Perfect · الماضي التامّ (earlier & later actions)</div></div>
 <div class="box"><p class="def">نستعملُ الماضيَ التامَّ للحدثِ <span class="hl-y">الأسبقِ</span> من حدثَين في الماضي، والماضيَ البسيطَ للحدثِ <span class="hl-g">اللاحق</span>. ويكثرُ مع <span class="en">after · before · when · by (1174)</span>، ومع <span class="en">because</span> لذكرِ السبب.<span class="en-fact">Past perfect = the earlier of two past actions; past simple = the later one. Often with after, before, when, by and because.</span></p><div class="formula">had + V<span class="ing">3</span> (earlier) &nbsp;→&nbsp; V2 (later)</div></div><table><tr><th>Earlier action (past perfect)</th><th>Later action (past simple)</th></tr><tr><td class="en">The Crusaders <b>had taken</b> the city in 1099.</td><td class="en">Salah Al-Din <b>freed</b> it in 1187.</td></tr><tr><td class="en">They <b>had not found</b> any water.</td><td class="en">They <b>were</b> very thirsty.</td></tr></table><div class="rule-ex">✔ <b>After</b> he <b>had become</b> ruler, he <b>took</b> Damascus.<br>✔ Sami couldn’t open the door <b>because</b> he <b>had lost</b> his key.</div></div>
-<div class="sticky"><div class="lbl">&#10022; تذكّر/ي دائمًا · Remember</div><div class="txt">طويلٌ في الماضي ← <span class="en">was/were + V-ing</span> · قصيرٌ ← <span class="en">V2</span> · الأسبقُ من حدثَين ← <span class="en">had + V3</span><span class="en-fact">Long action → past continuous · short action → past simple · the earlier action → past perfect.</span></div></div><div class="foot"><span></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 4 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٤ من ٦</span></span></div>
-
-</div>
-</div>
-<div class="page">
-<div class="washi"></div>
-<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
-<div class="content">
-<div class="ptitle">Grammar Practice</div>
-<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
+<div class="sticky"><div class="lbl">&#10022; تذكّر/ي دائمًا · Remember</div><div class="txt">طويلٌ في الماضي ← <span class="en">was/were + V-ing</span> · قصيرٌ ← <span class="en">V2</span> · الأسبقُ من حدثَين ← <span class="en">had + V3</span><span class="en-fact">Long action → past continuous · short action → past simple · the earlier action → past perfect.</span></div></div><div data-title="<div class=&quot;ptitle&quot;>Grammar Practice</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
+<div class="sec-head"><div class="badge blue">11</div><div class="sec-title">Choose · اختر</div></div>
+<p class="q-instr"><span class="en-line">Choose the correct form.</span><span class="ar-line">اختر/ي الصيغةَ الصحيحة.</span></p>
+<ol class="enlist tight"><li>When I arrived, my friends (had left / have left).</li><li>It (was raining / rained) when we left the house.</li><li>While she (cooked / was cooking), the phone rang.</li><li>He couldn’t pay because he (had forgotten / was forgetting) his purse.</li></ol></div>
 <div class="q">
-<div class="sec-head"><div class="badge blue">9</div><div class="sec-title">Long & short · طويل وقصير</div></div>
+<div class="sec-head"><div class="badge blue">12</div><div class="sec-title">Long & short · طويل وقصير</div></div>
 <p class="q-instr"><span class="en-line">Complete with the past continuous or the past simple.</span><span class="ar-line">أكمل/ي بالماضي المستمرِّ أو الماضي البسيط.</span></p>
 <ol class="enlist"><li>While I <span class="blank"></span> (read) about Salah Al-Din, my brother <span class="blank"></span> (call) me.</li><li>The soldiers <span class="blank"></span> (march) across the hills when the battle <span class="blank"></span> (start).</li><li>When the teacher <span class="blank"></span> (come) in, we <span class="blank"></span> (talk) about the trip.</li><li>Waleed <span class="blank"></span> (fall) while he <span class="blank"></span> (get) on the bus.</li></ol></div>
 <div class="q">
-<div class="sec-head"><div class="badge blue">10</div><div class="sec-title">Join the actions · اربط الحدثين</div></div>
+<div class="sec-head"><div class="badge blue">13</div><div class="sec-title">Join the actions · اربط الحدثين</div></div>
 <p class="q-instr"><span class="en-line">Join the two actions in one sentence. Use the past perfect for the earlier action.</span><span class="ar-line">اربط/ي الحدثين في جملةٍ واحدة، واستعمل/ي الماضيَ التامَّ للحدثِ الأسبق.</span></p>
 <ol class="enlist"><li>I finished my homework. Then I watched TV. (After …)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>The bus left. Then Jamie arrived at the bus stop. (When …)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>Sami lost his key. He couldn’t open the door. (… because …)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li></ol></div>
-<div class="foot"><span></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 4 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٥ من ٦</span></span></div>
-
-</div>
-</div>
-<div class="page">
-<div class="washi"></div>
-<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
-<div class="content">
-<div class="ptitle">Grammar Practice</div>
-<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
 <div class="q">
-<div class="sec-head"><div class="badge blue">11</div><div class="sec-title">Give a reason · اذكر السبب</div></div>
+<div class="sec-head"><div class="badge blue">14</div><div class="sec-title">Make questions · كوّن أسئلة</div></div>
+<p class="q-instr"><span class="en-line">Make questions in the past continuous.</span><span class="ar-line">كوِّن/ي أسئلةً بالماضي المستمرّ.</span></p>
+<ol class="enlist"><li>What / you / do / at seven o’clock yesterday evening?<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>Where / Jamie / go / when he lost the book?<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>What / the soldiers / do / when the battle started?<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">15</div><div class="sec-title">Give a reason · اذكر السبب</div></div>
 <p class="q-instr"><span class="en-line">Answer the questions. Use because + the past perfect.</span><span class="ar-line">أجب/أجيبي عن الأسئلةِ بـ because والماضي التامّ.</span></p>
 <ol class="enlist"><li>Why was Lina hungry? (not / eat breakfast)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>Why was the library dark? (everybody / go home)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>Why were the Crusaders thirsty? (not / find any water)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li></ol></div>
 <div class="q">
-<div class="sec-head"><div class="badge blue">12</div><div class="sec-title">Correct the verbs · صحّح الأفعال</div></div>
+<div class="sec-head"><div class="badge blue">16</div><div class="sec-title">Correct the verbs · صحّح الأفعال</div></div>
 <p class="q-instr"><span class="en-line">Correct the verbs between brackets.</span><span class="ar-line">صحّح/ي الأفعالَ بين القوسين حسبَ القاعدة.</span></p>
-<ol class="enlist"><li>While we (walk) <span class="blank"></span> to school, it started to rain.</li><li>When I arrived, the film (already / start) <span class="blank"></span>.</li><li>Salah Al-Din (free) <span class="blank"></span> Jerusalem in 1187.</li><li>She was sad because she (lose) <span class="blank"></span> her purse.</li><li>What (you / do) <span class="blank"></span> at eight o’clock last night?</li><li>The library (close) <span class="blank"></span> before Jamie got there.</li></ol></div>
-<div class="foot"><span class="nm">T. Wad Refae</span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 4 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٦ من ٦</span></span></div>
-
+<ol class="enlist"><li>While we (walk) <span class="blank"></span> to school, it started to rain.</li><li>When I arrived, the film (already / start) <span class="blank"></span>.</li><li>Salah Al-Din (free) <span class="blank"></span> Jerusalem in 1187.</li><li>She was sad because she (lose) <span class="blank"></span> her purse.</li><li>What (you / do) <span class="blank"></span> at eight o’clock last night?</li><li>The library (close) <span class="blank"></span> before Jamie got there.</li><li>By 1174, Salah Al-Din (become) <span class="blank"></span> the ruler of Egypt.</li><li>The children (play) <span class="blank"></span> in the garden when it started to snow.</li></ol></div>
+<div data-title="<div class=&quot;ptitle&quot; style=&quot;color:var(--red)&quot;>Writing · الكتابة</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#c22b1c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="section">
+<div class="sec-head"><div class="badge red">17</div><div class="sec-title">Writing · الكتابة — Write a story from notes</div></div>
+<div class="box"><p class="def">حوِّلِ الملاحظاتِ القصيرةَ أدناه إلى قصّةٍ كاملةٍ بضميرِ الغائب (she / her)، كما فعلنا في قصّةِ جيمي.<span class="en-fact">Turn the short notes below into a full story in the third person, like Jamie’s story.</span></p></div><div class="wtask"><div class="wt-h">What do I need to do? · ماذا أكتب؟</div><ol class="steps"><li><span class="en-step">Read the notes. Write full sentences in the past.</span><span class="ar-step">اقرأِ الملاحظاتِ واكتبْ جملًا كاملةً في الماضي.</span></li><li><span class="en-step">Use while + the past continuous for the long action.</span><span class="ar-step">استعملْ while مع الماضي المستمرّ للحدثِ الطويل.</span></li><li><span class="en-step">Use had + V3 for the earlier action.</span><span class="ar-step">استعملِ الماضيَ التامَّ (had + V3) للحدثِ الأسبق.</span></li><li><span class="en-step">Join your ideas with and, but, so, then, finally.</span><span class="ar-step">اربطْ أفكارَك بـ and وbut وso وthen وfinally.</span></li></ol></div><div class="wordbank"><b>عباراتٌ تساعدُك · Useful language</b>One Saturday morning, … &nbsp;·&nbsp; While she was … &nbsp;·&nbsp; She saw … &nbsp;·&nbsp; She had never … &nbsp;·&nbsp; Then … &nbsp;·&nbsp; Finally, …</div></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">18</div><div class="sec-title">Write · اكتب</div></div>
+<p class="q-instr"><span class="en-line">Write the story (8–10 sentences).</span><span class="ar-line">اكتبِ القصّة (8–10 جمل).</span></p>
+<div class="para frame"><b>Title: A lucky day</b><br>• Saturday morning — Lina / walk to the market with her little brother<br>• while / cross the road — see a purse on the ground<br>• look inside — find some money and an ID card<br>• take it to the police station<br>• the owner / already / report it lost — very happy — thank Lina</div><div class="wlines"><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div></div></div>
 </div>
-</div>
+<script>
+(function(){
+  function paginate(){
+    var flow=document.getElementById('flow'); if(!flow) return;
+    var tpl=document.getElementById('page-tpl').innerHTML, blocks=[].slice.call(flow.children), pages=[], cur=null, title='';
+    function newPage(t, first){
+      var w=document.createElement('div'); w.innerHTML=tpl; var pg=w.firstElementChild; document.body.insertBefore(pg, flow);
+      var c=pg.querySelector('.content'), f=c.querySelector('.foot');
+      if(first){ var h=document.getElementById('first-head'); c.insertBefore(h.content.cloneNode(true), f); }
+      else { var d=document.createElement('div'); d.innerHTML=t; while(d.firstChild) c.insertBefore(d.firstChild, f); }
+      cur={pg:pg,c:c,f:f,n:0}; pages.push(cur); return cur;
+    }
+    function over(p){ return p.c.scrollHeight > p.c.clientHeight + 1; }
+    newPage('', true);
+    blocks.forEach(function(b){
+      if(b.dataset.title){ title=b.dataset.title; if(cur.n) newPage(title); }
+      cur.c.insertBefore(b, cur.f); cur.n++;
+      if(over(cur) && cur.n>1){ cur.c.removeChild(b); cur.n--; newPage(title); cur.c.insertBefore(b, cur.f); cur.n++; }
+    });
+    flow.remove();
+    var total=pages.length, ar=function(n){ return String(n).replace(/[0-9]/g,function(d){ return '٠١٢٣٤٥٦٧٨٩'[d]; }); };
+    pages.forEach(function(p,i){
+      p.f.querySelector('.pl').innerHTML=p.f.querySelector('.pl').dataset.label+' · <span dir="rtl" style="unicode-bidi:isolate">صفحة '+ar(i+1)+' من '+ar(total)+'</span>';
+      if(i===0||i===total-1) p.f.querySelector('.nmslot').innerHTML='<span class="nm">T. Wad Refae</span>';
+    });
+    document.body.dataset.paginated='1';
+  }
+  (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(paginate);
+})();
+</script>
 </body>
 </html>

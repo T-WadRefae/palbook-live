@@ -18,7 +18,7 @@ const page = await browser.newPage();
 let bad = 0;
 for (const name of names) {
   await page.goto('file://' + join(DIR, name + '.html'), { waitUntil: 'networkidle' });
-  await page.evaluate(() => document.fonts.ready);
+  await page.waitForFunction(() => document.body.dataset.paginated === '1');
   const report = await page.evaluate(() =>
     [...document.querySelectorAll('.page')].map((pg, i) => {
       const c = pg.querySelector('.content');

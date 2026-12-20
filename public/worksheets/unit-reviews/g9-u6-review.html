@@ -147,118 +147,144 @@
   .box .def + .formula{margin-top:6px}
   .gtitle{font-family:'Caveat',cursive;font-weight:700;color:var(--red);font-size:24px;direction:ltr;text-align:left;margin:2px 0 0}
   .ak-row .v b{color:var(--red)}
+  #flow{position:absolute;left:-9999px;top:0;width:210mm}
+  .wtask{border:2px dashed var(--blue);border-radius:15px 225px 15px 255px/255px 15px 225px 15px;padding:6px 12px;margin:6px 0;background:#fff}
+  .wtask .wt-h{font-family:'Marhey',cursive;color:var(--red);font-size:15px;direction:ltr;text-align:left}
+  ol.steps{direction:ltr;text-align:left;margin:3px 0;padding-left:22px}
+  ol.steps li{margin:2px 0;line-height:1.3}
+  .en-step{display:block;font-family:'Patrick Hand',cursive;font-size:15px;color:var(--blue-d)}
+  .ar-step{display:block;direction:rtl;text-align:left;font-size:13.5px;color:#444}
+  .para.frame{font-size:15px;line-height:1.7;padding:7px 12px}
+  .wlines .writeline{height:26px;margin:4px 0}
+  table.mini{width:auto;margin:2px auto;font-size:14px} table.mini td,table.mini th{padding:2px 10px}
   .ak-row .n{unicode-bidi:isolate}
 </style>
 </head>
 <body>
-<div class="page">
+<template id="page-tpl"><div class="page">
 <div class="washi"></div>
 <div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
 <div class="content">
-<div class="lesson-head">
+<div class="foot"><span class="nmslot"></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span class="pl" data-label="Unit 6 Review"></span></div>
+</div>
+</div>
+</template>
+<template id="first-head"><div class="lesson-head">
 <h1>Unit 6 Review</h1>
 <p class="subtitle">مراجعة الوحدة السادسة — قصصُ نجاحٍ فلسطينيّة</p>
 <svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#c22b1c" stroke-width="2.5" stroke-linecap="round"/></svg>
 <p class="levelline">English for Palestine 9 · Palestinian Success Stories</p>
 <div class="namedate"><span>Name: ______________</span><span>Date: ______________</span></div>
 </div>
+</template>
+<div id="flow">
 <div class="section">
 <div class="sec-head"><div class="badge red">1</div><div class="sec-title">Vocabulary · مفردات الوحدة</div></div>
 <table class="vocab"><tr><th>#</th><th>Word</th><th>المعنى</th><th>Synonym <span class="sy">=</span> / Antonym <span class="an">≠</span></th></tr><tr><td class="n">1</td><td class="w">expert</td><td class="m">خبيرٌ · مختصّ</td><td class="sa"><span class="an">≠</span> beginner</td></tr><tr><td class="n">2</td><td class="w">geography</td><td class="m">الجغرافيا</td><td class="sa">—</td></tr><tr><td class="n">3</td><td class="w">identity</td><td class="m">هويّة</td><td class="sa">—</td></tr><tr><td class="n">4</td><td class="w">independent</td><td class="m">مستقلّ</td><td class="sa"><span class="sy">=</span> free</td></tr><tr><td class="n">5</td><td class="w">point (v)</td><td class="m">يُشيرُ · يتّجه</td><td class="sa">—</td></tr><tr><td class="n">6</td><td class="w">title</td><td class="m">عنوان (كتاب)</td><td class="sa"><span class="sy">=</span> name</td></tr><tr><td class="n">7</td><td class="w">towards</td><td class="m">نحوَ · باتّجاه</td><td class="sa"><span class="an">≠</span> away from</td></tr><tr><td class="n">8</td><td class="w">whole</td><td class="m">كاملٌ · بأكمله</td><td class="sa"><span class="sy">=</span> all</td></tr><tr><td class="n">9</td><td class="w">advantage</td><td class="m">ميزةٌ · فائدة</td><td class="sa"><span class="an">≠</span> disadvantage</td></tr><tr><td class="n">10</td><td class="w">by hand</td><td class="m">يدويًّا · باليد</td><td class="sa"><span class="an">≠</span> by machine</td></tr><tr><td class="n">11</td><td class="w">efficient(ly)</td><td class="m">فعّال · بكفاءة</td><td class="sa">—</td></tr><tr><td class="n">12</td><td class="w">factory</td><td class="m">مصنع</td><td class="sa">—</td></tr><tr><td class="n">13</td><td class="w">industry</td><td class="m">صناعة</td><td class="sa">—</td></tr><tr><td class="n">14</td><td class="w">marble</td><td class="m">رُخام</td><td class="sa">—</td></tr><tr><td class="n">15</td><td class="w">per cent (%)</td><td class="m">بالمئة (٪)</td><td class="sa">—</td></tr><tr><td class="n">16</td><td class="w">point (.)</td><td class="m">فاصلةٌ عشريّة</td><td class="sa">—</td></tr><tr><td class="n">17</td><td class="w">provide</td><td class="m">يُوفِّرُ · يُقدِّم</td><td class="sa"><span class="sy">=</span> give</td></tr><tr><td class="n">18</td><td class="w">quarry</td><td class="m">مَحجَرٌ · مَقلَعُ حجارة</td><td class="sa">—</td></tr></table><p class="legend"><span class="sy">=</span> synonym (مرادف) &nbsp; · &nbsp; <span class="an">≠</span> antonym (ضدّ)</p></div>
-<div class="foot"><span class="nm">T. Wad Refae</span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 6 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ١ من ٦</span></span></div>
-
-</div>
-</div>
-<div class="page">
-<div class="washi"></div>
-<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
-<div class="content">
-<div class="ptitle">Let's Practise!</div>
-<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
-<div class="q">
+<div data-title="<div class=&quot;ptitle&quot;>Let's Practise!</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
 <div class="sec-head"><div class="badge blue">2</div><div class="sec-title">Fill in the blanks · املأ الفراغ</div></div>
 <p class="q-instr"><span class="en-line">Fill in the blanks with words from the word bank.</span><span class="ar-line">املأ/ي الفراغاتِ بكلماتٍ مناسبةٍ من بنكِ الكلمات.</span></p>
 <div class="wordbank"><b>بنك الكلمات · Word bank</b>experts &nbsp;·&nbsp; independent &nbsp;·&nbsp; whole &nbsp;·&nbsp; by hand &nbsp;·&nbsp; quarry &nbsp;·&nbsp; factory &nbsp;·&nbsp; efficiently &nbsp;·&nbsp; provide</div><ol class="enlist"><li>Our new school books were written by teachers and other <span class="blank"></span>.</li><li>Every country wants to be free and <span class="blank"></span>.</li><li>The <span class="blank"></span> class went on the trip — nobody stayed at home.</li><li>In the past, stone was cut <span class="blank"></span> with simple tools.</li><li>First, the big stones are taken out of the <span class="blank"></span> near Hebron.</li><li>Then the stones are carried to a <span class="blank"></span>, where they are cut.</li><li>Modern machines work quickly and <span class="blank"></span>.</li><li>The stone industry helps to <span class="blank"></span> work for thousands of people.</li></ol></div>
 <div class="section">
 <div class="sec-head"><div class="badge red">3</div><div class="sec-title">Reading · القطعة</div></div>
 <p class="q-instr"><span class="en-line">Read the passage carefully, then answer the questions.</span><span class="ar-line">اقرأ/ي القطعةَ بعناية، ثمَّ أجب/أجيبي عن الأسئلةِ التي تليها.</span></p><div class="passage"><div class="pt">The Soap of Nablus</div><p><span class="pn">1</span>Nablus has been famous for its soap for hundreds of years. The soap is made from olive oil, which is produced by farmers in the hills around the city. It is a successful Palestinian industry, and it provides work for many families.</p><p><span class="pn">2</span>In the old soap factories, the oil is heated in big pots with water and a kind of salt. The mixture is stirred for several days. Then it is poured onto the floor and left to dry. After that, the soap is cut by hand into small pieces, and each piece is stamped with the name of the factory.</p><p><span class="pn">3</span>Next, the pieces are piled up in tall towers. Air passes through the towers, so the soap dries slowly. It is kept like this for several months. Experts say that this is the secret of its quality.</p><p><span class="pn">4</span>In the past, the soap was carried to other cities by camel. Today it is sent all over the world by lorry, ship and plane. Some factories now use machines, which work more efficiently, but many people still prefer the soap that was made by hand. For many Palestinians, Nablus soap is a small but important part of their identity.</p></div></div>
-<div class="foot"><span></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 6 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٢ من ٦</span></span></div>
-
-</div>
-</div>
-<div class="page">
-<div class="washi"></div>
-<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
-<div class="content">
-<div class="ptitle">Reading Check</div>
-<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
-<div class="q">
+<div data-title="<div class=&quot;ptitle&quot;>Reading Check</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
 <div class="sec-head"><div class="badge blue">4</div><div class="sec-title">True or False · صح أم خطأ</div></div>
 <p class="q-instr"><span class="en-line">Write ✔ for true or ✘ for false. Correct the false sentences.</span><span class="ar-line">ضع/ي ✔ للعبارةِ الصحيحة و✘ للخاطئة، ثمَّ صحّح/ي الخاطئة.</span></p>
-<ol class="enlist tight"><li>Nablus soap is made from olive oil. <span class="tf">( ✔ / ✘ )</span></li><li>In the old factories, the soap is cut by machine. <span class="tf">( ✔ / ✘ )</span></li><li>The pieces of soap are dried quickly in an oven. <span class="tf">( ✔ / ✘ )</span></li><li>In the past, the soap was carried to other cities by camel. <span class="tf">( ✔ / ✘ )</span></li><li>Nobody likes hand-made soap any more. <span class="tf">( ✔ / ✘ )</span></li></ol></div>
+<ol class="enlist tight"><li>Nablus soap is made from olive oil. <span class="tf">( ✔ / ✘ )</span></li><li>In the old factories, the soap is cut by machine. <span class="tf">( ✔ / ✘ )</span></li><li>The pieces of soap are dried quickly in an oven. <span class="tf">( ✔ / ✘ )</span></li><li>In the past, the soap was carried to other cities by camel. <span class="tf">( ✔ / ✘ )</span></li><li>Nobody likes hand-made soap any more. <span class="tf">( ✔ / ✘ )</span></li><li>Each piece of soap is stamped with the name of the factory. <span class="tf">( ✔ / ✘ )</span></li></ol></div>
 <div class="q">
-<div class="sec-head"><div class="badge blue">5</div><div class="sec-title">Comprehension · أسئلة الفهم</div></div>
+<div class="sec-head"><div class="badge blue">5</div><div class="sec-title">Choose · اختر</div></div>
+<p class="q-instr"><span class="en-line">Choose the correct answer according to the passage.</span><span class="ar-line">اختر/ي الإجابةَ الصحيحةَ حسبَ القطعة.</span></p>
+<ol class="enlist tight"><li>What is Nablus soap made from?<br><span class="choices"><span class="opt">a) olive oil</span><span class="opt">b) milk</span><span class="opt">c) sugar</span></span></li><li>How long is the mixture stirred?<br><span class="choices"><span class="opt">a) for a few minutes</span><span class="opt">b) for several days</span><span class="opt">c) for a year</span></span></li><li>Today, the soap is sent all over the world by …<br><span class="choices"><span class="opt">a) camel</span><span class="opt">b) lorry, ship and plane</span><span class="opt">c) bicycle</span></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">6</div><div class="sec-title">Comprehension · أسئلة الفهم</div></div>
 <p class="q-instr"><span class="en-line">Answer the questions from the passage.</span><span class="ar-line">أجب/أجيبي عن الأسئلةِ من القطعة.</span></p>
-<ol class="enlist tight"><li>Who produces the olive oil for the soap?<span class="ans"></span></li><li>What is stamped on each piece of soap?<span class="ans"></span></li><li>How long is the soap kept in the towers?<span class="ans"></span></li><li>How is the soap sent around the world today?<span class="ans"></span></li></ol></div>
+<ol class="enlist tight"><li>Who produces the olive oil for the soap?<span class="ans"></span></li><li>What is stamped on each piece of soap?<span class="ans"></span></li><li>How long is the soap kept in the towers?<span class="ans"></span></li><li>How is the soap sent around the world today?<span class="ans"></span></li><li>Why does the soap dry slowly in the towers?<span class="ans"></span></li><li>Why do some factories use machines now?<span class="ans"></span></li></ol></div>
 <div class="q">
-<div class="sec-head"><div class="badge blue">6</div><div class="sec-title">Synonyms & Antonyms · المرادف والضدّ</div></div>
+<div class="sec-head"><div class="badge blue">7</div><div class="sec-title">What does it refer to? · على مَن/ماذا يعود؟</div></div>
+<p class="q-instr"><span class="en-line">What do the words in “ ” refer to?</span><span class="ar-line">على مَن أو على ماذا تعودُ الكلماتُ بين علامتَي التنصيص؟</span></p>
+<ol class="enlist tight"><li>“which” in “which is produced by farmers” (paragraph 1): ____________</li><li>“it” in “Then it is poured onto the floor” (paragraph 2): ____________</li><li>“their” in “part of their identity” (paragraph 4): ____________</li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">8</div><div class="sec-title">Synonyms & Antonyms · المرادف والضدّ</div></div>
 <p class="q-instr"><span class="en-line">Find words in the passage that mean the same or the opposite.</span><span class="ar-line">استخرج/ي من القطعةِ كلماتٍ بمعنى الكلماتِ التالية أو بعكسِها.</span></p>
-<ol class="enlist tight"><li>A word that means “gives” (paragraph 1): ____________</li><li>The opposite of “by machine” (paragraph 2): ____________</li><li>The opposite of “quickly” (paragraph 3): ____________</li><li>A word that means “people who know a lot about something” (paragraph 3): ____________</li></ol></div>
-<div class="foot"><span></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 6 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٣ من ٦</span></span></div>
-
-</div>
-</div>
-<div class="page">
-<div class="washi"></div>
-<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
-<div class="content">
-<div class="ptitle">Grammar · القواعد</div>
-<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
-<div class="section">
-<div class="sec-head"><div class="badge red">7</div><div class="sec-title">Present Simple Passive · المبنيّ للمجهول في المضارع البسيط</div></div>
+<ol class="enlist tight"><li>A word that means “gives” (paragraph 1): ____________</li><li>The opposite of “by machine” (paragraph 2): ____________</li><li>The opposite of “quickly” (paragraph 3): ____________</li><li>A word that means “people who know a lot about something” (paragraph 3): ____________</li><li>The opposite of “new” (paragraph 2): ____________</li><li>The opposite of “short” (paragraph 3): ____________</li></ol></div>
+<div data-title="<div class=&quot;ptitle&quot;>Grammar · القواعد</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="section">
+<div class="sec-head"><div class="badge red">9</div><div class="sec-title">Present Simple Passive · المبنيّ للمجهول في المضارع البسيط</div></div>
 <div class="box"><p class="def">نستعملُ المبنيَّ للمجهولِ حينَ يكونُ <span class="hl-y">الحدثُ أو الشيءُ</span> أهمَّ من الفاعل، أو حينَ يكونُ الفاعلُ مجهولًا. المفعولُ يصيرُ في <span class="hl-p">بدايةِ الجملة</span>، ثمَّ <span class="en">am / is / are</span>، ثمَّ التصريفُ الثالث.<span class="en-fact">We use the passive when the action or the thing is more important than the doer: object first + am / is / are + past participle.</span></p><div class="formula">am / is / are + V<span class="ing">3</span></div></div><table><tr><th>Active</th><th>Passive</th></tr><tr><td class="en">Farmers <b>produce</b> the oil.</td><td class="en">The oil <b>is produced</b> (by farmers).</td></tr><tr><td class="en">They <b>cut</b> the stones by hand.</td><td class="en">The stones <b>are cut</b> by hand.</td></tr></table></div>
 <div class="section">
-<div class="sec-head"><div class="badge red">8</div><div class="sec-title">Past Simple Passive · المبنيّ للمجهول في الماضي البسيط (+ by)</div></div>
+<div class="sec-head"><div class="badge red">10</div><div class="sec-title">Past Simple Passive · المبنيّ للمجهول في الماضي البسيط (+ by)</div></div>
 <div class="box"><p class="def">في الماضي نستعملُ <span class="en">was / were</span> + التصريفَ الثالث. ونضيفُ <span class="en">by</span> + الفاعل <span class="hl-g">فقط إذا كانَ مهمًّا</span> أن نعرفَه (<span class="en">by the Romans · by Palestinian experts</span>).<span class="en-fact">Past: was / were + past participle. Add by + the doer only when it is important to know who did it.</span></p><div class="formula">was / were + V<span class="ing">3</span> (+ <span class="ing">by</span> + doer)</div></div><div class="rule-ex">✔ The new school <b>was built</b> in 2020.<br>✔ These books <b>were written by</b> Palestinian experts.<br>✔ In the past, the soap <b>was carried</b> by camel.</div></div>
-<div class="sticky"><div class="lbl">&#10022; تذكّر/ي دائمًا · Remember</div><div class="txt">المضارع ← <span class="en">am / is / are + V3</span> · الماضي ← <span class="en">was / were + V3</span> · الفاعلُ مهمّ ← <span class="en">by</span> + الفاعل<span class="en-fact">Present passive: am/is/are + V3 · past passive: was/were + V3 · add by + doer only when it matters.</span></div></div><div class="foot"><span></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 6 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٤ من ٦</span></span></div>
-
-</div>
-</div>
-<div class="page">
-<div class="washi"></div>
-<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
-<div class="content">
-<div class="ptitle">Grammar Practice</div>
-<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
+<div class="sticky"><div class="lbl">&#10022; تذكّر/ي دائمًا · Remember</div><div class="txt">المضارع ← <span class="en">am / is / are + V3</span> · الماضي ← <span class="en">was / were + V3</span> · الفاعلُ مهمّ ← <span class="en">by</span> + الفاعل<span class="en-fact">Present passive: am/is/are + V3 · past passive: was/were + V3 · add by + doer only when it matters.</span></div></div><div data-title="<div class=&quot;ptitle&quot;>Grammar Practice</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
+<div class="sec-head"><div class="badge blue">11</div><div class="sec-title">Active or passive? · معلوم أم مجهول؟</div></div>
+<p class="q-instr"><span class="en-line">Choose the correct form.</span><span class="ar-line">اختر/ي الصيغةَ الصحيحة.</span></p>
+<ol class="enlist tight"><li>The soap (cuts / is cut) by hand.</li><li>Workers (cut / are cut) the soap by hand.</li><li>The school (built / was built) in 2020.</li><li>Experts (wrote / were written) our new books.</li></ol></div>
 <div class="q">
-<div class="sec-head"><div class="badge blue">9</div><div class="sec-title">Present passive · المضارع</div></div>
+<div class="sec-head"><div class="badge blue">12</div><div class="sec-title">Present passive · المضارع</div></div>
 <p class="q-instr"><span class="en-line">Change into the present simple passive.</span><span class="ar-line">حوّل/ي الجملَ إلى المبنيِّ للمجهولِ في المضارعِ البسيط.</span></p>
 <ol class="enlist"><li>Farmers pick the olives in October.<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>Workers cut the stone into blocks.<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>They send the soap to many countries.<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>People speak Arabic in Palestine.<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li></ol></div>
 <div class="q">
-<div class="sec-head"><div class="badge blue">10</div><div class="sec-title">Past passive · الماضي</div></div>
+<div class="sec-head"><div class="badge blue">13</div><div class="sec-title">Past passive · الماضي</div></div>
 <p class="q-instr"><span class="en-line">Change into the past simple passive. Use by only when the doer is important.</span><span class="ar-line">حوّل/ي إلى المبنيِّ للمجهولِ في الماضي، واستعمل/ي by فقط إذا كانَ الفاعلُ مهمًّا.</span></p>
 <ol class="enlist"><li>Workers built the new school in 2020.<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>Teachers and experts wrote the new books.<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>The Romans built this road.<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li></ol></div>
-<div class="foot"><span></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 6 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٥ من ٦</span></span></div>
-
-</div>
-</div>
-<div class="page">
-<div class="washi"></div>
-<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
-<div class="content">
-<div class="ptitle">Grammar Practice</div>
-<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
 <div class="q">
-<div class="sec-head"><div class="badge blue">11</div><div class="sec-title">Past or present? · ماضٍ أم مضارع؟</div></div>
+<div class="sec-head"><div class="badge blue">14</div><div class="sec-title">Past or present? · ماضٍ أم مضارع؟</div></div>
 <p class="q-instr"><span class="en-line">Complete with the present or the past simple passive of the verbs.</span><span class="ar-line">أكمل/ي بالمبنيِّ للمجهولِ في المضارعِ أو الماضي.</span></p>
 <div class="para">Today, stone (1) <span class="blank"></span> (cut) by machines, but in the past it (2) <span class="blank"></span> (cut) by hand. The big blocks (3) <span class="blank"></span> (take) to a factory, and then they (4) <span class="blank"></span> (sell) to builders. Many old houses in Jerusalem (5) <span class="blank"></span> (build) with this stone hundreds of years ago.</div></div>
 <div class="q">
-<div class="sec-head"><div class="badge blue">12</div><div class="sec-title">Correct the verbs · صحّح الأفعال</div></div>
+<div class="sec-head"><div class="badge blue">15</div><div class="sec-title">Make questions · كوّن أسئلة</div></div>
+<p class="q-instr"><span class="en-line">Make questions in the passive.</span><span class="ar-line">كوِّن/ي أسئلةً بالمبنيِّ للمجهول.</span></p>
+<ol class="enlist"><li>Where / the soap / make?<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>When / this mosque / build?<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>What / olive oil / use for?<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">16</div><div class="sec-title">Correct the verbs · صحّح الأفعال</div></div>
 <p class="q-instr"><span class="en-line">Correct the verbs between brackets.</span><span class="ar-line">صحّح/ي الأفعالَ بين القوسين حسبَ القاعدة.</span></p>
-<ol class="enlist"><li>Olive oil (produce) <span class="blank"></span> in many Palestinian villages.</li><li>This mosque (build) <span class="blank"></span> in the twelfth century.</li><li>English (teach) <span class="blank"></span> in all our schools.</li><li>The letters (send) <span class="blank"></span> yesterday.</li><li>The new library (open) <span class="blank"></span> by the mayor last week.</li><li>Our new school books (write) <span class="blank"></span> by Palestinian experts in 2017.</li></ol></div>
-<div class="foot"><span class="nm">T. Wad Refae</span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 6 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٦ من ٦</span></span></div>
-
+<ol class="enlist"><li>Olive oil (produce) <span class="blank"></span> in many Palestinian villages.</li><li>This mosque (build) <span class="blank"></span> in the twelfth century.</li><li>English (teach) <span class="blank"></span> in all our schools.</li><li>The letters (send) <span class="blank"></span> yesterday.</li><li>The new library (open) <span class="blank"></span> by the mayor last week.</li><li>Our new school books (write) <span class="blank"></span> by Palestinian experts in 2017.</li><li>Thousands of tourists (welcome) <span class="blank"></span> to Bethlehem every year.</li><li>The old soap factory (close) <span class="blank"></span> in 2005.</li></ol></div>
+<div data-title="<div class=&quot;ptitle&quot; style=&quot;color:var(--red)&quot;>Writing · الكتابة</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#c22b1c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="section">
+<div class="sec-head"><div class="badge red">17</div><div class="sec-title">Writing · الكتابة — An email about a special place</div></div>
+<div class="box"><p class="def">زائرٌ أرسلَ إليك رسالةً يسألُ فيها عن مكانٍ مميّزٍ يزورُه في بلدتِك. اكتبْ له ردًّا من فقرتين عن مبنًى قديمٍ تعرفُه.<span class="en-fact">A visitor has emailed you to ask about a special place to visit in your town. Write a reply in two paragraphs about an old building you know.</span></p></div><div class="wtask"><div class="wt-h">What do I need to do? · ماذا أكتب؟</div><ol class="steps"><li><span class="en-step">Start: Dear …,</span><span class="ar-step">ابدأْ بالتحيّة: Dear …,</span></li><li><span class="en-step">Paragraph 1: Advise a place to visit. Say where it is and why it is special.</span><span class="ar-step">الفقرةُ الأولى: انصحْه بمكان، وقلْ أين يقعُ ولماذا هو مميّز.</span></li><li><span class="en-step">Paragraph 2: When was it built? What was it used for? What is it used for today? How can the visitor get there?</span><span class="ar-step">الفقرةُ الثانية: متى بُني؟ وفيمَ استُعمِل؟ وفيمَ يُستعمَلُ اليوم؟ وكيف يصلُ إليه؟ (استعملِ المبنيَّ للمجهول)</span></li><li><span class="en-step">Finish: Best wishes, + your name.</span><span class="ar-step">الخاتمة: Best wishes ثمَّ اسمُك.</span></li></ol></div><div class="wordbank"><b>عباراتٌ تساعدُك · Useful language</b>I think you should visit … &nbsp;·&nbsp; It is special because … &nbsp;·&nbsp; It was built in … &nbsp;·&nbsp; It was used as … &nbsp;·&nbsp; Today, it is used as … &nbsp;·&nbsp; It is visited by …</div></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">18</div><div class="sec-title">Write · اكتب</div></div>
+<p class="q-instr"><span class="en-line">Write your email (two paragraphs).</span><span class="ar-line">اكتبْ رسالتَك (فقرتان).</span></p>
+<div class="para frame">To: ______________ &nbsp;&nbsp; Subject: Re: A special place to visit<br>Dear ______________,</div><div class="wlines"><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div></div></div>
 </div>
-</div>
+<script>
+(function(){
+  function paginate(){
+    var flow=document.getElementById('flow'); if(!flow) return;
+    var tpl=document.getElementById('page-tpl').innerHTML, blocks=[].slice.call(flow.children), pages=[], cur=null, title='';
+    function newPage(t, first){
+      var w=document.createElement('div'); w.innerHTML=tpl; var pg=w.firstElementChild; document.body.insertBefore(pg, flow);
+      var c=pg.querySelector('.content'), f=c.querySelector('.foot');
+      if(first){ var h=document.getElementById('first-head'); c.insertBefore(h.content.cloneNode(true), f); }
+      else { var d=document.createElement('div'); d.innerHTML=t; while(d.firstChild) c.insertBefore(d.firstChild, f); }
+      cur={pg:pg,c:c,f:f,n:0}; pages.push(cur); return cur;
+    }
+    function over(p){ return p.c.scrollHeight > p.c.clientHeight + 1; }
+    newPage('', true);
+    blocks.forEach(function(b){
+      if(b.dataset.title){ title=b.dataset.title; if(cur.n) newPage(title); }
+      cur.c.insertBefore(b, cur.f); cur.n++;
+      if(over(cur) && cur.n>1){ cur.c.removeChild(b); cur.n--; newPage(title); cur.c.insertBefore(b, cur.f); cur.n++; }
+    });
+    flow.remove();
+    var total=pages.length, ar=function(n){ return String(n).replace(/[0-9]/g,function(d){ return '٠١٢٣٤٥٦٧٨٩'[d]; }); };
+    pages.forEach(function(p,i){
+      p.f.querySelector('.pl').innerHTML=p.f.querySelector('.pl').dataset.label+' · <span dir="rtl" style="unicode-bidi:isolate">صفحة '+ar(i+1)+' من '+ar(total)+'</span>';
+      if(i===0||i===total-1) p.f.querySelector('.nmslot').innerHTML='<span class="nm">T. Wad Refae</span>';
+    });
+    document.body.dataset.paginated='1';
+  }
+  (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(paginate);
+})();
+</script>
 </body>
 </html>

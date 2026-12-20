@@ -117,3 +117,46 @@ UNIT = dict(
         ],
     ],
 )
+
+# ---- enrichment (2026-12): more reading and grammar questions + a writing task
+UNIT['tf'].append(('Each piece of soap is stamped with the name of the factory.', 'T', ''))
+UNIT['mcq'] = [
+    ('What is Nablus soap made from?', ['olive oil', 'milk', 'sugar'], 'a'),
+    ('How long is the mixture stirred?', ['for a few minutes', 'for several days', 'for a year'], 'b'),
+    ('Today, the soap is sent all over the world by …', ['camel', 'lorry, ship and plane', 'bicycle'], 'b'),
+]
+UNIT['comp'] += [
+    ('Why does the soap dry slowly in the towers?', 'Because air passes through the towers.'),
+    ('Why do some factories use machines now?', 'Because machines work more efficiently.'),
+]
+UNIT['ref'] = [
+    ('“which” in “which is produced by farmers” (paragraph 1): ____________', 'olive oil'),
+    ('“it” in “Then it is poured onto the floor” (paragraph 2): ____________', 'the mixture'),
+    ('“their” in “part of their identity” (paragraph 4): ____________', 'many Palestinians'),
+]
+UNIT['synant'] += [
+    ('The opposite of “new” (paragraph 2): ____________', 'old'),
+    ('The opposite of “short” (paragraph 3): ____________', 'tall'),
+]
+UNIT['gpages'][0].insert(0, dict(kind='list', title='Active or passive? · معلوم أم مجهول؟', en='Choose the correct form.',
+    ar='اختر/ي الصيغةَ الصحيحة.', tight=True,
+    items=['The soap (cuts / is cut) by hand.', 'Workers (cut / are cut) the soap by hand.',
+           'The school (built / was built) in 2020.', 'Experts (wrote / were written) our new books.'],
+    key_label='معلوم أم مجهول', key='1 is cut · 2 cut · 3 was built · 4 wrote'))
+UNIT['gpages'][1].insert(1, dict(kind='rewrite', title='Make questions · كوّن أسئلة', en='Make questions in the passive.',
+    ar='كوِّن/ي أسئلةً بالمبنيِّ للمجهول.',
+    items=['Where / the soap / make?', 'When / this mosque / build?', 'What / olive oil / use for?'],
+    key_label='كوّن أسئلة', key='1 Where is the soap made? · 2 When was this mosque built? · 3 What is olive oil used for?'))
+UNIT['gpages'][1][-1]['items'] += ['Thousands of tourists (welcome) ____ to Bethlehem every year.', 'The old soap factory (close) ____ in 2005.']
+UNIT['writing'] = dict(
+    title='An email about a special place',
+    goal_ar='زائرٌ أرسلَ إليك رسالةً يسألُ فيها عن مكانٍ مميّزٍ يزورُه في بلدتِك. اكتبْ له ردًّا من فقرتين عن مبنًى قديمٍ تعرفُه.',
+    goal_en='A visitor has emailed you to ask about a special place to visit in your town. Write a reply in two paragraphs about an old building you know.',
+    steps=[('Start: Dear …,', 'ابدأْ بالتحيّة: Dear …,'),
+           ('Paragraph 1: Advise a place to visit. Say where it is and why it is special.', 'الفقرةُ الأولى: انصحْه بمكان، وقلْ أين يقعُ ولماذا هو مميّز.'),
+           ('Paragraph 2: When was it built? What was it used for? What is it used for today? How can the visitor get there?',
+            'الفقرةُ الثانية: متى بُني؟ وفيمَ استُعمِل؟ وفيمَ يُستعمَلُ اليوم؟ وكيف يصلُ إليه؟ (استعملِ المبنيَّ للمجهول)'),
+           ('Finish: Best wishes, + your name.', 'الخاتمة: Best wishes ثمَّ اسمُك.')],
+    useful=['I think you should visit …', 'It is special because …', 'It was built in …', 'It was used as …', 'Today, it is used as …', 'It is visited by …'],
+    frame='To: ______________ &nbsp;&nbsp; Subject: Re: A special place to visit<br>Dear ______________,',
+    prompt_en='Write your email (two paragraphs).', prompt_ar='اكتبْ رسالتَك (فقرتان).', lines=10)

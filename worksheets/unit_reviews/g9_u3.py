@@ -118,3 +118,47 @@ UNIT = dict(
         ],
     ],
 )
+
+# ---- enrichment (2026-12): more reading and grammar questions + a writing task
+UNIT['tf'].append(('Mr Hassan is the school nurse.', 'F', 'He is the sports teacher.'))
+UNIT['mcq'] = [
+    ('Which race was Majed running in?', ['the 100-metre race', 'the 400-metre race', 'the 800-metre race'], 'c'),
+    ('Who ran over with the first aid kit?', ['the school nurse', 'Mr Hassan', 'Majed’s father'], 'b'),
+    ('How long was it before Majed felt better?', ['two minutes', 'ten minutes', 'an hour'], 'b'),
+]
+UNIT['comp'] += [
+    ('What did Mr Hassan check first?', 'Majed’s pulse.'),
+    ('What does Majed want to be next year?', 'The fastest runner in the school.'),
+]
+UNIT['ref'] = [
+    ('“He” in “He was faster than most of the other boys” (paragraph 1): ____________', 'Majed'),
+    ('“It” in “It was much faster than normal” (paragraph 3): ____________', 'Majed’s pulse'),
+    ('“you” in “you weren’t strong enough” (paragraph 4): ____________', 'Majed'),
+]
+UNIT['synant'] += [
+    ('The opposite of “quickly” (paragraph 3): ____________', 'slowly'),
+    ('The opposite of “worse” (paragraph 3): ____________', 'better'),
+]
+UNIT['gpages'][1].insert(0, dict(kind='rewrite', title='as … as · مثل', en='Write sentences with as … as or not as … as.',
+    ar='اكتب/ي جملًا بـ as … as أو not as … as.',
+    items=['Sami: 150 cm · Ali: 150 cm (tall)', 'Fuad: 100 m in 15 seconds · Majed: 100 m in 13 seconds (Fuad / run / fast)',
+           'My bag: 3 kg · your bag: 5 kg (heavy)'],
+    key_label='as … as', key='1 Sami is as tall as Ali. · 2 Fuad doesn’t run as fast as Majed. · 3 My bag isn’t as heavy as your bag.'))
+UNIT['gpages'][1].insert(1, dict(kind='list', title='too or enough? · too أم enough؟', en='Complete with too or enough.',
+    ar='أكمل/ي بـ too أو enough.', tight=True,
+    items=['I can’t buy this phone. It’s ____ expensive.', 'The water isn’t warm ____ to swim in.',
+           'He was ____ tired to finish the race.', 'Do we have ____ chairs for everybody?'],
+    key_label='too / enough', key='1 too · 2 enough · 3 too · 4 enough'))
+UNIT['gpages'][1][-1]['items'] += ['This is the (good) ____ day of my life!', 'Kate runs (slowly) ____ than Steve.']
+UNIT['writing'] = dict(
+    title='A report on two heart tests',
+    goal_ar='اكتبْ فقرةً تقارنُ فيها بينَ نتائجِ فحصِ القلبِ لعليٍّ وسامي، معتمدًا على الجدولِ أدناه.',
+    goal_en='Write a paragraph that compares the heart tests of Ali and Sami. Use the table.',
+    steps=[('Write the title: Checking heart rates and fitness', 'اكتبِ العنوان.'),
+           ('Start with a topic sentence: The tests on Ali and Sami produced the following information.', 'ابدأْ بجملةٍ تقدِّمُ موضوعَ الفقرة.'),
+           ('Compare them before exercise, after exercise, and the time to get back to normal.', 'قارِنْ بالترتيب: قبلَ التمرين، ثمَّ بعدَه، ثمَّ المدّةُ حتّى يعودَ النبضُ طبيعيًّا.'),
+           ('Finish: Who is fitter? Why?', 'اختمْ: مَن الأكثرُ لياقة؟ ولماذا؟')],
+    useful=['Before exercise, …', 'After exercise, …', '… , but …', 'However, …', 'faster / slower than', 'higher / lower than', '… is fitter than …'],
+    frame='<table class="mini"><tr><th></th><th>Ali</th><th>Sami</th></tr><tr><td>Heart rate before exercise</td><td>70</td><td>64</td></tr>'
+          '<tr><td>Heart rate after exercise</td><td>150</td><td>128</td></tr><tr><td>Back to normal after</td><td>4 minutes</td><td>2 minutes</td></tr></table>',
+    prompt_en='Write your paragraph (6–8 sentences).', prompt_ar='اكتبْ فقرتَك (6–8 جمل).', lines=8)

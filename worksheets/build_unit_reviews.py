@@ -15,6 +15,7 @@
 # Unit content lives in unit_reviews/g<grade>_u<unit>.py (a dict called UNIT).
 # Usage:  python3 build_unit_reviews.py [g9_u1 g9_u2 ...]   (no args = all units)
 # then:   node export_unit_reviews.mjs                       (HTML → A4 PDF + overflow check)
+# Pages are packed in the browser (see PAGINATE_JS), so adding questions never breaks the layout.
 import os, re, sys, importlib.util
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -52,6 +53,16 @@ EXTRA_CSS = r'''
   .box .def + .formula{margin-top:6px}
   .gtitle{font-family:'Caveat',cursive;font-weight:700;color:var(--red);font-size:24px;direction:ltr;text-align:left;margin:2px 0 0}
   .ak-row .v b{color:var(--red)}
+  #flow{position:absolute;left:-9999px;top:0;width:210mm}
+  .wtask{border:2px dashed var(--blue);border-radius:15px 225px 15px 255px/255px 15px 225px 15px;padding:6px 12px;margin:6px 0;background:#fff}
+  .wtask .wt-h{font-family:'Marhey',cursive;color:var(--red);font-size:15px;direction:ltr;text-align:left}
+  ol.steps{direction:ltr;text-align:left;margin:3px 0;padding-left:22px}
+  ol.steps li{margin:2px 0;line-height:1.3}
+  .en-step{display:block;font-family:'Patrick Hand',cursive;font-size:15px;color:var(--blue-d)}
+  .ar-step{display:block;direction:rtl;text-align:left;font-size:13.5px;color:#444}
+  .para.frame{font-size:15px;line-height:1.7;padding:7px 12px}
+  .wlines .writeline{height:26px;margin:4px 0}
+  table.mini{width:auto;margin:2px auto;font-size:14px} table.mini td,table.mini th{padding:2px 10px}
   .ak-row .n{unicode-bidi:isolate}
 '''
 
@@ -157,82 +168,143 @@ def render_ex(ex):
         body += '<div class="para">%s</div>' % blanks(ex['para'])
     elif k == 'tf':
         body += '<ol class="enlist tight">' + ''.join('<li>%s <span class="tf">( ✔ / ✘ )</span></li>' % x for x in ex['items']) + '</ol>'
+    elif k == 'mcq':
+        body += '<ol class="enlist tight">' + ''.join('<li>%s<br><span class="choices">%s</span></li>' % (
+            qq, ''.join('<span class="opt">%s) %s</span>' % ('abcd'[i], o) for i, o in enumerate(opts))) for qq, opts in ex['items']) + '</ol>'
     elif k == 'questions':
         body += '<ol class="enlist tight">' + ''.join('<li>%s%s</li>' % (x, write_lines(ex.get('lines', 1))) for x in ex['items']) + '</ol>'
     return q(ex['n'], ex['title'], ex['en'], ex['ar'], body)
 
 
+# ---------------------------------------------------------------- writing
+
+def writing_block(w, n_explain, n_task):
+    """w: dict(title, goal_ar, goal_en, steps=[(en, ar)], useful=[...], frame=str or '', prompt_en, prompt_ar, lines)"""
+    steps = ''.join('<li><span class="en-step">%s</span><span class="ar-step">%s</span></li>' % st for st in w['steps'])
+    explain = ('<div class="box"><p class="def">%s<span class="en-fact">%s</span></p></div>'
+               '<div class="wtask"><div class="wt-h">What do I need to do? · ماذا أكتب؟</div><ol class="steps">%s</ol></div>'
+               % (w['goal_ar'], w['goal_en'], steps))
+    if w.get('useful'):
+        explain += '<div class="wordbank"><b>عباراتٌ تساعدُك · Useful language</b>%s</div>' % ' &nbsp;·&nbsp; '.join(w['useful'])
+    out = sec('red', n_explain, 'Writing · الكتابة — ' + w['title'], explain)
+    body = ''
+    if w.get('frame'):
+        body += '<div class="para frame">%s</div>' % w['frame']
+    body += '<div class="wlines">' + '<div class="writeline"></div>' * w.get('lines', 12) + '</div>'
+    out += q(n_task, 'Write · اكتب', w['prompt_en'], w['prompt_ar'], body)
+    return out
+
+
 # ---------------------------------------------------------------- sheet
+# The sheet is written as a flow of blocks; a small script in the page packs
+# them onto A4 pages (a block that does not fit moves whole to the next page),
+# numbers the pages and puts the teacher's name on the first and last page.
+
+PAGINATE_JS = r"""
+(function(){
+  function paginate(){
+    var flow=document.getElementById('flow'); if(!flow) return;
+    var tpl=document.getElementById('page-tpl').innerHTML, blocks=[].slice.call(flow.children), pages=[], cur=null, title='';
+    function newPage(t, first){
+      var w=document.createElement('div'); w.innerHTML=tpl; var pg=w.firstElementChild; document.body.insertBefore(pg, flow);
+      var c=pg.querySelector('.content'), f=c.querySelector('.foot');
+      if(first){ var h=document.getElementById('first-head'); c.insertBefore(h.content.cloneNode(true), f); }
+      else { var d=document.createElement('div'); d.innerHTML=t; while(d.firstChild) c.insertBefore(d.firstChild, f); }
+      cur={pg:pg,c:c,f:f,n:0}; pages.push(cur); return cur;
+    }
+    function over(p){ return p.c.scrollHeight > p.c.clientHeight + 1; }
+    newPage('', true);
+    blocks.forEach(function(b){
+      if(b.dataset.title){ title=b.dataset.title; if(cur.n) newPage(title); }
+      cur.c.insertBefore(b, cur.f); cur.n++;
+      if(over(cur) && cur.n>1){ cur.c.removeChild(b); cur.n--; newPage(title); cur.c.insertBefore(b, cur.f); cur.n++; }
+    });
+    flow.remove();
+    var total=pages.length, ar=function(n){ return String(n).replace(/[0-9]/g,function(d){ return '٠١٢٣٤٥٦٧٨٩'[d]; }); };
+    pages.forEach(function(p,i){
+      p.f.querySelector('.pl').innerHTML=p.f.querySelector('.pl').dataset.label+' · <span dir="rtl" style="unicode-bidi:isolate">صفحة '+ar(i+1)+' من '+ar(total)+'</span>';
+      if(i===0||i===total-1) p.f.querySelector('.nmslot').innerHTML='<span class="nm">T. Wad Refae</span>';
+    });
+    document.body.dataset.paginated='1';
+  }
+  (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(paginate);
+})();
+"""
+
 
 def assemble(U):
-    """Turn the unit's data into pages, always in the teacher's fixed order."""
+    """Blocks in the teacher's fixed order. A block with a title starts a new page with that title."""
     n = [0]
     def nx():
         n[0] += 1
         return n[0]
-    key = []
-    # page 1 — vocabulary
-    p1 = [sec('red', nx(), 'Vocabulary · مفردات الوحدة', vocab_table(U['vocab']))]
-    # page 2 — fill in + passage
+    B = []
+    def add(html, title=None):
+        B.append((html, title))
+    # 1 vocabulary
+    add(sec('red', nx(), 'Vocabulary · مفردات الوحدة', vocab_table(U['vocab'])))
+    # 2 fill in the blanks
     f = U['fill']
-    nf = nx()
-    p2 = [render_ex(dict(kind='list', n=nf, title='Fill in the blanks · املأ الفراغ', en='Fill in the blanks with words from the word bank.',
-                         ar='املأ/ي الفراغاتِ بكلماتٍ مناسبةٍ من بنكِ الكلمات.', bank=f['bank'], items=f['items']))]
-    key.append(('تمرين %s (الفراغات):' % ar_num(nf), ' · '.join('%d %s' % (k, w) for k, w in enumerate(f['key'], 1))))
-    p2.append(sec('red', nx(), 'Reading · القطعة', '<p class="q-instr"><span class="en-line">Read the passage carefully, then answer the questions.</span>'
-                  '<span class="ar-line">اقرأ/ي القطعةَ بعناية، ثمَّ أجب/أجيبي عن الأسئلةِ التي تليها.</span></p>' + passage_html(U['passage'])))
-    # page 3 — passage questions
-    nt = nx()
-    p3 = [render_ex(dict(kind='tf', n=nt, title='True or False · صح أم خطأ', en='Write ✔ for true or ✘ for false. Correct the false sentences.',
-                         ar='ضع/ي ✔ للعبارةِ الصحيحة و✘ للخاطئة، ثمَّ صحّح/ي الخاطئة.', items=[t for t, _, _ in U['tf']]))]
-    key.append(('تمرين %s (صح/خطأ):' % ar_num(nt), ' · '.join('%d %s' % (k, '✔' if v == 'T' else '✘ ' + c) for k, (_, v, c) in enumerate(U['tf'], 1))))
-    nc = nx()
-    p3.append(render_ex(dict(kind='questions', n=nc, title='Comprehension · أسئلة الفهم', en='Answer the questions from the passage.',
-                             ar='أجب/أجيبي عن الأسئلةِ من القطعة.', items=[x for x, _ in U['comp']], lines=U.get('comp_lines', 1))))
-    key.append(('تمرين %s (أسئلة الفهم):' % ar_num(nc), '<br>'.join('%d) %s' % (k, a) for k, (_, a) in enumerate(U['comp'], 1))))
-    ns = nx()
-    p3.append(render_ex(dict(kind='questions', n=ns, title='Synonyms & Antonyms · المرادف والضدّ', en='Find words in the passage that mean the same or the opposite.',
-                             ar='استخرج/ي من القطعةِ كلماتٍ بمعنى الكلماتِ التالية أو بعكسِها.', items=[x for x, _ in U['synant']], lines=0)))
-    key.append(('تمرين %s (المرادف والضدّ):' % ar_num(ns), ' · '.join('%d %s' % (k, a) for k, (_, a) in enumerate(U['synant'], 1))))
-    # page 4 — grammar rules
-    p4 = []
+    add(render_ex(dict(kind='list', n=nx(), title='Fill in the blanks · املأ الفراغ', en='Fill in the blanks with words from the word bank.',
+                       ar='املأ/ي الفراغاتِ بكلماتٍ مناسبةٍ من بنكِ الكلمات.', bank=f['bank'], items=f['items'])), "Let's Practise!")
+    # 3 reading
+    add(sec('red', nx(), 'Reading · القطعة', '<p class="q-instr"><span class="en-line">Read the passage carefully, then answer the questions.</span>'
+            '<span class="ar-line">اقرأ/ي القطعةَ بعناية، ثمَّ أجب/أجيبي عن الأسئلةِ التي تليها.</span></p>' + passage_html(U['passage'])))
+    add(render_ex(dict(kind='tf', n=nx(), title='True or False · صح أم خطأ', en='Write ✔ for true or ✘ for false. Correct the false sentences.',
+                       ar='ضع/ي ✔ للعبارةِ الصحيحة و✘ للخاطئة، ثمَّ صحّح/ي الخاطئة.', items=[t for t, _, _ in U['tf']])), 'Reading Check')
+    if U.get('mcq'):
+        add(render_ex(dict(kind='mcq', n=nx(), title='Choose · اختر', en='Choose the correct answer according to the passage.',
+                           ar='اختر/ي الإجابةَ الصحيحةَ حسبَ القطعة.', items=[(x, o) for x, o, _ in U['mcq']])))
+    add(render_ex(dict(kind='questions', n=nx(), title='Comprehension · أسئلة الفهم', en='Answer the questions from the passage.',
+                       ar='أجب/أجيبي عن الأسئلةِ من القطعة.', items=[x for x, _ in U['comp']], lines=U.get('comp_lines', 1))))
+    if U.get('ref'):
+        add(render_ex(dict(kind='questions', n=nx(), title='What does it refer to? · على مَن/ماذا يعود؟',
+                           en='What do the words in “ ” refer to?', ar='على مَن أو على ماذا تعودُ الكلماتُ بين علامتَي التنصيص؟',
+                           items=[x for x, _ in U['ref']], lines=0)))
+    add(render_ex(dict(kind='questions', n=nx(), title='Synonyms & Antonyms · المرادف والضدّ', en='Find words in the passage that mean the same or the opposite.',
+                       ar='استخرج/ي من القطعةِ كلماتٍ بمعنى الكلماتِ التالية أو بعكسِها.', items=[x for x, _ in U['synant']], lines=0)))
+    # 4 grammar rules
+    first = True
     for r in U['rules']:
-        p4.append(sec('red', nx(), r['title'], rule_block(r)))
-    p4.append('<div class="sticky"><div class="lbl">&#10022; تذكّر/ي دائمًا · Remember</div><div class="txt">%s<span class="en-fact">%s</span></div></div>' % U['summary'])
-    pages = [p1, p2, p3, p4]
-    titles = ['', "Let's Practise!", 'Reading Check', 'Grammar · القواعد']
-    # grammar practice pages
+        add(sec('red', nx(), r['title'], rule_block(r)), 'Grammar · القواعد' if first else None)
+        first = False
+    add('<div class="sticky"><div class="lbl">&#10022; تذكّر/ي دائمًا · Remember</div><div class="txt">%s<span class="en-fact">%s</span></div></div>' % U['summary'])
+    # 5 grammar practice
+    first = True
     for gp in U['gpages']:
-        blocks = []
         for ex in gp:
-            ex = dict(ex, n=nx())
-            blocks.append(render_ex(ex))
-            key.append(('تمرين %s (%s):' % (ar_num(ex['n']), ex['key_label']), ex['key']))
-        pages.append(blocks)
-        titles.append('Grammar Practice')
-    return pages, titles, key
+            add(render_ex(dict(ex, n=nx())), 'Grammar Practice' if first else None)
+            first = False
+    # 6 writing
+    if U.get('writing'):
+        a_, b_ = nx(), nx()
+        add(writing_block(U['writing'], a_, b_), 'Writing · الكتابة')
+    return B
 
 
 def build(U):
     g, u = U['grade'], U['unit']
     name = 'g%d-u%d-review' % (g, u)
-    pages, titles, _ = assemble(U)
-    total = len(pages)
-    label = lambda p: 'Unit %d Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة %s من %s</span>' % (u, ar_num(p), ar_num(total))
+    blocks = assemble(U)
     head = ('<div class="lesson-head">\n<h1>Unit %d Review</h1>\n<p class="subtitle">مراجعة الوحدة %s — %s</p>\n%s\n'
             '<p class="levelline">%s</p>\n<div class="namedate"><span>Name: ______________</span><span>Date: ______________</span></div>\n</div>\n'
             % (u, ORD_AR[u], U['ar'], SQ_R, 'English for Palestine %d · %s' % (g, U['en'])))
+    lic = '<span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span>'
+    foot_tpl = '<div class="foot"><span class="nmslot"></span>%s<span class="pl" data-label="Unit %d Review"></span></div>' % (lic, u)
     html = ('<!DOCTYPE html>\n<html lang="ar" dir="rtl">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>Unit %d Review — %s | Grade %d | T. Wad Refae</title>\n%s\n<style>%s%s</style>\n</head>\n<body>\n'
             % (u, U['en'], g, LINK, BASE_CSS, EXTRA_CSS))
-    for p, blocks in enumerate(pages, 1):
-        inner = (head if p == 1 else ptitle(titles[p - 1])) + ''.join(blocks)
-        html += page(inner + foot(p in (1, total), label(p)))
-    html += '</body>\n</html>\n'
+    html += '<template id="page-tpl">%s</template>\n<template id="first-head">%s</template>\n' % (page(foot_tpl), head)
+    html += '<div id="flow">\n'
+    for b, t in blocks:
+        if t:
+            b = b.replace('<div class="', '<div data-title="%s" class="' % ptitle(t, red=(t.startswith('Writing'))).replace('"', '&quot;'), 1)
+        html += b
+    html += '</div>\n<script>%s</script>\n</body>\n</html>\n' % PAGINATE_JS
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, name + '.html'), 'w', encoding='utf-8') as f:
         f.write(html)
-    print('wrote', name + '.html', round(len(html) / 1024, 1), 'KB,', total, 'pages')
+    print('wrote', name + '.html', round(len(html) / 1024, 1), 'KB,', len(blocks), 'blocks')
 
 
 def load(mod):

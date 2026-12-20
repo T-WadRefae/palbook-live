@@ -120,3 +120,47 @@ UNIT = dict(
         ],
     ],
 )
+
+# ---- enrichment (2026-12): more reading and grammar questions + a writing task
+UNIT['tf'].append(('Salah Al-Din died in Damascus.', 'T', ''))
+UNIT['mcq'] = [
+    ('When did the Crusaders take Jerusalem?', ['in 1099', 'in 1137', 'in 1187'], 'a'),
+    ('Where did the Battle of Hittin happen?', ['near Damascus', 'near Tiberias', 'near Tikrit'], 'b'),
+    ('What did Salah Al-Din give to the poor?', ['his horses', 'most of his money', 'his palace'], 'b'),
+]
+UNIT['comp'] += [
+    ('Whose army did Salah Al-Din join when he was a young man?', 'His uncle’s army.'),
+    ('What had the Crusaders done when they captured the city?', 'They had killed many people.'),
+]
+UNIT['ref'] = [
+    ('“he” in “he joined his uncle’s army” (paragraph 1): ____________', 'Salah Al-Din'),
+    ('“They” in “They had taken the city in 1099” (paragraph 2): ____________', 'the Crusaders'),
+    ('“it” in “Salah Al-Din’s soldiers attacked it” (paragraph 3): ____________', 'the Crusader army'),
+]
+UNIT['synant'] += [
+    ('A word that means “not afraid” (paragraph 1): ____________', 'brave'),
+    ('The opposite of “wet” (paragraph 3): ____________', 'dry'),
+]
+UNIT['gpages'][0].insert(0, dict(kind='list', title='Choose · اختر', en='Choose the correct form.', ar='اختر/ي الصيغةَ الصحيحة.', tight=True,
+    items=['When I arrived, my friends (had left / have left).', 'It (was raining / rained) when we left the house.',
+           'While she (cooked / was cooking), the phone rang.', 'He couldn’t pay because he (had forgotten / was forgetting) his purse.'],
+    key_label='اختر', key='1 had left · 2 was raining · 3 was cooking · 4 had forgotten'))
+UNIT['gpages'][1].insert(0, dict(kind='rewrite', title='Make questions · كوّن أسئلة', en='Make questions in the past continuous.',
+    ar='كوِّن/ي أسئلةً بالماضي المستمرّ.',
+    items=['What / you / do / at seven o’clock yesterday evening?', 'Where / Jamie / go / when he lost the book?',
+           'What / the soldiers / do / when the battle started?'],
+    key_label='كوّن أسئلة', key='1 What were you doing at seven o’clock yesterday evening? · 2 Where was Jamie going when he lost the book? · '
+                              '3 What were the soldiers doing when the battle started?'))
+UNIT['gpages'][1][-1]['items'] += ['By 1174, Salah Al-Din (become) ____ the ruler of Egypt.', 'The children (play) ____ in the garden when it started to snow.']
+UNIT['writing'] = dict(
+    title='Write a story from notes',
+    goal_ar='حوِّلِ الملاحظاتِ القصيرةَ أدناه إلى قصّةٍ كاملةٍ بضميرِ الغائب (she / her)، كما فعلنا في قصّةِ جيمي.',
+    goal_en='Turn the short notes below into a full story in the third person, like Jamie’s story.',
+    steps=[('Read the notes. Write full sentences in the past.', 'اقرأِ الملاحظاتِ واكتبْ جملًا كاملةً في الماضي.'),
+           ('Use while + the past continuous for the long action.', 'استعملْ while مع الماضي المستمرّ للحدثِ الطويل.'),
+           ('Use had + V3 for the earlier action.', 'استعملِ الماضيَ التامَّ (had + V3) للحدثِ الأسبق.'),
+           ('Join your ideas with and, but, so, then, finally.', 'اربطْ أفكارَك بـ and وbut وso وthen وfinally.')],
+    useful=['One Saturday morning, …', 'While she was …', 'She saw …', 'She had never …', 'Then …', 'Finally, …'],
+    frame='<b>Title: A lucky day</b><br>• Saturday morning — Lina / walk to the market with her little brother<br>• while / cross the road — see a purse on the ground<br>'
+          '• look inside — find some money and an ID card<br>• take it to the police station<br>• the owner / already / report it lost — very happy — thank Lina',
+    prompt_en='Write the story (8–10 sentences).', prompt_ar='اكتبِ القصّة (8–10 جمل).', lines=9)

@@ -147,118 +147,144 @@
   .box .def + .formula{margin-top:6px}
   .gtitle{font-family:'Caveat',cursive;font-weight:700;color:var(--red);font-size:24px;direction:ltr;text-align:left;margin:2px 0 0}
   .ak-row .v b{color:var(--red)}
+  #flow{position:absolute;left:-9999px;top:0;width:210mm}
+  .wtask{border:2px dashed var(--blue);border-radius:15px 225px 15px 255px/255px 15px 225px 15px;padding:6px 12px;margin:6px 0;background:#fff}
+  .wtask .wt-h{font-family:'Marhey',cursive;color:var(--red);font-size:15px;direction:ltr;text-align:left}
+  ol.steps{direction:ltr;text-align:left;margin:3px 0;padding-left:22px}
+  ol.steps li{margin:2px 0;line-height:1.3}
+  .en-step{display:block;font-family:'Patrick Hand',cursive;font-size:15px;color:var(--blue-d)}
+  .ar-step{display:block;direction:rtl;text-align:left;font-size:13.5px;color:#444}
+  .para.frame{font-size:15px;line-height:1.7;padding:7px 12px}
+  .wlines .writeline{height:26px;margin:4px 0}
+  table.mini{width:auto;margin:2px auto;font-size:14px} table.mini td,table.mini th{padding:2px 10px}
   .ak-row .n{unicode-bidi:isolate}
 </style>
 </head>
 <body>
-<div class="page">
+<template id="page-tpl"><div class="page">
 <div class="washi"></div>
 <div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
 <div class="content">
-<div class="lesson-head">
+<div class="foot"><span class="nmslot"></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span class="pl" data-label="Unit 1 Review"></span></div>
+</div>
+</div>
+</template>
+<template id="first-head"><div class="lesson-head">
 <h1>Unit 1 Review</h1>
 <p class="subtitle">مراجعة الوحدة الأولى — الوصولُ إلى فلسطين</p>
 <svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#c22b1c" stroke-width="2.5" stroke-linecap="round"/></svg>
 <p class="levelline">English for Palestine 9 · Getting to Palestine</p>
 <div class="namedate"><span>Name: ______________</span><span>Date: ______________</span></div>
 </div>
+</template>
+<div id="flow">
 <div class="section">
 <div class="sec-head"><div class="badge red">1</div><div class="sec-title">Vocabulary · مفردات الوحدة</div></div>
 <table class="vocab"><tr><th>#</th><th>Word</th><th>المعنى</th><th>Synonym <span class="sy">=</span> / Antonym <span class="an">≠</span></th></tr><tr><td class="n">1</td><td class="w">airport</td><td class="m">مَطار</td><td class="sa">—</td></tr><tr><td class="n">2</td><td class="w">attendant</td><td class="m">مُضيفُ / مُضيفةُ طيران</td><td class="sa"><span class="an">≠</span> passenger</td></tr><tr><td class="n">3</td><td class="w">captain</td><td class="m">قائدُ الطائرة</td><td class="sa"><span class="sy">=</span> pilot</td></tr><tr><td class="n">4</td><td class="w">complete</td><td class="m">يُكمِلُ · يملأُ (استمارة)</td><td class="sa"><span class="sy">=</span> fill in, finish</td></tr><tr><td class="n">5</td><td class="w">land</td><td class="m">تهبطُ (الطائرة)</td><td class="sa"><span class="an">≠</span> take off</td></tr><tr><td class="n">6</td><td class="w">landing card</td><td class="m">بطاقةُ الوصول</td><td class="sa">—</td></tr><tr><td class="n">7</td><td class="w">passport</td><td class="m">جوازُ السفر</td><td class="sa">—</td></tr><tr><td class="n">8</td><td class="w">right now</td><td class="m">الآنَ مباشرةً</td><td class="sa"><span class="sy">=</span> immediately · <span class="an">≠</span> later</td></tr><tr><td class="n">9</td><td class="w">take off</td><td class="m">تُقلِعُ (الطائرة)</td><td class="sa"><span class="an">≠</span> land</td></tr><tr><td class="n">10</td><td class="w">community</td><td class="m">مجتمعٌ · جماعةٌ محلّيّة</td><td class="sa">—</td></tr><tr><td class="n">11</td><td class="w">gate</td><td class="m">بوّابة</td><td class="sa"><span class="sy">=</span> entrance</td></tr><tr><td class="n">12</td><td class="w">guide</td><td class="m">مُرشِدٌ · دليلٌ سياحيّ</td><td class="sa">—</td></tr><tr><td class="n">13</td><td class="w">local</td><td class="m">محلّيّ</td><td class="sa"><span class="an">≠</span> foreign</td></tr><tr><td class="n">14</td><td class="w">museum</td><td class="m">مُتحَف</td><td class="sa">—</td></tr><tr><td class="n">15</td><td class="w">mini-bus</td><td class="m">حافلةٌ صغيرة</td><td class="sa">—</td></tr><tr><td class="n">16</td><td class="w">schedule</td><td class="m">جدولُ مواعيد</td><td class="sa"><span class="sy">=</span> timetable, plan</td></tr><tr><td class="n">17</td><td class="w">site</td><td class="m">مَوقِعٌ (مكان)</td><td class="sa"><span class="sy">=</span> place</td></tr><tr><td class="n">18</td><td class="w">through</td><td class="m">عَبْرَ · مِن خلال</td><td class="sa">—</td></tr><tr><td class="n">19</td><td class="w">village</td><td class="m">قرية</td><td class="sa"><span class="an">≠</span> city</td></tr><tr><td class="n">20</td><td class="w">religious</td><td class="m">دينيّ</td><td class="sa"><span class="sy">=</span> holy</td></tr><tr><td class="n">21</td><td class="w">Damascus Gate</td><td class="m">بابُ العامود (في القدس)</td><td class="sa">—</td></tr></table><p class="legend"><span class="sy">=</span> synonym (مرادف) &nbsp; · &nbsp; <span class="an">≠</span> antonym (ضدّ)</p></div>
-<div class="foot"><span class="nm">T. Wad Refae</span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 1 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ١ من ٦</span></span></div>
-
-</div>
-</div>
-<div class="page">
-<div class="washi"></div>
-<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
-<div class="content">
-<div class="ptitle">Let's Practise!</div>
-<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
-<div class="q">
+<div data-title="<div class=&quot;ptitle&quot;>Let's Practise!</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
 <div class="sec-head"><div class="badge blue">2</div><div class="sec-title">Fill in the blanks · املأ الفراغ</div></div>
 <p class="q-instr"><span class="en-line">Fill in the blanks with words from the word bank.</span><span class="ar-line">املأ/ي الفراغاتِ بكلماتٍ مناسبةٍ من بنكِ الكلمات.</span></p>
 <div class="wordbank"><b>بنك الكلمات · Word bank</b>passport &nbsp;·&nbsp; complete &nbsp;·&nbsp; land &nbsp;·&nbsp; attendant &nbsp;·&nbsp; schedule &nbsp;·&nbsp; guide &nbsp;·&nbsp; through &nbsp;·&nbsp; local</div><ol class="enlist"><li>You must show your <span class="blank"></span> at the airport before you travel.</li><li>Please <span class="blank"></span> this landing card before you leave the plane.</li><li>The plane is going to <span class="blank"></span> at Amman airport in twenty minutes.</li><li>The flight <span class="blank"></span> brought us some water and a sandwich.</li><li>According to the <span class="blank"></span>, our mini-bus leaves at 8:30 tomorrow.</li><li>Our <span class="blank"></span> showed us the old streets and told us their history.</li><li>We walked <span class="blank"></span> Damascus Gate into the Old City.</li><li>We bought fresh bread from a <span class="blank"></span> bakery near the market.</li></ol></div>
 <div class="section">
 <div class="sec-head"><div class="badge red">3</div><div class="sec-title">Reading · القطعة</div></div>
 <p class="q-instr"><span class="en-line">Read the passage carefully, then answer the questions.</span><span class="ar-line">اقرأ/ي القطعةَ بعناية، ثمَّ أجب/أجيبي عن الأسئلةِ التي تليها.</span></p><div class="passage"><div class="pt">A Trip to Palestine</div><p><span class="pn">1</span>Rami Saleh is fifteen. He lives in Chicago with his family, but his grandparents live in a village near Ramallah. This summer, Rami and his parents are flying to Amman, and then they are travelling to Palestine by bus. Rami is very excited because it is his first visit.</p><p><span class="pn">2</span>On the plane, a friendly attendant gives Rami a landing card. He completes it carefully and puts it in his passport. “We are landing in thirty minutes,” says the captain. Rami looks out of the window and sees the desert below.</p><p><span class="pn">3</span>The family’s schedule is busy. Tomorrow they are visiting Jerusalem with a local guide. The mini-bus leaves the hotel at eight o’clock, and the tour starts at nine. They are walking through Damascus Gate into the Old City, and they are visiting the religious sites and a small museum.</p><p><span class="pn">4</span>Next week, Rami is staying with his grandparents. His grandfather gets up early every day and works on his farm. “In our community, everybody helps,” he says. Rami wants to learn about his family’s history, and he is not going home before he sees every corner of the village.</p></div></div>
-<div class="foot"><span></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 1 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٢ من ٦</span></span></div>
-
-</div>
-</div>
-<div class="page">
-<div class="washi"></div>
-<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
-<div class="content">
-<div class="ptitle">Reading Check</div>
-<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
-<div class="q">
+<div data-title="<div class=&quot;ptitle&quot;>Reading Check</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
 <div class="sec-head"><div class="badge blue">4</div><div class="sec-title">True or False · صح أم خطأ</div></div>
 <p class="q-instr"><span class="en-line">Write ✔ for true or ✘ for false. Correct the false sentences.</span><span class="ar-line">ضع/ي ✔ للعبارةِ الصحيحة و✘ للخاطئة، ثمَّ صحّح/ي الخاطئة.</span></p>
-<ol class="enlist tight"><li>Rami’s grandparents live in Chicago. <span class="tf">( ✔ / ✘ )</span></li><li>This is Rami’s first visit to Palestine. <span class="tf">( ✔ / ✘ )</span></li><li>The captain gives Rami a landing card. <span class="tf">( ✔ / ✘ )</span></li><li>The tour of Jerusalem starts at nine o’clock. <span class="tf">( ✔ / ✘ )</span></li><li>Rami’s grandfather gets up late every day. <span class="tf">( ✔ / ✘ )</span></li></ol></div>
+<ol class="enlist tight"><li>Rami’s grandparents live in Chicago. <span class="tf">( ✔ / ✘ )</span></li><li>This is Rami’s first visit to Palestine. <span class="tf">( ✔ / ✘ )</span></li><li>The captain gives Rami a landing card. <span class="tf">( ✔ / ✘ )</span></li><li>The tour of Jerusalem starts at nine o’clock. <span class="tf">( ✔ / ✘ )</span></li><li>Rami’s grandfather gets up late every day. <span class="tf">( ✔ / ✘ )</span></li><li>Rami and his family are visiting a small museum in Jerusalem. <span class="tf">( ✔ / ✘ )</span></li></ol></div>
 <div class="q">
-<div class="sec-head"><div class="badge blue">5</div><div class="sec-title">Comprehension · أسئلة الفهم</div></div>
+<div class="sec-head"><div class="badge blue">5</div><div class="sec-title">Choose · اختر</div></div>
+<p class="q-instr"><span class="en-line">Choose the correct answer according to the passage.</span><span class="ar-line">اختر/ي الإجابةَ الصحيحةَ حسبَ القطعة.</span></p>
+<ol class="enlist tight"><li>Where do Rami’s grandparents live?<br><span class="choices"><span class="opt">a) in Chicago</span><span class="opt">b) in a village near Ramallah</span><span class="opt">c) in Amman</span></span></li><li>Who gives Rami a landing card?<br><span class="choices"><span class="opt">a) the captain</span><span class="opt">b) the guide</span><span class="opt">c) a friendly attendant</span></span></li><li>What time does the mini-bus leave the hotel?<br><span class="choices"><span class="opt">a) at eight o’clock</span><span class="opt">b) at nine o’clock</span><span class="opt">c) at ten o’clock</span></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">6</div><div class="sec-title">Comprehension · أسئلة الفهم</div></div>
 <p class="q-instr"><span class="en-line">Answer the questions from the passage.</span><span class="ar-line">أجب/أجيبي عن الأسئلةِ من القطعة.</span></p>
-<ol class="enlist tight"><li>How is Rami’s family travelling from Amman to Palestine?<span class="ans"></span></li><li>What does Rami do with the landing card?<span class="ans"></span></li><li>Who is going with the family to Jerusalem?<span class="ans"></span></li><li>What does Rami want to learn about?<span class="ans"></span></li></ol></div>
+<ol class="enlist tight"><li>How is Rami’s family travelling from Amman to Palestine?<span class="ans"></span></li><li>What does Rami do with the landing card?<span class="ans"></span></li><li>Who is going with the family to Jerusalem?<span class="ans"></span></li><li>What does Rami want to learn about?<span class="ans"></span></li><li>Why is Rami very excited?<span class="ans"></span></li><li>What does Rami see out of the window?<span class="ans"></span></li></ol></div>
 <div class="q">
-<div class="sec-head"><div class="badge blue">6</div><div class="sec-title">Synonyms & Antonyms · المرادف والضدّ</div></div>
+<div class="sec-head"><div class="badge blue">7</div><div class="sec-title">What does it refer to? · على مَن/ماذا يعود؟</div></div>
+<p class="q-instr"><span class="en-line">What do the words in “ ” refer to?</span><span class="ar-line">على مَن أو على ماذا تعودُ الكلماتُ بين علامتَي التنصيص؟</span></p>
+<ol class="enlist tight"><li>“He” in “He completes it carefully” (paragraph 2): ____________</li><li>“it” in “He completes it carefully” (paragraph 2): ____________</li><li>“he” in “he says” (paragraph 4): ____________</li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">8</div><div class="sec-title">Synonyms & Antonyms · المرادف والضدّ</div></div>
 <p class="q-instr"><span class="en-line">Find words in the passage that mean the same or the opposite.</span><span class="ar-line">استخرج/ي من القطعةِ كلماتٍ بمعنى الكلماتِ التالية أو بعكسِها.</span></p>
-<ol class="enlist tight"><li>A word that means “fills in” (paragraph 2): ____________</li><li>The opposite of “taking off” (paragraph 2): ____________</li><li>A word that means “timetable” (paragraph 3): ____________</li><li>The opposite of “foreign” (paragraph 3): ____________</li></ol></div>
-<div class="foot"><span></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 1 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٣ من ٦</span></span></div>
-
-</div>
-</div>
-<div class="page">
-<div class="washi"></div>
-<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
-<div class="content">
-<div class="ptitle">Grammar · القواعد</div>
-<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
-<div class="section">
-<div class="sec-head"><div class="badge red">7</div><div class="sec-title">Present Continuous · المضارع المستمرّ (now & future plans)</div></div>
+<ol class="enlist tight"><li>A word that means “fills in” (paragraph 2): ____________</li><li>The opposite of “taking off” (paragraph 2): ____________</li><li>A word that means “timetable” (paragraph 3): ____________</li><li>The opposite of “foreign” (paragraph 3): ____________</li><li>A word that means “trip” (paragraph 1): ____________</li><li>The opposite of “late” (paragraph 4): ____________</li></ol></div>
+<div data-title="<div class=&quot;ptitle&quot;>Grammar · القواعد</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="section">
+<div class="sec-head"><div class="badge red">9</div><div class="sec-title">Present Continuous · المضارع المستمرّ (now & future plans)</div></div>
 <div class="box"><p class="def">نستعملُ المضارعَ المستمرَّ لحدثٍ <span class="hl-y">يجري الآن</span>، ولـ<span class="hl-g">خطّةٍ مرتَّبةٍ</span> في المستقبلِ القريب مع كلمةِ زمنٍ مستقبليّة مثل <span class="en">tomorrow · next week · this summer</span>.<span class="en-fact">We use the present continuous for actions happening now and for fixed plans in the near future.</span></p><div class="formula">am / is / are + verb<span class="ing">-ing</span></div></div><ul class="facts"><li>الإملاء: <span class="en">arrive → arriving</span> (نحذفُ e) · <span class="en">sit → sitting</span> (نُضاعفُ الحرفَ الأخير).<span class="en-fact">Spelling: drop the silent -e · double the last consonant in short verbs.</span></li><li>النفي: <span class="en">am not / isn’t / aren’t + V-ing</span> · السؤال: <span class="en">Are you staying …?</span><span class="en-fact">Negative: am not / isn’t / aren’t + V-ing · Question: Are you … ?</span></li></ul><div class="rule-ex">✔ Look! The plane <b>is landing</b> now.<br>✔ We <b>are visiting</b> Jerusalem tomorrow.</div></div>
 <div class="section">
-<div class="sec-head"><div class="badge red">8</div><div class="sec-title">Present Simple · المضارع البسيط (routines & timetables)</div></div>
+<div class="sec-head"><div class="badge red">10</div><div class="sec-title">Present Simple · المضارع البسيط (routines & timetables)</div></div>
 <div class="box"><p class="def">نستعملُ المضارعَ البسيطَ لـ<span class="hl-y">العاداتِ والأحداثِ المنتظمة</span>، ولـ<span class="hl-g">المواعيدِ الثابتةِ في الجداول</span> حتّى لو كانت في المستقبل (رحلاتُ الطيران، الحافلات، بدايةُ الجولات).<span class="en-fact">We use the present simple for routines and regular actions, and for fixed timetables, even in the future.</span></p><div class="formula">I / you / we / they + verb &nbsp;|&nbsp; he / she / it + verb<span class="ing">-s / -es</span></div></div><ul class="facts"><li><span class="en">go → goes · watch → watches · fly → flies · play → plays</span><span class="en-fact">Add -s, or -es after -o, -s, -sh, -ch, -x; consonant + y → -ies.</span></li><li>النفي: <span class="en">don’t / doesn’t + verb</span> · السؤال: <span class="en">Does the bus leave at 8?</span><span class="en-fact">Negative: don’t / doesn’t + verb · Question: Do / Does … ?</span></li></ul><table><tr><th>Present continuous</th><th>Present simple</th></tr><tr><td class="en">now: Rami <b>is reading</b> his landing card.</td><td class="en">routine: Rami <b>reads</b> every evening.</td></tr><tr><td class="en">plan: We <b>are leaving</b> tomorrow.</td><td class="en">timetable: The bus <b>leaves</b> at 8:00.</td></tr></table><div class="rule-ex">✔ The flight <b>leaves</b> at 10:15 tomorrow.<br>✔ Grandad <b>gets up</b> early every day.</div></div>
-<div class="sticky"><div class="lbl">&#10022; تذكّر/ي دائمًا · Remember</div><div class="txt">خطّةٌ شخصيّةٌ مرتَّبة أو حدثٌ يجري الآن ← <span class="en">am/is/are + V-ing</span> · عادةٌ أو جدولٌ ثابت ← <span class="en">V / V-s</span><span class="en-fact">A personal plan or an action now → present continuous · a routine or a timetable → present simple.</span></div></div><div class="foot"><span></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 1 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٤ من ٦</span></span></div>
-
-</div>
-</div>
-<div class="page">
-<div class="washi"></div>
-<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
-<div class="content">
-<div class="ptitle">Grammar Practice</div>
-<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
+<div class="sticky"><div class="lbl">&#10022; تذكّر/ي دائمًا · Remember</div><div class="txt">خطّةٌ شخصيّةٌ مرتَّبة أو حدثٌ يجري الآن ← <span class="en">am/is/are + V-ing</span> · عادةٌ أو جدولٌ ثابت ← <span class="en">V / V-s</span><span class="en-fact">A personal plan or an action now → present continuous · a routine or a timetable → present simple.</span></div></div><div data-title="<div class=&quot;ptitle&quot;>Grammar Practice</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
+<div class="sec-head"><div class="badge blue">11</div><div class="sec-title">Choose · اختر</div></div>
+<p class="q-instr"><span class="en-line">Choose the correct form.</span><span class="ar-line">اختر/ي الصيغةَ الصحيحة.</span></p>
+<ol class="enlist tight"><li>The train to Jericho (leaves / is leaving) at 7:00 every morning.</li><li>Shh! The baby (sleeps / is sleeping).</li><li>We (fly / are flying) to Amman tomorrow. We booked the tickets last week.</li><li>My father (drives / is driving) to work every day.</li><li>Look! It (rains / is raining).</li></ol></div>
 <div class="q">
-<div class="sec-head"><div class="badge blue">9</div><div class="sec-title">Now or Future? · الآن أم المستقبل؟</div></div>
+<div class="sec-head"><div class="badge blue">12</div><div class="sec-title">Now or Future? · الآن أم المستقبل؟</div></div>
 <p class="q-instr"><span class="en-line">Write N (happening now) or F (a future plan).</span><span class="ar-line">اكتب/ي N إذا كان الحدثُ يجري الآن، أو F إذا كان خطّةً في المستقبل.</span></p>
 <ol class="enlist"><li>Hurry up! The mini-bus is leaving. <span class="blank"></span></li><li>We are flying to Amman next Monday. <span class="blank"></span></li><li>Be quiet, please — the captain is speaking. <span class="blank"></span></li><li>My uncle is meeting us at the airport tomorrow. <span class="blank"></span></li><li>Look! Those children are waving at the plane. <span class="blank"></span></li></ol></div>
 <div class="q">
-<div class="sec-head"><div class="badge blue">10</div><div class="sec-title">Complete · أكمل</div></div>
+<div class="sec-head"><div class="badge blue">13</div><div class="sec-title">Complete · أكمل</div></div>
 <p class="q-instr"><span class="en-line">Complete with the present continuous or the present simple of the verbs.</span><span class="ar-line">أكمل/ي بالمضارعِ المستمرّ أو المضارعِ البسيطِ للأفعالِ بين القوسين.</span></p>
 <ol class="enlist"><li>Look! The plane <span class="blank"></span> (take off) right now.</li><li>The flight to Amman <span class="blank"></span> (leave) at 10:15 every Monday.</li><li>We <span class="blank"></span> (visit) the museum next Saturday. It’s all arranged.</li><li>My grandmother <span class="blank"></span> (get up) early every morning.</li><li>The tour <span class="blank"></span> (start) at nine tomorrow, so don’t be late.</li><li>What <span class="blank"></span> you <span class="blank"></span> (do) this evening?</li></ol></div>
-<div class="foot"><span></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 1 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٥ من ٦</span></span></div>
-
-</div>
-</div>
-<div class="page">
-<div class="washi"></div>
-<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
-<div class="content">
-<div class="ptitle">Grammar Practice</div>
-<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#1e4e9c" stroke-width="2.5" stroke-linecap="round"/></svg>
 <div class="q">
-<div class="sec-head"><div class="badge blue">11</div><div class="sec-title">The Schedule · الجدول</div></div>
+<div class="sec-head"><div class="badge blue">14</div><div class="sec-title">The Schedule · الجدول</div></div>
 <p class="q-instr"><span class="en-line">Write sentences about the tour schedule. Use the present simple.</span><span class="ar-line">اكتب/ي جملًا عن جدولِ الجولةِ بالمضارعِ البسيط.</span></p>
 <ol class="enlist"><li>the mini-bus / leave / the hotel / at 8:00<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>the tour / start / at Damascus Gate / at 9:00<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>the museum / open / at 10:30<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>we / have / lunch / at 1:00<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li></ol></div>
 <div class="q">
-<div class="sec-head"><div class="badge blue">12</div><div class="sec-title">Correct the verbs · صحّح الأفعال</div></div>
+<div class="sec-head"><div class="badge blue">15</div><div class="sec-title">Negatives & questions · النفي والسؤال</div></div>
+<p class="q-instr"><span class="en-line">Change the sentences as shown in brackets.</span><span class="ar-line">حوِّل/ي الجملَ كما هو مطلوبٌ بين القوسين.</span></p>
+<ol class="enlist"><li>They are visiting the museum tomorrow. (negative)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>The bus leaves at 8:00. (question)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>Rami is staying with his grandparents. (question)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>The museum opens on Fridays. (negative)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">16</div><div class="sec-title">Correct the verbs · صحّح الأفعال</div></div>
 <p class="q-instr"><span class="en-line">Correct the verbs between brackets.</span><span class="ar-line">صحّح/ي الأفعالَ بين القوسين حسبَ القاعدة.</span></p>
-<ol class="enlist"><li>Listen! Somebody (knock) <span class="blank"></span> at the door.</li><li>Rami usually (fly) <span class="blank"></span> to Palestine in the summer.</li><li>We (stay) <span class="blank"></span> with my aunt next weekend. We booked it last month.</li><li>The museum (open) <span class="blank"></span> at nine o’clock every day.</li><li>Sami (not / come) <span class="blank"></span> to the party tomorrow — he is busy.</li><li>(you / go) <span class="blank"></span> to Jericho next week?</li></ol></div>
-<div class="foot"><span class="nm">T. Wad Refae</span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span>Unit 1 Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة ٦ من ٦</span></span></div>
-
+<ol class="enlist"><li>Listen! Somebody (knock) <span class="blank"></span> at the door.</li><li>Rami usually (fly) <span class="blank"></span> to Palestine in the summer.</li><li>We (stay) <span class="blank"></span> with my aunt next weekend. We booked it last month.</li><li>The museum (open) <span class="blank"></span> at nine o’clock every day.</li><li>Sami (not / come) <span class="blank"></span> to the party tomorrow — he is busy.</li><li>(you / go) <span class="blank"></span> to Jericho next week?</li><li>The plane (land) <span class="blank"></span> in Amman at 3:15 tomorrow afternoon. It’s on the timetable.</li><li>Hurry up! Everybody (wait) <span class="blank"></span> for you.</li></ol></div>
+<div data-title="<div class=&quot;ptitle&quot; style=&quot;color:var(--red)&quot;>Writing · الكتابة</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#c22b1c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="section">
+<div class="sec-head"><div class="badge red">17</div><div class="sec-title">Writing · الكتابة — An email about your trip</div></div>
+<div class="box"><p class="def">تخيّلْ أنّك وصلتَ إلى فلسطينَ في رحلة. اكتبْ رسالةً إلكترونيّةً قصيرةً إلى صديقٍ أو قريب: أخبرْه أنّك وصلتَ بسلام، وماذا ستفعلُ في الأيّامِ القادمة.<span class="en-fact">Imagine you have arrived in Palestine on a trip. Write a short email to a friend or a relative.</span></p></div><div class="wtask"><div class="wt-h">What do I need to do? · ماذا أكتب؟</div><ol class="steps"><li><span class="en-step">Start: To … / Subject … / Dear …,</span><span class="ar-step">ابدأْ بالبيانات: إلى مَن؟ وما الموضوع؟ ثمَّ التحيّة Dear …,</span></li><li><span class="en-step">Paragraph 1: Say that you have arrived. Write about the journey.</span><span class="ar-step">الفقرةُ الأولى: قلْ إنّك وصلتَ بسلام، وصِفِ الرحلةَ باختصار.</span></li><li><span class="en-step">Paragraph 2: Write your plans for the next days and the times on your schedule.</span><span class="ar-step">الفقرةُ الثانية: خططُك للأيّامِ القادمة (am / is / are + V-ing)، ومواعيدُ الجدول (المضارعُ البسيط).</span></li><li><span class="en-step">Finish: Best wishes, + your name.</span><span class="ar-step">الخاتمة: Best wishes ثمَّ اسمُك.</span></li></ol></div><div class="wordbank"><b>عباراتٌ تساعدُك · Useful language</b>We have arrived safely. &nbsp;·&nbsp; The journey was long, but … &nbsp;·&nbsp; Tomorrow we are visiting … &nbsp;·&nbsp; Next week I am staying with … &nbsp;·&nbsp; The bus leaves at … &nbsp;·&nbsp; The tour starts at …</div></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">18</div><div class="sec-title">Write · اكتب</div></div>
+<p class="q-instr"><span class="en-line">Write your email (8–10 sentences).</span><span class="ar-line">اكتبْ رسالتَك (8–10 جمل).</span></p>
+<div class="para frame">To: ______________ &nbsp;&nbsp; Subject: ______________<br>Dear ______________,</div><div class="wlines"><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div></div></div>
 </div>
-</div>
+<script>
+(function(){
+  function paginate(){
+    var flow=document.getElementById('flow'); if(!flow) return;
+    var tpl=document.getElementById('page-tpl').innerHTML, blocks=[].slice.call(flow.children), pages=[], cur=null, title='';
+    function newPage(t, first){
+      var w=document.createElement('div'); w.innerHTML=tpl; var pg=w.firstElementChild; document.body.insertBefore(pg, flow);
+      var c=pg.querySelector('.content'), f=c.querySelector('.foot');
+      if(first){ var h=document.getElementById('first-head'); c.insertBefore(h.content.cloneNode(true), f); }
+      else { var d=document.createElement('div'); d.innerHTML=t; while(d.firstChild) c.insertBefore(d.firstChild, f); }
+      cur={pg:pg,c:c,f:f,n:0}; pages.push(cur); return cur;
+    }
+    function over(p){ return p.c.scrollHeight > p.c.clientHeight + 1; }
+    newPage('', true);
+    blocks.forEach(function(b){
+      if(b.dataset.title){ title=b.dataset.title; if(cur.n) newPage(title); }
+      cur.c.insertBefore(b, cur.f); cur.n++;
+      if(over(cur) && cur.n>1){ cur.c.removeChild(b); cur.n--; newPage(title); cur.c.insertBefore(b, cur.f); cur.n++; }
+    });
+    flow.remove();
+    var total=pages.length, ar=function(n){ return String(n).replace(/[0-9]/g,function(d){ return '٠١٢٣٤٥٦٧٨٩'[d]; }); };
+    pages.forEach(function(p,i){
+      p.f.querySelector('.pl').innerHTML=p.f.querySelector('.pl').dataset.label+' · <span dir="rtl" style="unicode-bidi:isolate">صفحة '+ar(i+1)+' من '+ar(total)+'</span>';
+      if(i===0||i===total-1) p.f.querySelector('.nmslot').innerHTML='<span class="nm">T. Wad Refae</span>';
+    });
+    document.body.dataset.paginated='1';
+  }
+  (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(paginate);
+})();
+</script>
 </body>
 </html>
