@@ -10,7 +10,7 @@
 #   2. Fill in the blanks (word bank)
 #   3. Reading passage → True/False → comprehension questions → find a synonym / antonym in it
 #   4. Grammar — the rule explained, then book-style questions + "Correct the verbs"
-#   5. Answer key on a separate last page
+#   (No answer key — teacher's rule, 2026-12: the review sheets carry no answer key at all.)
 #
 # Unit content lives in unit_reviews/g<grade>_u<unit>.py (a dict called UNIT).
 # Usage:  python3 build_unit_reviews.py [g9_u1 g9_u2 ...]   (no args = all units)
@@ -216,8 +216,8 @@ def assemble(U):
 def build(U):
     g, u = U['grade'], U['unit']
     name = 'g%d-u%d-review' % (g, u)
-    pages, titles, key_rows = assemble(U)
-    total = len(pages) + 1
+    pages, titles, _ = assemble(U)
+    total = len(pages)
     label = lambda p: 'Unit %d Review · <span dir="rtl" style="unicode-bidi:isolate">صفحة %s من %s</span>' % (u, ar_num(p), ar_num(total))
     head = ('<div class="lesson-head">\n<h1>Unit %d Review</h1>\n<p class="subtitle">مراجعة الوحدة %s — %s</p>\n%s\n'
             '<p class="levelline">%s</p>\n<div class="namedate"><span>Name: ______________</span><span>Date: ______________</span></div>\n</div>\n'
@@ -227,12 +227,7 @@ def build(U):
             % (u, U['en'], g, LINK, BASE_CSS, EXTRA_CSS))
     for p, blocks in enumerate(pages, 1):
         inner = (head if p == 1 else ptitle(titles[p - 1])) + ''.join(blocks)
-        html += page(inner + foot(p == 1, label(p)))
-    key = '<div class="answerkey"><div class="ak-title">\U0001f511 Answer Key · مفتاح الإجابات للمعلمة</div>'
-    for n, v in key_rows:
-        key += '<div class="ak-row"><span class="n">%s</span> <span class="v">%s</span></div>' % (n, v)
-    key += '</div>'
-    html += page(ptitle('Answer Key', red=True) + key + foot(True, label(total)))
+        html += page(inner + foot(p in (1, total), label(p)))
     html += '</body>\n</html>\n'
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, name + '.html'), 'w', encoding='utf-8') as f:
