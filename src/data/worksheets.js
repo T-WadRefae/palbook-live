@@ -372,6 +372,22 @@ export const WORKSHEET_TOPICS = [
       },
     ],
   },
+  {
+    id: 'passive-voice',
+    titleEn: 'Passive Voice',
+    titleAr: 'المبني للمجهول',
+    emoji: '🔄',
+    grad: 'g-blue',
+    levels: [
+      {
+        level: 1,
+        en: 'Present & Past Simple — is/are + V3 & was/were + V3',
+        ar: 'المضارع والماضي البسيط — is/are + V3 و was/were + V3',
+        pdf: '/worksheets/passive-voice-1.pdf',
+        html: '/worksheets/passive-voice-1.html',
+      },
+    ],
+  },
 ];
 
 export default WORKSHEET_TOPICS;
