@@ -60,6 +60,13 @@
 | `g6-u6-review` | Grade 6 · Unit 6 — Healthy food |
 | `g6-u7-review` | Grade 6 · Unit 7 — The olive trees of Palestine |
 | `g6-u8-review` | Grade 6 · Unit 8 — Signs around us |
+| `g7-u1-review` | Grade 7 · Unit 1 — Oh, hello! |
+| `g7-u2-review` | Grade 7 · Unit 2 — World languages |
+| `g7-u3-review` | Grade 7 · Unit 3 — Animal magic |
+| `g7-u4-review` | Grade 7 · Unit 4 — Keep in touch! |
+| `g7-u6-review` | Grade 7 · Unit 6 — Goal! |
+| `g7-u7-review` | Grade 7 · Unit 7 — The craft show |
+| `g7-u8-review` | Grade 7 · Unit 8 — The hike |
 | `g9-u1-review` | Grade 9 · Unit 1 — Getting to Palestine |
 | `g9-u2-review` | Grade 9 · Unit 2 — A Guest Is Coming |
 | `g9-u3-review` | Grade 9 · Unit 3 — Something Is Not Right |
