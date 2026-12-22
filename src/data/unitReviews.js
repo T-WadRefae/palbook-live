@@ -3,6 +3,7 @@
 // worksheets/build_unit_reviews.py and served from /public/worksheets/unit-reviews.
 // To publish a new unit's review: build + export it, then add the unit number here.
 const REVIEW_UNITS = {
+  6: [1, 2, 3, 4, 6, 7, 8],
   9: [1, 2, 3, 4, 5, 6],
 };
 

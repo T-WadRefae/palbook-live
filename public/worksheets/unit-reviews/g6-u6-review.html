@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 6 Review — Healthy food | Grade 6 | T. Wad Refae</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Patrick+Hand&family=Aref+Ruqaa:wght@400;700&family=Marhey:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#ffffff; --outer:#e8e2d2;
+    --rule:#cfe0f2; --margin:#f0a8a4;
+    --blue:#1e4e9c; --blue-d:#173e7e; --red:#c22b1c;
+    --hl-y:#fff3a1; --hl-p:#ffd9e0; --hl-g:#d8f3c9;
+    --grey:#6d6a63;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--outer)}
+  body{font-family:'Aref Ruqaa',serif;color:#222;direction:rtl}
+
+  .page{
+    position:relative;width:210mm;height:297mm;margin:12px auto;background:var(--paper);
+    background-image:repeating-linear-gradient(to bottom,transparent 0 32px,var(--rule) 32px 33px);
+    box-shadow:0 6px 22px rgba(0,0,0,.18);overflow:hidden;padding:13mm 13mm 9mm 19mm;
+  }
+  .page::before{content:"";position:absolute;top:0;bottom:0;right:13mm;width:2px;background:var(--margin)}
+  .holes{position:absolute;left:5mm;top:0;bottom:0;width:8mm;display:flex;flex-direction:column;justify-content:space-around;align-items:center;padding:22px 0}
+  .holes span{width:11px;height:11px;border-radius:50%;background:var(--outer);box-shadow:inset 0 0 0 2px #d8d1bf}
+  .washi{position:absolute;top:4mm;left:50%;transform:translateX(-50%) rotate(-2deg);width:140px;height:22px;background:repeating-linear-gradient(45deg,#bcd7c4 0 10px,#a9c9b3 10px 20px);opacity:.85;border-radius:2px;box-shadow:0 2px 4px rgba(0,0,0,.12)}
+
+  .content{position:relative;z-index:2;height:100%;display:flex;flex-direction:column}
+
+  .lesson-head{text-align:center;margin-top:4px}
+  h1{font-family:'Caveat',cursive;color:var(--blue);font-size:42px;margin:2px 0 1px;text-align:center;direction:ltr;line-height:1.05}
+  .subtitle{font-family:'Marhey',cursive;text-align:center;color:var(--red);font-size:15px;margin:0 0 2px}
+  .squiggle{display:block;margin:0 auto 5px;width:280px;height:11px}
+  .levelline{font-family:'Caveat',cursive;color:var(--red);font-weight:700;font-size:23px;direction:ltr;margin:1px 0 4px;text-align:center}
+  .namedate{display:flex;justify-content:center;gap:46px;direction:ltr;font-family:'Patrick Hand',cursive;font-size:16px;color:#333;
+    border-top:1px dashed #cbb8b5;border-bottom:1px dashed #cbb8b5;padding:5px 0;margin:0 0 3px}
+
+  .ptitle{font-family:'Caveat',cursive;color:var(--blue);font-size:30px;text-align:center;direction:ltr;margin:4px 0 1px}
+
+  .section,.q{position:relative;margin:6px 0;break-inside:avoid;page-break-inside:avoid}
+  .sec-head{display:flex;align-items:center;gap:9px;margin-bottom:4px;direction:ltr;text-align:left}
+  .badge{flex:none;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    font-family:'Caveat',cursive;font-weight:700;font-size:18px;color:#fff;box-shadow:0 2px 4px rgba(0,0,0,.2)}
+  .badge.red{background:var(--red)} .badge.blue{background:var(--blue)}
+  .sec-title{font-family:'Marhey',cursive;font-size:18px;color:var(--blue-d)}
+
+  .box{background:#fff;border:2px solid var(--blue);padding:8px 12px;margin:5px 0;break-inside:avoid;
+    border-radius:255px 15px 225px 15px/15px 225px 15px 255px}
+  .box.soft{border-color:#c9b9a0;border-style:solid}
+  .formula{font-family:'Patrick Hand',cursive;direction:ltr;text-align:center;font-size:18px;color:var(--red);
+    border:2px dashed var(--red);padding:5px 10px;border-radius:15px 225px 15px 255px/255px 15px 225px 15px;background:#fff;margin-top:5px}
+  .def{font-size:15.5px;line-height:1.54;color:#333;margin:0}
+  .def .en-fact{margin-top:2px}
+
+  .hl-y{background:var(--hl-y);padding:0 3px;border-radius:4px}
+  .hl-p{background:var(--hl-p);padding:0 3px;border-radius:4px}
+  .hl-g{background:var(--hl-g);padding:0 3px;border-radius:4px}
+  .en{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive}
+  .ing{color:var(--red);font-weight:700}
+  .en-fact{display:block;direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;color:var(--blue-d);font-size:13px;line-height:1.25}
+
+  ul.facts{list-style:none;margin:4px 0;padding:0}
+  ul.facts li{position:relative;padding:2px 20px 3px 0;font-size:14px;line-height:1.35}
+  ul.facts li::before{content:"\2605";position:absolute;right:0;color:var(--red);font-size:13px;top:4px}
+
+  table{width:100%;border-collapse:collapse;margin:6px 0;font-size:13px;background:#fff}
+  th,td{border:2px solid var(--blue);padding:3px 6px;text-align:center}
+  th{background:#eaf1fb;font-family:'Marhey',cursive;color:var(--blue-d)}
+  td .en{display:inline-block}
+
+  .examples{display:flex;flex-direction:column;gap:5px;margin-top:5px}
+  .ex{position:relative;border:2px dashed var(--blue);border-radius:14px;padding:10px 12px 6px;background:#fff;break-inside:avoid}
+  .ex .tag{position:absolute;top:-12px;right:14px;background:var(--red);color:#fff;font-family:'Marhey',cursive;
+    font-size:12px;padding:2px 10px;border-radius:10px;box-shadow:0 2px 3px rgba(0,0,0,.2)}
+  .ex .flow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;direction:ltr}
+  .ex .base{font-family:'Patrick Hand',cursive;font-size:15px;color:#555}
+  .ex .arrow{color:var(--red);font-size:19px}
+  .ex .after{font-family:'Patrick Hand',cursive;font-size:16px;color:var(--blue)}
+
+  .sticky{background:var(--hl-y);width:84%;margin:7px auto 2px;padding:9px 16px;transform:rotate(-1.5deg);
+    box-shadow:2px 4px 8px rgba(0,0,0,.18);border-radius:4px 4px 10px 4px}
+  .sticky .lbl{font-family:'Marhey',cursive;color:var(--red);font-size:15px;margin-bottom:3px}
+  .sticky .txt{font-size:15px;line-height:1.63}
+
+  .q-instr{margin-bottom:4px;direction:ltr;text-align:left}
+  .q-instr .en-line{display:block;font-family:'Patrick Hand',cursive;color:var(--blue-d);font-size:14.5px;line-height:1.3}
+  .q-instr .ar-line{display:block;direction:rtl;text-align:left;font-size:14.5px;line-height:1.35;color:#333;margin-top:1px}
+  .q-instr .en{display:inline}
+  ol.enlist{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:16px;line-height:1.83;padding-left:24px;margin:4px 0}
+  ol.enlist li{margin-bottom:1px}
+  .choices{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:15px}
+  .choices .opt{display:inline-block;margin-right:15px}
+  .blank{display:inline-block;min-width:82px;border-bottom:2px dotted var(--blue);margin:0 4px}
+  .wordbank{border:2px dashed var(--red);border-radius:12px;padding:6px 12px;margin:6px 0;background:#fff;
+    direction:ltr;text-align:center;font-family:'Patrick Hand',cursive;font-size:15px;color:var(--blue-d)}
+  .wordbank b{font-family:'Marhey',cursive;color:var(--red);font-size:12px;display:block;margin-bottom:2px;direction:rtl}
+  .match{display:flex;gap:20px;direction:ltr;font-family:'Patrick Hand',cursive;font-size:16px}
+  .match .col{flex:1}
+  .match .col .row{padding:5px 0;border-bottom:1px dotted #bbb;display:flex;justify-content:space-between}
+  .writeline{border-bottom:2px dotted var(--blue);height:21px;margin:7px 0}
+  .para{border:2px solid #c9b9a0;border-radius:12px;padding:11px 14px;background:#fff;direction:ltr;text-align:left;
+    font-family:'Patrick Hand',cursive;font-size:16px;line-height:1.88;color:#333}
+
+  .answerkey{border:3px double var(--red);border-radius:14px;padding:14px 18px;margin-top:8px;background:#fffdf5;break-inside:avoid}
+  .answerkey .ak-title{font-family:'Marhey',cursive;color:var(--red);font-size:19px;margin-bottom:10px;text-align:center}
+  .ak-row{direction:ltr;text-align:left;margin-bottom:9px;font-size:15px;line-height:1.77;color:#333}
+  .ak-row .n{font-family:'Marhey',cursive;color:var(--blue);font-size:14px;direction:rtl;display:inline-block;margin-left:6px}
+  .ak-row .v{font-family:'Patrick Hand',cursive}
+
+  .foot{margin-top:auto;border-top:2px dashed #cbb8b5;padding-top:5px;display:flex;justify-content:space-between;align-items:center;
+    direction:ltr;font-family:'Marhey',cursive;font-size:12px;color:var(--grey)}
+  .foot .nm{font-family:'Caveat',cursive;color:var(--grey);font-size:18px}
+  .foot .lic{flex:1;text-align:center;font-size:10px;padding:0 8px;white-space:nowrap;color:var(--grey)}
+  .foot .lic a{color:inherit;text-decoration:none}
+
+  @media print{
+    html,body{background:#fff}
+    .page{margin:0;box-shadow:none;page-break-after:always}
+    .page:last-child{page-break-after:auto}
+  }
+  @page{size:A4;margin:0}
+
+  /* ---- unit-review additions (same tokens) ---- */
+  table{direction:ltr}
+  table.vocab{font-size:13.5px;margin:4px 0}
+  table.vocab th{font-size:13px;padding:3px 5px}
+  table.vocab td{padding:2px 6px;line-height:1.3}
+  table.vocab td.n{width:22px;color:var(--red);font-family:'Caveat',cursive;font-weight:700;font-size:16px}
+  table.vocab td.w{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:15.5px;color:var(--blue);white-space:nowrap}
+  table.vocab td.m{direction:rtl;text-align:right;font-size:14px}
+  table.vocab td.sa{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:14px;color:#333}
+  table.vocab tr:nth-child(even) td{background:#f7faff}
+  .sy{color:#1b7a3a;font-weight:700} .an{color:var(--red);font-weight:700}
+  .legend{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:13.5px;color:var(--grey);margin:2px 0 0}
+  .passage{border:2px solid #c9b9a0;border-radius:14px 225px 14px 255px/255px 14px 225px 14px;padding:10px 16px;background:#fff;direction:ltr;text-align:left;
+    font-family:'Patrick Hand',cursive;font-size:15.5px;line-height:1.62;color:#222}
+  .passage .pt{font-family:'Caveat',cursive;font-weight:700;color:var(--blue);font-size:25px;text-align:center;margin:0 0 2px}
+  .passage p{margin:0 0 5px;text-indent:18px} .passage p:last-child{margin-bottom:0}
+  .passage .pn{font-family:'Caveat',cursive;color:var(--red);font-weight:700;margin-right:4px}
+  ol.enlist.tight{line-height:1.6}
+  .tf{display:inline-block;margin-left:8px;font-family:'Patrick Hand',cursive;color:var(--blue-d);white-space:nowrap}
+  .ans{display:block;border-bottom:2px dotted var(--blue);height:24px;margin:0 0 3px}
+  .rule-ex{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:15px;line-height:1.5;color:var(--blue);margin:3px 0 0;padding-left:4px}
+  .rule-ex b{color:var(--red)}
+  .box .def + .formula{margin-top:6px}
+  .gtitle{font-family:'Caveat',cursive;font-weight:700;color:var(--red);font-size:24px;direction:ltr;text-align:left;margin:2px 0 0}
+  .ak-row .v b{color:var(--red)}
+  #flow{position:absolute;left:-9999px;top:0;width:210mm}
+  .wtask{border:2px dashed var(--blue);border-radius:15px 225px 15px 255px/255px 15px 225px 15px;padding:6px 12px;margin:6px 0;background:#fff}
+  .wtask .wt-h{font-family:'Marhey',cursive;color:var(--red);font-size:15px;direction:ltr;text-align:left}
+  ol.steps{direction:ltr;text-align:left;margin:3px 0;padding-left:22px}
+  ol.steps li{margin:2px 0;line-height:1.3}
+  .en-step{display:block;font-family:'Patrick Hand',cursive;font-size:15px;color:var(--blue-d)}
+  .ar-step{display:block;direction:rtl;text-align:left;font-size:13.5px;color:#444}
+  .para.frame{font-size:15px;line-height:1.7;padding:7px 12px}
+  .wlines .writeline{height:26px;margin:4px 0}
+  table.mini{width:auto;margin:2px auto;font-size:14px} table.mini td,table.mini th{padding:2px 10px}
+  .ak-row .n{unicode-bidi:isolate}
+</style>
+</head>
+<body>
+<template id="page-tpl"><div class="page">
+<div class="washi"></div>
+<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
+<div class="content">
+<div class="foot"><span class="nmslot"></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span class="pl" data-label="Unit 6 Review"></span></div>
+</div>
+</div>
+</template>
+<template id="first-head"><div class="lesson-head">
+<h1>Unit 6 Review</h1>
+<p class="subtitle">مراجعة الوحدة السادسة — الطعامُ الصحّيّ</p>
+<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#c22b1c" stroke-width="2.5" stroke-linecap="round"/></svg>
+<p class="levelline">English for Palestine 6 · Healthy food</p>
+<div class="namedate"><span>Name: ______________</span><span>Date: ______________</span></div>
+</div>
+</template>
+<div id="flow">
+<div class="section">
+<div class="sec-head"><div class="badge red">1</div><div class="sec-title">Vocabulary · مفردات الوحدة</div></div>
+<table class="vocab"><tr><th>#</th><th>Word</th><th>المعنى</th><th>Synonym <span class="sy">=</span> / Antonym <span class="an">≠</span></th></tr><tr><td class="n">1</td><td class="w">good advice</td><td class="m">نصيحةٌ جيّدة</td><td class="sa">—</td></tr><tr><td class="n">2</td><td class="w">a little</td><td class="m">قليلٌ من</td><td class="sa"><span class="an">≠</span> a lot of</td></tr><tr><td class="n">3</td><td class="w">because</td><td class="m">لأنّ</td><td class="sa">—</td></tr><tr><td class="n">4</td><td class="w">bottom</td><td class="m">أسفل · قاع</td><td class="sa"><span class="an">≠</span> top</td></tr><tr><td class="n">5</td><td class="w">burger</td><td class="m">شطيرةُ برغر</td><td class="sa">—</td></tr><tr><td class="n">6</td><td class="w">fizzy drink</td><td class="m">مشروبٌ غازيّ</td><td class="sa">—</td></tr><tr><td class="n">7</td><td class="w">fried</td><td class="m">مَقليّ</td><td class="sa"><span class="an">≠</span> boiled</td></tr><tr><td class="n">8</td><td class="w">prefer</td><td class="m">يُفضِّل</td><td class="sa"><span class="sy">=</span> like more</td></tr><tr><td class="n">9</td><td class="w">food pyramid</td><td class="m">هرمُ الغذاء</td><td class="sa">—</td></tr><tr><td class="n">10</td><td class="w">should</td><td class="m">ينبغي · يجبُ أن</td><td class="sa"><span class="an">≠</span> shouldn’t</td></tr><tr><td class="n">11</td><td class="w">soup</td><td class="m">حساء · شوربة</td><td class="sa">—</td></tr><tr><td class="n">12</td><td class="w">sweet</td><td class="m">حُلْو</td><td class="sa"><span class="an">≠</span> salty</td></tr><tr><td class="n">13</td><td class="w">top</td><td class="m">أعلى · قمّة</td><td class="sa"><span class="an">≠</span> bottom</td></tr></table><p class="legend"><span class="sy">=</span> synonym (مرادف) &nbsp; · &nbsp; <span class="an">≠</span> antonym (ضدّ)</p></div>
+<div data-title="<div class=&quot;ptitle&quot;>Let's Practise!</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
+<div class="sec-head"><div class="badge blue">2</div><div class="sec-title">Fill in the blanks · املأ الفراغ</div></div>
+<p class="q-instr"><span class="en-line">Fill in the blanks with words from the word bank.</span><span class="ar-line">املأ/ي الفراغاتِ بكلماتٍ مناسبةٍ من بنكِ الكلمات.</span></p>
+<div class="wordbank"><b>بنك الكلمات · Word bank</b>advice &nbsp;·&nbsp; prefer &nbsp;·&nbsp; Fried &nbsp;·&nbsp; sweet &nbsp;·&nbsp; should &nbsp;·&nbsp; top &nbsp;·&nbsp; a little &nbsp;·&nbsp; Fizzy drinks</div><ol class="enlist"><li>My doctor gave me good <span class="blank"></span>: eat more fruit.</li><li>I <span class="blank"></span> water to fizzy drinks.</li><li><span class="blank"></span> food has a lot of oil in it.</li><li>Cakes and ice-cream are very <span class="blank"></span>.</li><li>You <span class="blank"></span> eat vegetables every day.</li><li>Bread is at the bottom of the food pyramid, and sweets are at the <span class="blank"></span>.</li><li>Can I have <span class="blank"></span> milk in my tea, please?</li><li><span class="blank"></span> have a lot of sugar in them.</li></ol></div>
+<div class="section">
+<div class="sec-head"><div class="badge red">3</div><div class="sec-title">Reading · القطعة</div></div>
+<p class="q-instr"><span class="en-line">Read the passage carefully, then answer the questions.</span><span class="ar-line">اقرأ/ي القطعةَ بعناية، ثمَّ أجب/أجيبي عن الأسئلةِ التي تليها.</span></p><div class="passage"><div class="pt">Lina’s Lunch Box</div><p><span class="pn">1</span>Lina is eleven, and she loves food. Every morning, her mother makes her a lunch box for school. Lina usually has a cheese sandwich, an apple and a bottle of water.</p><p><span class="pn">2</span>Her friend Sara prefers burgers and fizzy drinks. She buys them from the shop near the school. One day, Sara felt tired and ill in class. The school nurse came and talked to her.</p><p><span class="pn">3</span>“You shouldn’t eat fried food every day,” the nurse said. “You should drink water and eat fruit and vegetables. Look at the food pyramid. Bread, rice and vegetables are at the bottom, so we should eat a lot of them. Sweets are at the top, so we should only eat a little.”</p><p><span class="pn">4</span>Now Sara brings a healthy lunch box too. She still has a little chocolate on Fridays, but she feels much better!</p></div></div>
+<div data-title="<div class=&quot;ptitle&quot;>Reading Check</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
+<div class="sec-head"><div class="badge blue">4</div><div class="sec-title">True or False · صح أم خطأ</div></div>
+<p class="q-instr"><span class="en-line">Write ✔ for true or ✘ for false. Correct the false sentences.</span><span class="ar-line">ضع/ي ✔ للعبارةِ الصحيحة و✘ للخاطئة، ثمَّ صحّح/ي الخاطئة.</span></p>
+<ol class="enlist tight"><li>Lina’s mother makes her a lunch box every morning. <span class="tf">( ✔ / ✘ )</span></li><li>Lina usually has a burger and a fizzy drink. <span class="tf">( ✔ / ✘ )</span></li><li>Sara buys burgers from the shop near the school. <span class="tf">( ✔ / ✘ )</span></li><li>The teacher talked to Sara. <span class="tf">( ✔ / ✘ )</span></li><li>Sweets are at the bottom of the food pyramid. <span class="tf">( ✔ / ✘ )</span></li><li>Sara feels much better now. <span class="tf">( ✔ / ✘ )</span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">5</div><div class="sec-title">Choose · اختر</div></div>
+<p class="q-instr"><span class="en-line">Choose the correct answer according to the passage.</span><span class="ar-line">اختر/ي الإجابةَ الصحيحةَ حسبَ القطعة.</span></p>
+<ol class="enlist tight"><li>How old is Lina?<br><span class="choices"><span class="opt">a) ten</span><span class="opt">b) eleven</span><span class="opt">c) twelve</span></span></li><li>What does Sara prefer?<br><span class="choices"><span class="opt">a) soup</span><span class="opt">b) burgers and fizzy drinks</span><span class="opt">c) fruit</span></span></li><li>When does Sara have a little chocolate now?<br><span class="choices"><span class="opt">a) every day</span><span class="opt">b) on Fridays</span><span class="opt">c) never</span></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">6</div><div class="sec-title">Comprehension · أسئلة الفهم</div></div>
+<p class="q-instr"><span class="en-line">Answer the questions from the passage.</span><span class="ar-line">أجب/أجيبي عن الأسئلةِ من القطعة.</span></p>
+<ol class="enlist tight"><li>What does Lina usually have in her lunch box?<span class="ans"></span></li><li>Where does Sara buy her food?<span class="ans"></span></li><li>How did Sara feel one day in class?<span class="ans"></span></li><li>What shouldn’t Sara eat every day?<span class="ans"></span></li><li>What is at the bottom of the food pyramid?<span class="ans"></span></li><li>What does Sara bring to school now?<span class="ans"></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">7</div><div class="sec-title">What does it refer to? · على مَن/ماذا يعود؟</div></div>
+<p class="q-instr"><span class="en-line">What do the words in “ ” refer to?</span><span class="ar-line">على مَن أو على ماذا تعودُ الكلماتُ بين علامتَي التنصيص؟</span></p>
+<ol class="enlist tight"><li>“her” in “her mother makes her a lunch box” (paragraph 1): ____________</li><li>“them” in “She buys them” (paragraph 2): ____________</li><li>“her” in “talked to her” (paragraph 2): ____________</li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">8</div><div class="sec-title">Synonyms & Antonyms · المرادف والضدّ</div></div>
+<p class="q-instr"><span class="en-line">Find words in the passage that mean the same or the opposite.</span><span class="ar-line">استخرج/ي من القطعةِ كلماتٍ بمعنى الكلماتِ التالية أو بعكسِها.</span></p>
+<ol class="enlist tight"><li>The opposite of “hates” (paragraph 1): ____________</li><li>A word that means “likes more” (paragraph 2): ____________</li><li>The opposite of “top” (paragraph 3): ____________</li><li>The opposite of “a lot” (paragraph 3): ____________</li><li>The opposite of “worse” (paragraph 4): ____________</li><li>The opposite of “unhealthy” (paragraph 4): ____________</li></ol></div>
+<div data-title="<div class=&quot;ptitle&quot;>Grammar · القواعد</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="section">
+<div class="sec-head"><div class="badge red">9</div><div class="sec-title">Present Simple · he / she + s</div></div>
+<div class="box"><p class="def">في المضارعِ البسيطِ نضيفُ <span class="hl-y">s</span> إلى الفعلِ مع <span class="en">he / she / it</span> والاسمِ المفرد (<span class="en">Lina loves · Mum makes</span>)، ولا نضيفُها مع <span class="en">I / you / we / they</span> والجمع. ونستعملُ <span class="en">is</span> مع المفرد و<span class="en">are</span> مع الجمع.<span class="en-fact">Present simple: he / she / it + verb-s · I / you / we / they + verb · is (singular) / are (plural).</span></p></div><table><tr><th>I / you / we / they</th><th>he / she / it</th></tr><tr><td class="en">make</td><td class="en">makes</td></tr><tr><td class="en">like</td><td class="en">likes</td></tr><tr><td class="en">go</td><td class="en">goes</td></tr><tr><td class="en">have</td><td class="en">has</td></tr><tr><td class="en">are</td><td class="en">is</td></tr></table><div class="rule-ex">✔ Lina <b>loves</b> fruit.<br>✔ Vegetables <b>are</b> good for you.</div></div>
+<div class="section">
+<div class="sec-head"><div class="badge red">10</div><div class="sec-title">should / shouldn’t · النصيحة</div></div>
+<div class="box"><p class="def"><span class="en">should</span> للنصيحةِ بفعلِ شيءٍ <span class="hl-g">مفيد</span>، و<span class="en">shouldn’t</span> للنصيحةِ بعدمِ فعلِ شيءٍ <span class="hl-p">ضارّ</span>. بعدَهما يأتي الفعلُ في أصلِه دونَ s.<span class="en-fact">should = good advice · shouldn’t = advice not to do something · + base verb.</span></p><div class="formula">should / shouldn’t + <span class="ing">verb</span></div></div><div class="rule-ex">✔ You <b>should eat</b> fruit every day.<br>✔ You <b>shouldn’t drink</b> a lot of fizzy drinks.</div></div>
+<div class="sticky"><div class="lbl">&#10022; تذكّر/ي دائمًا · Remember</div><div class="txt">مع <span class="en">he / she / it</span> ← <span class="en">verb + s</span> · نصيحة ← <span class="en">should / shouldn’t + verb</span><span class="en-fact">he / she / it + verb-s · advice: should / shouldn’t + verb.</span></div></div><div data-title="<div class=&quot;ptitle&quot;>Grammar Practice</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
+<div class="sec-head"><div class="badge blue">11</div><div class="sec-title">Choose · اختر</div></div>
+<p class="q-instr"><span class="en-line">Choose the correct word.</span><span class="ar-line">اختر/ي الكلمةَ الصحيحة.</span></p>
+<ol class="enlist tight"><li>Lina (love / loves) fruit.</li><li>My friends (eat / eats) burgers.</li><li>Soup (is / are) healthy.</li><li>Vegetables (is / are) good for you.</li><li>Mum (make / makes) our lunch.</li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">12</div><div class="sec-title">Complete · أكمل</div></div>
+<p class="q-instr"><span class="en-line">Complete with the present simple of the verbs.</span><span class="ar-line">أكمل/ي بالمضارعِ البسيطِ للأفعال.</span></p>
+<ol class="enlist"><li>Ben <span class="blank"></span> (show) us the food pyramid.</li><li>They <span class="blank"></span> (want) some soup.</li><li>My sister <span class="blank"></span> (have) an apple every day.</li><li>Sweets <span class="blank"></span> (be) at the top of the pyramid.</li><li>Sara <span class="blank"></span> (go) to the shop after school.</li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">13</div><div class="sec-title">Give advice · انصح</div></div>
+<p class="q-instr"><span class="en-line">Give advice. Use should or shouldn’t.</span><span class="ar-line">انصح/ي باستعمالِ should أو shouldn’t.</span></p>
+<ol class="enlist"><li>“I’m always tired.” (go to bed early)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>“I eat a lot of sweets.” (eat so many sweets)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>“I never eat vegetables.” (eat vegetables every day)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>“I drink fizzy drinks every day.” (drink so many fizzy drinks)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">14</div><div class="sec-title">Correct the verbs · صحّح الأفعال</div></div>
+<p class="q-instr"><span class="en-line">Correct the verbs between brackets.</span><span class="ar-line">صحّح/ي الأفعالَ بين القوسين حسبَ القاعدة.</span></p>
+<ol class="enlist"><li>My father (drink) <span class="blank"></span> tea every morning.</li><li>Fried food (be) <span class="blank"></span> not healthy.</li><li>You (should / eat) <span class="blank"></span> more fruit.</li><li>Children (need) <span class="blank"></span> milk.</li><li>She (prefer) <span class="blank"></span> soup to burgers.</li><li>You (not / should / drink) <span class="blank"></span> a lot of fizzy drinks.</li><li>Rice and bread (be) <span class="blank"></span> at the bottom of the pyramid.</li><li>He (watch) <span class="blank"></span> TV after dinner.</li></ol></div>
+<div data-title="<div class=&quot;ptitle&quot; style=&quot;color:var(--red)&quot;>Writing · الكتابة</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#c22b1c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="section">
+<div class="sec-head"><div class="badge red">15</div><div class="sec-title">Writing · الكتابة — Advice for a friend</div></div>
+<div class="box"><p class="def">صديقُك يأكلُ طعامًا غيرَ صحّيّ ويشعرُ بالتعب. اكتبْ له رسالةً قصيرةً فيها نصائحُ بـ <span class="en">should</span> و<span class="en">shouldn’t</span>.<span class="en-fact">Your friend eats unhealthy food and feels tired. Write him / her a short note with advice.</span></p></div><div class="wtask"><div class="wt-h">What do I need to do? · ماذا أكتب؟</div><ol class="steps"><li><span class="en-step">Start: Dear …,</span><span class="ar-step">ابدأْ بالتحيّة.</span></li><li><span class="en-step">Say what your friend eats now (present simple).</span><span class="ar-step">صِفْ ما يأكلُه صديقُك الآن بالمضارعِ البسيط.</span></li><li><span class="en-step">Give three things he / she should do and two things he / she shouldn’t do.</span><span class="ar-step">اكتبْ ثلاثَ نصائحَ بـ should واثنتين بـ shouldn’t.</span></li><li><span class="en-step">Say why: … because it is healthy.</span><span class="ar-step">اذكرِ السببَ بـ because.</span></li></ol></div><div class="wordbank"><b>عباراتٌ تساعدُك · Useful language</b>You eat a lot of … &nbsp;·&nbsp; You should … &nbsp;·&nbsp; You shouldn’t … &nbsp;·&nbsp; … because it is healthy. &nbsp;·&nbsp; … because it has a lot of sugar.</div></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">16</div><div class="sec-title">Write · اكتب</div></div>
+<p class="q-instr"><span class="en-line">Write your advice (6 sentences).</span><span class="ar-line">اكتبْ نصائحَك (6 جمل).</span></p>
+<div class="para frame">Dear ______________,</div><div class="wlines"><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div></div></div>
+</div>
+<script>
+(function(){
+  function paginate(){
+    var flow=document.getElementById('flow'); if(!flow) return;
+    var tpl=document.getElementById('page-tpl').innerHTML, blocks=[].slice.call(flow.children), pages=[], cur=null, title='';
+    function newPage(t, first){
+      var w=document.createElement('div'); w.innerHTML=tpl; var pg=w.firstElementChild; document.body.insertBefore(pg, flow);
+      var c=pg.querySelector('.content'), f=c.querySelector('.foot');
+      if(first){ var h=document.getElementById('first-head'); c.insertBefore(h.content.cloneNode(true), f); }
+      else { var d=document.createElement('div'); d.innerHTML=t; while(d.firstChild) c.insertBefore(d.firstChild, f); }
+      cur={pg:pg,c:c,f:f,n:0}; pages.push(cur); return cur;
+    }
+    function over(p){ return p.c.scrollHeight > p.c.clientHeight + 1; }
+    newPage('', true);
+    blocks.forEach(function(b){
+      if(b.dataset.title){ title=b.dataset.title; if(cur.n) newPage(title); }
+      cur.c.insertBefore(b, cur.f); cur.n++;
+      if(over(cur) && cur.n>1){ cur.c.removeChild(b); cur.n--; newPage(title); cur.c.insertBefore(b, cur.f); cur.n++; }
+    });
+    flow.remove();
+    var total=pages.length, ar=function(n){ return String(n).replace(/[0-9]/g,function(d){ return '٠١٢٣٤٥٦٧٨٩'[d]; }); };
+    pages.forEach(function(p,i){
+      p.f.querySelector('.pl').innerHTML=p.f.querySelector('.pl').dataset.label+' · <span dir="rtl" style="unicode-bidi:isolate">صفحة '+ar(i+1)+' من '+ar(total)+'</span>';
+      if(i===0||i===total-1) p.f.querySelector('.nmslot').innerHTML='<span class="nm">T. Wad Refae</span>';
+    });
+    document.body.dataset.paginated='1';
+  }
+  (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(paginate);
+})();
+</script>
+</body>
+</html>

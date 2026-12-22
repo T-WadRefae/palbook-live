@@ -53,6 +53,13 @@
 
 | الملف | الوحدة |
 |---|---|
+| `g6-u1-review` | Grade 6 · Unit 1 — My summer holiday |
+| `g6-u2-review` | Grade 6 · Unit 2 — Good friends |
+| `g6-u3-review` | Grade 6 · Unit 3 — Summer adventures |
+| `g6-u4-review` | Grade 6 · Unit 4 — Films I like |
+| `g6-u6-review` | Grade 6 · Unit 6 — Healthy food |
+| `g6-u7-review` | Grade 6 · Unit 7 — The olive trees of Palestine |
+| `g6-u8-review` | Grade 6 · Unit 8 — Signs around us |
 | `g9-u1-review` | Grade 9 · Unit 1 — Getting to Palestine |
 | `g9-u2-review` | Grade 9 · Unit 2 — A Guest Is Coming |
 | `g9-u3-review` | Grade 9 · Unit 3 — Something Is Not Right |
