@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 5 Review — People and games | Grade 8 | T. Wad Refae</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Patrick+Hand&family=Aref+Ruqaa:wght@400;700&family=Marhey:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#ffffff; --outer:#e8e2d2;
+    --rule:#cfe0f2; --margin:#f0a8a4;
+    --blue:#1e4e9c; --blue-d:#173e7e; --red:#c22b1c;
+    --hl-y:#fff3a1; --hl-p:#ffd9e0; --hl-g:#d8f3c9;
+    --grey:#6d6a63;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--outer)}
+  body{font-family:'Aref Ruqaa',serif;color:#222;direction:rtl}
+
+  .page{
+    position:relative;width:210mm;height:297mm;margin:12px auto;background:var(--paper);
+    background-image:repeating-linear-gradient(to bottom,transparent 0 32px,var(--rule) 32px 33px);
+    box-shadow:0 6px 22px rgba(0,0,0,.18);overflow:hidden;padding:13mm 13mm 9mm 19mm;
+  }
+  .page::before{content:"";position:absolute;top:0;bottom:0;right:13mm;width:2px;background:var(--margin)}
+  .holes{position:absolute;left:5mm;top:0;bottom:0;width:8mm;display:flex;flex-direction:column;justify-content:space-around;align-items:center;padding:22px 0}
+  .holes span{width:11px;height:11px;border-radius:50%;background:var(--outer);box-shadow:inset 0 0 0 2px #d8d1bf}
+  .washi{position:absolute;top:4mm;left:50%;transform:translateX(-50%) rotate(-2deg);width:140px;height:22px;background:repeating-linear-gradient(45deg,#bcd7c4 0 10px,#a9c9b3 10px 20px);opacity:.85;border-radius:2px;box-shadow:0 2px 4px rgba(0,0,0,.12)}
+
+  .content{position:relative;z-index:2;height:100%;display:flex;flex-direction:column}
+
+  .lesson-head{text-align:center;margin-top:4px}
+  h1{font-family:'Caveat',cursive;color:var(--blue);font-size:42px;margin:2px 0 1px;text-align:center;direction:ltr;line-height:1.05}
+  .subtitle{font-family:'Marhey',cursive;text-align:center;color:var(--red);font-size:15px;margin:0 0 2px}
+  .squiggle{display:block;margin:0 auto 5px;width:280px;height:11px}
+  .levelline{font-family:'Caveat',cursive;color:var(--red);font-weight:700;font-size:23px;direction:ltr;margin:1px 0 4px;text-align:center}
+  .namedate{display:flex;justify-content:center;gap:46px;direction:ltr;font-family:'Patrick Hand',cursive;font-size:16px;color:#333;
+    border-top:1px dashed #cbb8b5;border-bottom:1px dashed #cbb8b5;padding:5px 0;margin:0 0 3px}
+
+  .ptitle{font-family:'Caveat',cursive;color:var(--blue);font-size:30px;text-align:center;direction:ltr;margin:4px 0 1px}
+
+  .section,.q{position:relative;margin:6px 0;break-inside:avoid;page-break-inside:avoid}
+  .sec-head{display:flex;align-items:center;gap:9px;margin-bottom:4px;direction:ltr;text-align:left}
+  .badge{flex:none;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    font-family:'Caveat',cursive;font-weight:700;font-size:18px;color:#fff;box-shadow:0 2px 4px rgba(0,0,0,.2)}
+  .badge.red{background:var(--red)} .badge.blue{background:var(--blue)}
+  .sec-title{font-family:'Marhey',cursive;font-size:18px;color:var(--blue-d)}
+
+  .box{background:#fff;border:2px solid var(--blue);padding:8px 12px;margin:5px 0;break-inside:avoid;
+    border-radius:255px 15px 225px 15px/15px 225px 15px 255px}
+  .box.soft{border-color:#c9b9a0;border-style:solid}
+  .formula{font-family:'Patrick Hand',cursive;direction:ltr;text-align:center;font-size:18px;color:var(--red);
+    border:2px dashed var(--red);padding:5px 10px;border-radius:15px 225px 15px 255px/255px 15px 225px 15px;background:#fff;margin-top:5px}
+  .def{font-size:15.5px;line-height:1.54;color:#333;margin:0}
+  .def .en-fact{margin-top:2px}
+
+  .hl-y{background:var(--hl-y);padding:0 3px;border-radius:4px}
+  .hl-p{background:var(--hl-p);padding:0 3px;border-radius:4px}
+  .hl-g{background:var(--hl-g);padding:0 3px;border-radius:4px}
+  .en{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive}
+  .ing{color:var(--red);font-weight:700}
+  .en-fact{display:block;direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;color:var(--blue-d);font-size:13px;line-height:1.25}
+
+  ul.facts{list-style:none;margin:4px 0;padding:0}
+  ul.facts li{position:relative;padding:2px 20px 3px 0;font-size:14px;line-height:1.35}
+  ul.facts li::before{content:"\2605";position:absolute;right:0;color:var(--red);font-size:13px;top:4px}
+
+  table{width:100%;border-collapse:collapse;margin:6px 0;font-size:13px;background:#fff}
+  th,td{border:2px solid var(--blue);padding:3px 6px;text-align:center}
+  th{background:#eaf1fb;font-family:'Marhey',cursive;color:var(--blue-d)}
+  td .en{display:inline-block}
+
+  .examples{display:flex;flex-direction:column;gap:5px;margin-top:5px}
+  .ex{position:relative;border:2px dashed var(--blue);border-radius:14px;padding:10px 12px 6px;background:#fff;break-inside:avoid}
+  .ex .tag{position:absolute;top:-12px;right:14px;background:var(--red);color:#fff;font-family:'Marhey',cursive;
+    font-size:12px;padding:2px 10px;border-radius:10px;box-shadow:0 2px 3px rgba(0,0,0,.2)}
+  .ex .flow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;direction:ltr}
+  .ex .base{font-family:'Patrick Hand',cursive;font-size:15px;color:#555}
+  .ex .arrow{color:var(--red);font-size:19px}
+  .ex .after{font-family:'Patrick Hand',cursive;font-size:16px;color:var(--blue)}
+
+  .sticky{background:var(--hl-y);width:84%;margin:7px auto 2px;padding:9px 16px;transform:rotate(-1.5deg);
+    box-shadow:2px 4px 8px rgba(0,0,0,.18);border-radius:4px 4px 10px 4px}
+  .sticky .lbl{font-family:'Marhey',cursive;color:var(--red);font-size:15px;margin-bottom:3px}
+  .sticky .txt{font-size:15px;line-height:1.63}
+
+  .q-instr{margin-bottom:4px;direction:ltr;text-align:left}
+  .q-instr .en-line{display:block;font-family:'Patrick Hand',cursive;color:var(--blue-d);font-size:14.5px;line-height:1.3}
+  .q-instr .ar-line{display:block;direction:rtl;text-align:left;font-size:14.5px;line-height:1.35;color:#333;margin-top:1px}
+  .q-instr .en{display:inline}
+  ol.enlist{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:16px;line-height:1.83;padding-left:24px;margin:4px 0}
+  ol.enlist li{margin-bottom:1px}
+  .choices{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:15px}
+  .choices .opt{display:inline-block;margin-right:15px}
+  .blank{display:inline-block;min-width:82px;border-bottom:2px dotted var(--blue);margin:0 4px}
+  .wordbank{border:2px dashed var(--red);border-radius:12px;padding:6px 12px;margin:6px 0;background:#fff;
+    direction:ltr;text-align:center;font-family:'Patrick Hand',cursive;font-size:15px;color:var(--blue-d)}
+  .wordbank b{font-family:'Marhey',cursive;color:var(--red);font-size:12px;display:block;margin-bottom:2px;direction:rtl}
+  .match{display:flex;gap:20px;direction:ltr;font-family:'Patrick Hand',cursive;font-size:16px}
+  .match .col{flex:1}
+  .match .col .row{padding:5px 0;border-bottom:1px dotted #bbb;display:flex;justify-content:space-between}
+  .writeline{border-bottom:2px dotted var(--blue);height:21px;margin:7px 0}
+  .para{border:2px solid #c9b9a0;border-radius:12px;padding:11px 14px;background:#fff;direction:ltr;text-align:left;
+    font-family:'Patrick Hand',cursive;font-size:16px;line-height:1.88;color:#333}
+
+  .answerkey{border:3px double var(--red);border-radius:14px;padding:14px 18px;margin-top:8px;background:#fffdf5;break-inside:avoid}
+  .answerkey .ak-title{font-family:'Marhey',cursive;color:var(--red);font-size:19px;margin-bottom:10px;text-align:center}
+  .ak-row{direction:ltr;text-align:left;margin-bottom:9px;font-size:15px;line-height:1.77;color:#333}
+  .ak-row .n{font-family:'Marhey',cursive;color:var(--blue);font-size:14px;direction:rtl;display:inline-block;margin-left:6px}
+  .ak-row .v{font-family:'Patrick Hand',cursive}
+
+  .foot{margin-top:auto;border-top:2px dashed #cbb8b5;padding-top:5px;display:flex;justify-content:space-between;align-items:center;
+    direction:ltr;font-family:'Marhey',cursive;font-size:12px;color:var(--grey)}
+  .foot .nm{font-family:'Caveat',cursive;color:var(--grey);font-size:18px}
+  .foot .lic{flex:1;text-align:center;font-size:10px;padding:0 8px;white-space:nowrap;color:var(--grey)}
+  .foot .lic a{color:inherit;text-decoration:none}
+
+  @media print{
+    html,body{background:#fff}
+    .page{margin:0;box-shadow:none;page-break-after:always}
+    .page:last-child{page-break-after:auto}
+  }
+  @page{size:A4;margin:0}
+
+  /* ---- unit-review additions (same tokens) ---- */
+  table{direction:ltr}
+  table.vocab{font-size:13.5px;margin:4px 0}
+  table.vocab th{font-size:13px;padding:3px 5px}
+  table.vocab td{padding:2px 6px;line-height:1.3}
+  table.vocab td.n{width:22px;color:var(--red);font-family:'Caveat',cursive;font-weight:700;font-size:16px}
+  table.vocab td.w{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:15.5px;color:var(--blue);white-space:nowrap}
+  table.vocab td.m{direction:rtl;text-align:right;font-size:14px}
+  table.vocab td.sa{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:14px;color:#333}
+  table.vocab tr:nth-child(even) td{background:#f7faff}
+  .sy{color:#1b7a3a;font-weight:700} .an{color:var(--red);font-weight:700}
+  .legend{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:13.5px;color:var(--grey);margin:2px 0 0}
+  .passage{border:2px solid #c9b9a0;border-radius:14px 225px 14px 255px/255px 14px 225px 14px;padding:10px 16px;background:#fff;direction:ltr;text-align:left;
+    font-family:'Patrick Hand',cursive;font-size:15.5px;line-height:1.62;color:#222}
+  .passage .pt{font-family:'Caveat',cursive;font-weight:700;color:var(--blue);font-size:25px;text-align:center;margin:0 0 2px}
+  .passage p{margin:0 0 5px;text-indent:18px} .passage p:last-child{margin-bottom:0}
+  .passage .pn{font-family:'Caveat',cursive;color:var(--red);font-weight:700;margin-right:4px}
+  ol.enlist.tight{line-height:1.6}
+  .tf{display:inline-block;margin-left:8px;font-family:'Patrick Hand',cursive;color:var(--blue-d);white-space:nowrap}
+  .ans{display:block;border-bottom:2px dotted var(--blue);height:24px;margin:0 0 3px}
+  .rule-ex{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:15px;line-height:1.5;color:var(--blue);margin:3px 0 0;padding-left:4px}
+  .rule-ex b{color:var(--red)}
+  .box .def + .formula{margin-top:6px}
+  .gtitle{font-family:'Caveat',cursive;font-weight:700;color:var(--red);font-size:24px;direction:ltr;text-align:left;margin:2px 0 0}
+  .ak-row .v b{color:var(--red)}
+  #flow{position:absolute;left:-9999px;top:0;width:210mm}
+  .wtask{border:2px dashed var(--blue);border-radius:15px 225px 15px 255px/255px 15px 225px 15px;padding:6px 12px;margin:6px 0;background:#fff}
+  .wtask .wt-h{font-family:'Marhey',cursive;color:var(--red);font-size:15px;direction:ltr;text-align:left}
+  ol.steps{direction:ltr;text-align:left;margin:3px 0;padding-left:22px}
+  ol.steps li{margin:2px 0;line-height:1.3}
+  .en-step{display:block;font-family:'Patrick Hand',cursive;font-size:15px;color:var(--blue-d)}
+  .ar-step{display:block;direction:rtl;text-align:left;font-size:13.5px;color:#444}
+  .para.frame{font-size:15px;line-height:1.7;padding:7px 12px}
+  .wlines .writeline{height:26px;margin:4px 0}
+  table.mini{width:auto;margin:2px auto;font-size:14px} table.mini td,table.mini th{padding:2px 10px}
+  .ak-row .n{unicode-bidi:isolate}
+</style>
+</head>
+<body>
+<template id="page-tpl"><div class="page">
+<div class="washi"></div>
+<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
+<div class="content">
+<div class="foot"><span class="nmslot"></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span class="pl" data-label="Unit 5 Review"></span></div>
+</div>
+</div>
+</template>
+<template id="first-head"><div class="lesson-head">
+<h1>Unit 5 Review</h1>
+<p class="subtitle">مراجعة الوحدة الخامسة — الناسُ والألعاب</p>
+<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#c22b1c" stroke-width="2.5" stroke-linecap="round"/></svg>
+<p class="levelline">English for Palestine 8 · People and games</p>
+<div class="namedate"><span>Name: ______________</span><span>Date: ______________</span></div>
+</div>
+</template>
+<div id="flow">
+<div class="section">
+<div class="sec-head"><div class="badge red">1</div><div class="sec-title">Vocabulary · مفردات الوحدة</div></div>
+<table class="vocab"><tr><th>#</th><th>Word</th><th>المعنى</th><th>Synonym <span class="sy">=</span> / Antonym <span class="an">≠</span></th></tr><tr><td class="n">1</td><td class="w">club</td><td class="m">نادٍ (رياضيّ)</td><td class="sa">—</td></tr><tr><td class="n">2</td><td class="w">coach</td><td class="m">مدرِّب</td><td class="sa">—</td></tr><tr><td class="n">3</td><td class="w">either</td><td class="m">أيضًا (في النفي)</td><td class="sa">—</td></tr><tr><td class="n">4</td><td class="w">miss</td><td class="m">يفوِّتُ · يفتقد</td><td class="sa">—</td></tr><tr><td class="n">5</td><td class="w">practise</td><td class="m">يتمرّنُ · يتدرّب</td><td class="sa"><span class="sy">=</span> train</td></tr><tr><td class="n">6</td><td class="w">soccer</td><td class="m">كرةُ القدم (في أمريكا)</td><td class="sa"><span class="sy">=</span> football</td></tr><tr><td class="n">7</td><td class="w">sports bag</td><td class="m">حقيبةُ رياضة</td><td class="sa">—</td></tr><tr><td class="n">8</td><td class="w">training</td><td class="m">تدريب</td><td class="sa">—</td></tr><tr><td class="n">9</td><td class="w">whose</td><td class="m">لِمَن؟</td><td class="sa">—</td></tr><tr><td class="n">10</td><td class="w">compete</td><td class="m">يتنافس</td><td class="sa">—</td></tr><tr><td class="n">11</td><td class="w">everything</td><td class="m">كلُّ شيء</td><td class="sa"><span class="an">≠</span> nothing</td></tr><tr><td class="n">12</td><td class="w">everywhere</td><td class="m">في كلِّ مكان</td><td class="sa"><span class="an">≠</span> nowhere</td></tr><tr><td class="n">13</td><td class="w">invent</td><td class="m">يخترع</td><td class="sa">—</td></tr><tr><td class="n">14</td><td class="w">kick</td><td class="m">يركل</td><td class="sa">—</td></tr><tr><td class="n">15</td><td class="w">part</td><td class="m">جزء</td><td class="sa"><span class="an">≠</span> whole</td></tr><tr><td class="n">16</td><td class="w">proud</td><td class="m">فخور</td><td class="sa">—</td></tr><tr><td class="n">17</td><td class="w">rule</td><td class="m">قاعدةٌ · قانون</td><td class="sa">—</td></tr><tr><td class="n">18</td><td class="w">somewhere</td><td class="m">في مكانٍ ما</td><td class="sa">—</td></tr></table><p class="legend"><span class="sy">=</span> synonym (مرادف) &nbsp; · &nbsp; <span class="an">≠</span> antonym (ضدّ)</p></div>
+<div data-title="<div class=&quot;ptitle&quot;>Let's Practise!</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
+<div class="sec-head"><div class="badge blue">2</div><div class="sec-title">Fill in the blanks · املأ الفراغ</div></div>
+<p class="q-instr"><span class="en-line">Fill in the blanks with words from the word bank.</span><span class="ar-line">املأ/ي الفراغاتِ بكلماتٍ مناسبةٍ من بنكِ الكلمات.</span></p>
+<div class="wordbank"><b>بنك الكلمات · Word bank</b>coach &nbsp;·&nbsp; training &nbsp;·&nbsp; practise &nbsp;·&nbsp; compete &nbsp;·&nbsp; invented &nbsp;·&nbsp; proud &nbsp;·&nbsp; rules &nbsp;·&nbsp; everywhere</div><ol class="enlist"><li>Our <span class="blank"></span> helps us to play better.</li><li>I can’t come today. I’ve got football <span class="blank"></span>.</li><li>You must <span class="blank"></span> every day if you want to win.</li><li>Teams from twenty schools will <span class="blank"></span> in the tournament.</li><li>Who <span class="blank"></span> the game of basketball?</li><li>My parents were very <span class="blank"></span> of me when I won the race.</li><li>You must learn the <span class="blank"></span> of the game before you play.</li><li>I looked <span class="blank"></span> for my sports bag, but I couldn’t find it.</li></ol></div>
+<div class="section">
+<div class="sec-head"><div class="badge red">3</div><div class="sec-title">Reading · القطعة</div></div>
+<p class="q-instr"><span class="en-line">Read the passage carefully, then answer the questions.</span><span class="ar-line">اقرأ/ي القطعةَ بعناية، ثمَّ أجب/أجيبي عن الأسئلةِ التي تليها.</span></p><div class="passage"><div class="pt">The Lost Sports Bag</div><p><span class="pn">1</span>Yasmeen and her friend Dana play basketball for their school club. They have training every Tuesday, and their coach says that they mustn’t miss it. “I love basketball,” says Yasmeen. “I do, too,” says Dana.</p><p><span class="pn">2</span>Last Tuesday, after training, there was a sports bag on the bench. “Whose bag is this?” asked the coach. “Is it yours, Yasmeen?” “No, it isn’t mine. Mine is red,” she said. “It isn’t Dana’s, either. Hers is blue.” The bag was black and white.</p><p><span class="pn">3</span>The coach opened it. Inside, there was a ball, a towel and a notebook with a name: Huda. “Oh, it’s Huda’s!” said Dana. “She’s in our team. She left early today. Someone should call her.” Everyone looked for Huda’s number, and the coach found it somewhere in his phone.</p><p><span class="pn">4</span>Huda was very happy. “I’ve looked everywhere for it!” she said. “Everything I need for the match on Saturday is in that bag.” On Saturday, the girls played very well and won. “We’re proud of our team,” said the coach. “And next time, everybody must check that they have got their own bags!”</p></div></div>
+<div data-title="<div class=&quot;ptitle&quot;>Reading Check</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
+<div class="sec-head"><div class="badge blue">4</div><div class="sec-title">True or False · صح أم خطأ</div></div>
+<p class="q-instr"><span class="en-line">Write ✔ for true or ✘ for false. Correct the false sentences.</span><span class="ar-line">ضع/ي ✔ للعبارةِ الصحيحة و✘ للخاطئة، ثمَّ صحّح/ي الخاطئة.</span></p>
+<ol class="enlist tight"><li>Yasmeen and Dana have training every Tuesday. <span class="tf">( ✔ / ✘ )</span></li><li>Yasmeen’s bag is red. <span class="tf">( ✔ / ✘ )</span></li><li>Dana’s bag is black and white. <span class="tf">( ✔ / ✘ )</span></li><li>There was a towel in the bag. <span class="tf">( ✔ / ✘ )</span></li><li>Huda found the bag herself. <span class="tf">( ✔ / ✘ )</span></li><li>The girls lost the match on Saturday. <span class="tf">( ✔ / ✘ )</span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">5</div><div class="sec-title">Choose · اختر</div></div>
+<p class="q-instr"><span class="en-line">Choose the correct answer according to the passage.</span><span class="ar-line">اختر/ي الإجابةَ الصحيحةَ حسبَ القطعة.</span></p>
+<ol class="enlist tight"><li>What sport do the girls play?<br><span class="choices"><span class="opt">a) football</span><span class="opt">b) basketball</span><span class="opt">c) volleyball</span></span></li><li>Whose bag was it?<br><span class="choices"><span class="opt">a) Yasmeen’s</span><span class="opt">b) Dana’s</span><span class="opt">c) Huda’s</span></span></li><li>When was the match?<br><span class="choices"><span class="opt">a) on Tuesday</span><span class="opt">b) on Friday</span><span class="opt">c) on Saturday</span></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">6</div><div class="sec-title">Comprehension · أسئلة الفهم</div></div>
+<p class="q-instr"><span class="en-line">Answer the questions from the passage.</span><span class="ar-line">أجب/أجيبي عن الأسئلةِ من القطعة.</span></p>
+<ol class="enlist tight"><li>What does the coach say about training?<span class="ans"></span></li><li>What did the coach ask when he found the bag?<span class="ans"></span></li><li>What colour was the bag?<span class="ans"></span></li><li>How did they know it was Huda’s bag?<span class="ans"></span></li><li>What was in the bag?<span class="ans"></span></li><li>What must everybody do next time?<span class="ans"></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">7</div><div class="sec-title">What does it refer to? · على مَن/ماذا يعود؟</div></div>
+<p class="q-instr"><span class="en-line">What do the words in “ ” refer to?</span><span class="ar-line">على مَن أو على ماذا تعودُ الكلماتُ بين علامتَي التنصيص؟</span></p>
+<ol class="enlist tight"><li>“it” in “Is it yours, Yasmeen?” (paragraph 2): ____________</li><li>“Hers” in “Hers is blue” (paragraph 2): ____________</li><li>“She” in “She’s in our team” (paragraph 3): ____________</li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">8</div><div class="sec-title">Synonyms & Antonyms · المرادف والضدّ</div></div>
+<p class="q-instr"><span class="en-line">Find words in the passage that mean the same or the opposite.</span><span class="ar-line">استخرج/ي من القطعةِ كلماتٍ بمعنى الكلماتِ التالية أو بعكسِها.</span></p>
+<ol class="enlist tight"><li>The opposite of “hate” (paragraph 1): ____________</li><li>The opposite of “closed” (paragraph 3): ____________</li><li>The opposite of “late” (paragraph 3): ____________</li><li>The opposite of “nowhere” (paragraph 4): ____________</li><li>The opposite of “nothing” (paragraph 4): ____________</li><li>The opposite of “badly” (paragraph 4): ____________</li></ol></div>
+<div data-title="<div class=&quot;ptitle&quot;>Grammar · القواعد</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="section">
+<div class="sec-head"><div class="badge red">9</div><div class="sec-title">Possessives & Whose? · الملكيّة</div></div>
+<div class="box"><p class="def">صفاتُ الملكيّة تأتي <span class="hl-y">قبلَ الاسم</span> (<span class="en">my bag</span>)، وضمائرُ الملكيّة تأتي <span class="hl-g">وحدَها</span> (<span class="en">It’s mine.</span>). ونسألُ عن المالكِ بـ <span class="en">Whose …?</span> ونجيبُ بـ <span class="en">It’s Huda’s.</span><span class="en-fact">my / your … + noun · mine / yours … alone · Whose … ? — It’s Huda’s.</span></p></div><table><tr><th>Adjective + noun</th><th>Pronoun (alone)</th></tr><tr><td class="en">my bag</td><td class="en">mine</td></tr><tr><td class="en">your bag</td><td class="en">yours</td></tr><tr><td class="en">his / her bag</td><td class="en">his / hers</td></tr><tr><td class="en">our / their bag</td><td class="en">ours / theirs</td></tr></table><div class="rule-ex">✔ <b>Whose</b> bag is this? — It’s <b>Huda’s</b>.</div></div>
+<div class="section">
+<div class="sec-head"><div class="badge red">10</div><div class="sec-title">too / either · some- / every-</div></div>
+<div class="box"><p class="def">للموافقة: <span class="en">too</span> بعدَ الجملةِ <span class="hl-g">المثبتة</span>، و<span class="en">either</span> بعدَ الجملةِ <span class="hl-p">المنفيّة</span>. <span class="en">some-</span> لشيءٍ أو شخصٍ أو مكانٍ غيرِ محدَّد (<span class="en">someone · something · somewhere</span>)، و<span class="en">every-</span> للجميع (<span class="en">everyone · everything · everywhere</span>).<span class="en-fact">too after a positive · either after a negative · some- = one, not known · every- = all.</span></p><div class="formula">I love it. — I do, <span class="ing">too</span>. &nbsp;|&nbsp; I don’t like it. — I don’t, <span class="ing">either</span>.</div></div><div class="rule-ex">✔ <b>Someone</b> should call her.<br>✔ I’ve looked <b>everywhere</b> for it!</div></div>
+<div class="sticky"><div class="lbl">&#10022; تذكّر/ي دائمًا · Remember</div><div class="txt">قبلَ الاسم ← <span class="en">my / your</span> · وحدَه ← <span class="en">mine / yours</span> · مثبت ← <span class="en">too</span> · منفي ← <span class="en">either</span><span class="en-fact">my + noun / mine · Whose? · too / either · some- / every-.</span></div></div><div data-title="<div class=&quot;ptitle&quot;>Grammar Practice</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
+<div class="sec-head"><div class="badge blue">11</div><div class="sec-title">Adjective or pronoun? · صفة أم ضمير؟</div></div>
+<p class="q-instr"><span class="en-line">Choose the correct word.</span><span class="ar-line">اختر/ي الكلمةَ الصحيحة.</span></p>
+<ol class="enlist tight"><li>This is (my / mine) bag.</li><li>The red bag is (her / hers).</li><li>Is this pen (your / yours)?</li><li>(Their / Theirs) coach is very good.</li><li>The ball isn’t (our / ours).</li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">12</div><div class="sec-title">Whose is it? · لِمَن هذا؟</div></div>
+<p class="q-instr"><span class="en-line">Write questions and answers with Whose.</span><span class="ar-line">اكتب/ي أسئلةً وأجوبةً بـ Whose.</span></p>
+<ol class="enlist"><li>bag (Huda)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>shoes (Sami)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>towel (me)<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">13</div><div class="sec-title">too or either? · too أم either؟</div></div>
+<p class="q-instr"><span class="en-line">Complete with too or either.</span><span class="ar-line">أكمل/ي بـ too أو either.</span></p>
+<ol class="enlist tight"><li>I like football. — I do, <span class="blank"></span>.</li><li>I can’t swim. — I can’t, <span class="blank"></span>.</li><li>Dana doesn’t play tennis. — Yasmeen doesn’t, <span class="blank"></span>.</li><li>We have training today. — They have, <span class="blank"></span>.</li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">14</div><div class="sec-title">some- or every-? · some- أم every-؟</div></div>
+<p class="q-instr"><span class="en-line">Complete with someone, somewhere, everyone, everything or everywhere.</span><span class="ar-line">أكمل/ي بالكلمةِ المناسبة.</span></p>
+<ol class="enlist"><li><span class="blank"></span> in our class came to the match. Nobody stayed at home.</li><li>I can’t find my key. It must be <span class="blank"></span> in the house.</li><li>There’s <span class="blank"></span> at the door. Can you open it?</li><li>I’ve looked <span class="blank"></span> for my phone!</li><li>She knows <span class="blank"></span> about football.</li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">15</div><div class="sec-title">Correct the words · صحّح الكلمات</div></div>
+<p class="q-instr"><span class="en-line">Correct the words between brackets.</span><span class="ar-line">صحّح/ي الكلماتِ بين القوسين حسبَ القاعدة.</span></p>
+<ol class="enlist"><li>This bag is (her) <span class="blank"></span>.</li><li>Is this ball (your) <span class="blank"></span>?</li><li>(Who) <span class="blank"></span> shoes are these?</li><li>I don’t like rain. — I don’t, (too) <span class="blank"></span>.</li><li>The book is (Sami) <span class="blank"></span>.</li><li>(Every) <span class="blank"></span> was happy after the match.</li><li>The coach (find) <span class="blank"></span> the number yesterday.</li><li>We (be) <span class="blank"></span> proud of our team last Saturday.</li></ol></div>
+<div data-title="<div class=&quot;ptitle&quot; style=&quot;color:var(--red)&quot;>Writing · الكتابة</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#c22b1c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="section">
+<div class="sec-head"><div class="badge red">16</div><div class="sec-title">Writing · الكتابة — A true sports story</div></div>
+<div class="box"><p class="def">اكتبْ قصّةً حقيقيّةً قصيرةً عن مباراةٍ أو سباقٍ شاركتَ فيه أو شاهدتَه، ورتّبِ الأحداثَ بكلماتِ الترتيب.<span class="en-fact">Write a short true story about a match or a race that you played in or watched. Put the events in order.</span></p></div><div class="wtask"><div class="wt-h">What do I need to do? · ماذا أكتب؟</div><ol class="steps"><li><span class="en-step">Paragraph 1: When and where was it? Who was there?</span><span class="ar-step">الفقرةُ الأولى: متى وأين؟ ومَن كانَ هناك؟</span></li><li><span class="en-step">Paragraph 2: What happened? Order the events with First, Then, Next, After that and Finally.</span><span class="ar-step">الفقرةُ الثانية: ماذا حدث؟ رتّبْ بـ First, Then, Next, After that, Finally.</span></li><li><span class="en-step">Use the past simple.</span><span class="ar-step">استعملِ الماضيَ البسيط.</span></li><li><span class="en-step">Finish: How did you feel? Were you proud?</span><span class="ar-step">اختمْ: بماذا شعرت؟</span></li></ol></div><div class="wordbank"><b>عباراتٌ تساعدُك · Useful language</b>Last …, I … &nbsp;·&nbsp; First, … &nbsp;·&nbsp; Then … &nbsp;·&nbsp; Next, … &nbsp;·&nbsp; After that, … &nbsp;·&nbsp; Finally, … &nbsp;·&nbsp; I was very proud.</div></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">17</div><div class="sec-title">Write · اكتب</div></div>
+<p class="q-instr"><span class="en-line">Write your story (two paragraphs).</span><span class="ar-line">اكتبْ قصّتَك (فقرتان).</span></p>
+<div class="wlines"><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div></div></div>
+</div>
+<script>
+(function(){
+  function paginate(){
+    var flow=document.getElementById('flow'); if(!flow) return;
+    var tpl=document.getElementById('page-tpl').innerHTML, blocks=[].slice.call(flow.children), pages=[], cur=null, title='';
+    function newPage(t, first){
+      var w=document.createElement('div'); w.innerHTML=tpl; var pg=w.firstElementChild; document.body.insertBefore(pg, flow);
+      var c=pg.querySelector('.content'), f=c.querySelector('.foot');
+      if(first){ var h=document.getElementById('first-head'); c.insertBefore(h.content.cloneNode(true), f); }
+      else { var d=document.createElement('div'); d.innerHTML=t; while(d.firstChild) c.insertBefore(d.firstChild, f); }
+      cur={pg:pg,c:c,f:f,n:0}; pages.push(cur); return cur;
+    }
+    function over(p){ return p.c.scrollHeight > p.c.clientHeight + 1; }
+    newPage('', true);
+    blocks.forEach(function(b){
+      if(b.dataset.title){ title=b.dataset.title; if(cur.n) newPage(title); }
+      cur.c.insertBefore(b, cur.f); cur.n++;
+      if(over(cur) && cur.n>1){ cur.c.removeChild(b); cur.n--; newPage(title); cur.c.insertBefore(b, cur.f); cur.n++; }
+    });
+    flow.remove();
+    var total=pages.length, ar=function(n){ return String(n).replace(/[0-9]/g,function(d){ return '٠١٢٣٤٥٦٧٨٩'[d]; }); };
+    pages.forEach(function(p,i){
+      p.f.querySelector('.pl').innerHTML=p.f.querySelector('.pl').dataset.label+' · <span dir="rtl" style="unicode-bidi:isolate">صفحة '+ar(i+1)+' من '+ar(total)+'</span>';
+      if(i===0||i===total-1) p.f.querySelector('.nmslot').innerHTML='<span class="nm">T. Wad Refae</span>';
+    });
+    document.body.dataset.paginated='1';
+  }
+  (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(paginate);
+})();
+</script>
+</body>
+</html>

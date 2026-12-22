@@ -67,6 +67,12 @@
 | `g7-u6-review` | Grade 7 · Unit 6 — Goal! |
 | `g7-u7-review` | Grade 7 · Unit 7 — The craft show |
 | `g7-u8-review` | Grade 7 · Unit 8 — The hike |
+| `g8-u1-review` | Grade 8 · Unit 1 — Hello World! |
+| `g8-u2-review` | Grade 8 · Unit 2 — A taste of Palestinian culture |
+| `g8-u3-review` | Grade 8 · Unit 3 — Going to a National Park |
+| `g8-u4-review` | Grade 8 · Unit 4 — How to get healthy |
+| `g8-u5-review` | Grade 8 · Unit 5 — People and games |
+| `g8-u6-review` | Grade 8 · Unit 6 — Friends |
 | `g9-u1-review` | Grade 9 · Unit 1 — Getting to Palestine |
 | `g9-u2-review` | Grade 9 · Unit 2 — A Guest Is Coming |
 | `g9-u3-review` | Grade 9 · Unit 3 — Something Is Not Right |
