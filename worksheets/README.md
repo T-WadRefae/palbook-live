@@ -53,6 +53,13 @@
 
 | الملف | الوحدة |
 |---|---|
+| `g5-u1-review` | Grade 5 · Unit 1 — New friends |
+| `g5-u2-review` | Grade 5 · Unit 2 — Our country |
+| `g5-u3-review` | Grade 5 · Unit 3 — Mini-Olympics |
+| `g5-u4-review` | Grade 5 · Unit 4 — Holidays in Palestine |
+| `g5-u6-review` | Grade 5 · Unit 6 — Basketball |
+| `g5-u7-review` | Grade 5 · Unit 7 — Things around us |
+| `g5-u8-review` | Grade 5 · Unit 8 — What I like doing and why |
 | `g6-u1-review` | Grade 6 · Unit 1 — My summer holiday |
 | `g6-u2-review` | Grade 6 · Unit 2 — Good friends |
 | `g6-u3-review` | Grade 6 · Unit 3 — Summer adventures |
