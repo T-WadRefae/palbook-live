@@ -356,6 +356,48 @@ export const PALBOOK_META = {
         8: { page: 63, skill: 'Project & Writing' },
       },
     },
+    10: {
+      title: 'Technology',
+      emoji: '💻',
+      pageStart: 4, pageEnd: 11,
+      periods: {},
+    },
+    11: {
+      title: 'Visiting a city',
+      emoji: '🏙️',
+      pageStart: 12, pageEnd: 19,
+      periods: {},
+    },
+    12: {
+      title: 'The arts and crafts of Palestine',
+      emoji: '🏺',
+      pageStart: 20, pageEnd: 27,
+      periods: {},
+    },
+    13: {
+      title: 'Table manners',
+      emoji: '🍽️',
+      pageStart: 28, pageEnd: 35,
+      periods: {},
+    },
+    15: {
+      title: 'Embroidery',
+      emoji: '🧵',
+      pageStart: 40, pageEnd: 47,
+      periods: {},
+    },
+    16: {
+      title: 'The talking world',
+      emoji: '📡',
+      pageStart: 48, pageEnd: 55,
+      periods: {},
+    },
+    17: {
+      title: 'Let’s go for a picnic',
+      emoji: '🧺',
+      pageStart: 56, pageEnd: 63,
+      periods: {},
+    },
   },
   8: {
     1: {

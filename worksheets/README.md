@@ -74,6 +74,13 @@
 | `g7-u6-review` | Grade 7 · Unit 6 — Goal! |
 | `g7-u7-review` | Grade 7 · Unit 7 — The craft show |
 | `g7-u8-review` | Grade 7 · Unit 8 — The hike |
+| `g7-u10-review` | Grade 7 · Unit 10 — Technology |
+| `g7-u11-review` | Grade 7 · Unit 11 — Visiting a city |
+| `g7-u12-review` | Grade 7 · Unit 12 — The arts and crafts of Palestine |
+| `g7-u13-review` | Grade 7 · Unit 13 — Table manners |
+| `g7-u15-review` | Grade 7 · Unit 15 — Embroidery |
+| `g7-u16-review` | Grade 7 · Unit 16 — The talking world |
+| `g7-u17-review` | Grade 7 · Unit 17 — Let’s go for a picnic |
 | `g8-u1-review` | Grade 8 · Unit 1 — Hello World! |
 | `g8-u2-review` | Grade 8 · Unit 2 — A taste of Palestinian culture |
 | `g8-u3-review` | Grade 8 · Unit 3 — Going to a National Park |
