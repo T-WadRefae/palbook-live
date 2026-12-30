@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 9 Review — The world of food | Grade 8 | T. Wad Refae</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Patrick+Hand&family=Aref+Ruqaa:wght@400;700&family=Marhey:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#ffffff; --outer:#e8e2d2;
+    --rule:#cfe0f2; --margin:#f0a8a4;
+    --blue:#1e4e9c; --blue-d:#173e7e; --red:#c22b1c;
+    --hl-y:#fff3a1; --hl-p:#ffd9e0; --hl-g:#d8f3c9;
+    --grey:#6d6a63;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--outer)}
+  body{font-family:'Aref Ruqaa',serif;color:#222;direction:rtl}
+
+  .page{
+    position:relative;width:210mm;height:297mm;margin:12px auto;background:var(--paper);
+    background-image:repeating-linear-gradient(to bottom,transparent 0 32px,var(--rule) 32px 33px);
+    box-shadow:0 6px 22px rgba(0,0,0,.18);overflow:hidden;padding:13mm 13mm 9mm 19mm;
+  }
+  .page::before{content:"";position:absolute;top:0;bottom:0;right:13mm;width:2px;background:var(--margin)}
+  .holes{position:absolute;left:5mm;top:0;bottom:0;width:8mm;display:flex;flex-direction:column;justify-content:space-around;align-items:center;padding:22px 0}
+  .holes span{width:11px;height:11px;border-radius:50%;background:var(--outer);box-shadow:inset 0 0 0 2px #d8d1bf}
+  .washi{position:absolute;top:4mm;left:50%;transform:translateX(-50%) rotate(-2deg);width:140px;height:22px;background:repeating-linear-gradient(45deg,#bcd7c4 0 10px,#a9c9b3 10px 20px);opacity:.85;border-radius:2px;box-shadow:0 2px 4px rgba(0,0,0,.12)}
+
+  .content{position:relative;z-index:2;height:100%;display:flex;flex-direction:column}
+
+  .lesson-head{text-align:center;margin-top:4px}
+  h1{font-family:'Caveat',cursive;color:var(--blue);font-size:42px;margin:2px 0 1px;text-align:center;direction:ltr;line-height:1.05}
+  .subtitle{font-family:'Marhey',cursive;text-align:center;color:var(--red);font-size:15px;margin:0 0 2px}
+  .squiggle{display:block;margin:0 auto 5px;width:280px;height:11px}
+  .levelline{font-family:'Caveat',cursive;color:var(--red);font-weight:700;font-size:23px;direction:ltr;margin:1px 0 4px;text-align:center}
+  .namedate{display:flex;justify-content:center;gap:46px;direction:ltr;font-family:'Patrick Hand',cursive;font-size:16px;color:#333;
+    border-top:1px dashed #cbb8b5;border-bottom:1px dashed #cbb8b5;padding:5px 0;margin:0 0 3px}
+
+  .ptitle{font-family:'Caveat',cursive;color:var(--blue);font-size:30px;text-align:center;direction:ltr;margin:4px 0 1px}
+
+  .section,.q{position:relative;margin:6px 0;break-inside:avoid;page-break-inside:avoid}
+  .sec-head{display:flex;align-items:center;gap:9px;margin-bottom:4px;direction:ltr;text-align:left}
+  .badge{flex:none;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    font-family:'Caveat',cursive;font-weight:700;font-size:18px;color:#fff;box-shadow:0 2px 4px rgba(0,0,0,.2)}
+  .badge.red{background:var(--red)} .badge.blue{background:var(--blue)}
+  .sec-title{font-family:'Marhey',cursive;font-size:18px;color:var(--blue-d)}
+
+  .box{background:#fff;border:2px solid var(--blue);padding:8px 12px;margin:5px 0;break-inside:avoid;
+    border-radius:255px 15px 225px 15px/15px 225px 15px 255px}
+  .box.soft{border-color:#c9b9a0;border-style:solid}
+  .formula{font-family:'Patrick Hand',cursive;direction:ltr;text-align:center;font-size:18px;color:var(--red);
+    border:2px dashed var(--red);padding:5px 10px;border-radius:15px 225px 15px 255px/255px 15px 225px 15px;background:#fff;margin-top:5px}
+  .def{font-size:15.5px;line-height:1.54;color:#333;margin:0}
+  .def .en-fact{margin-top:2px}
+
+  .hl-y{background:var(--hl-y);padding:0 3px;border-radius:4px}
+  .hl-p{background:var(--hl-p);padding:0 3px;border-radius:4px}
+  .hl-g{background:var(--hl-g);padding:0 3px;border-radius:4px}
+  .en{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive}
+  .ing{color:var(--red);font-weight:700}
+  .en-fact{display:block;direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;color:var(--blue-d);font-size:13px;line-height:1.25}
+
+  ul.facts{list-style:none;margin:4px 0;padding:0}
+  ul.facts li{position:relative;padding:2px 20px 3px 0;font-size:14px;line-height:1.35}
+  ul.facts li::before{content:"\2605";position:absolute;right:0;color:var(--red);font-size:13px;top:4px}
+
+  table{width:100%;border-collapse:collapse;margin:6px 0;font-size:13px;background:#fff}
+  th,td{border:2px solid var(--blue);padding:3px 6px;text-align:center}
+  th{background:#eaf1fb;font-family:'Marhey',cursive;color:var(--blue-d)}
+  td .en{display:inline-block}
+
+  .examples{display:flex;flex-direction:column;gap:5px;margin-top:5px}
+  .ex{position:relative;border:2px dashed var(--blue);border-radius:14px;padding:10px 12px 6px;background:#fff;break-inside:avoid}
+  .ex .tag{position:absolute;top:-12px;right:14px;background:var(--red);color:#fff;font-family:'Marhey',cursive;
+    font-size:12px;padding:2px 10px;border-radius:10px;box-shadow:0 2px 3px rgba(0,0,0,.2)}
+  .ex .flow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;direction:ltr}
+  .ex .base{font-family:'Patrick Hand',cursive;font-size:15px;color:#555}
+  .ex .arrow{color:var(--red);font-size:19px}
+  .ex .after{font-family:'Patrick Hand',cursive;font-size:16px;color:var(--blue)}
+
+  .sticky{background:var(--hl-y);width:84%;margin:7px auto 2px;padding:9px 16px;transform:rotate(-1.5deg);
+    box-shadow:2px 4px 8px rgba(0,0,0,.18);border-radius:4px 4px 10px 4px}
+  .sticky .lbl{font-family:'Marhey',cursive;color:var(--red);font-size:15px;margin-bottom:3px}
+  .sticky .txt{font-size:15px;line-height:1.63}
+
+  .q-instr{margin-bottom:4px;direction:ltr;text-align:left}
+  .q-instr .en-line{display:block;font-family:'Patrick Hand',cursive;color:var(--blue-d);font-size:14.5px;line-height:1.3}
+  .q-instr .ar-line{display:block;direction:rtl;text-align:left;font-size:14.5px;line-height:1.35;color:#333;margin-top:1px}
+  .q-instr .en{display:inline}
+  ol.enlist{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:16px;line-height:1.83;padding-left:24px;margin:4px 0}
+  ol.enlist li{margin-bottom:1px}
+  .choices{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:15px}
+  .choices .opt{display:inline-block;margin-right:15px}
+  .blank{display:inline-block;min-width:82px;border-bottom:2px dotted var(--blue);margin:0 4px}
+  .wordbank{border:2px dashed var(--red);border-radius:12px;padding:6px 12px;margin:6px 0;background:#fff;
+    direction:ltr;text-align:center;font-family:'Patrick Hand',cursive;font-size:15px;color:var(--blue-d)}
+  .wordbank b{font-family:'Marhey',cursive;color:var(--red);font-size:12px;display:block;margin-bottom:2px;direction:rtl}
+  .match{display:flex;gap:20px;direction:ltr;font-family:'Patrick Hand',cursive;font-size:16px}
+  .match .col{flex:1}
+  .match .col .row{padding:5px 0;border-bottom:1px dotted #bbb;display:flex;justify-content:space-between}
+  .writeline{border-bottom:2px dotted var(--blue);height:21px;margin:7px 0}
+  .para{border:2px solid #c9b9a0;border-radius:12px;padding:11px 14px;background:#fff;direction:ltr;text-align:left;
+    font-family:'Patrick Hand',cursive;font-size:16px;line-height:1.88;color:#333}
+
+  .answerkey{border:3px double var(--red);border-radius:14px;padding:14px 18px;margin-top:8px;background:#fffdf5;break-inside:avoid}
+  .answerkey .ak-title{font-family:'Marhey',cursive;color:var(--red);font-size:19px;margin-bottom:10px;text-align:center}
+  .ak-row{direction:ltr;text-align:left;margin-bottom:9px;font-size:15px;line-height:1.77;color:#333}
+  .ak-row .n{font-family:'Marhey',cursive;color:var(--blue);font-size:14px;direction:rtl;display:inline-block;margin-left:6px}
+  .ak-row .v{font-family:'Patrick Hand',cursive}
+
+  .foot{margin-top:auto;border-top:2px dashed #cbb8b5;padding-top:5px;display:flex;justify-content:space-between;align-items:center;
+    direction:ltr;font-family:'Marhey',cursive;font-size:12px;color:var(--grey)}
+  .foot .nm{font-family:'Caveat',cursive;color:var(--grey);font-size:18px}
+  .foot .lic{flex:1;text-align:center;font-size:10px;padding:0 8px;white-space:nowrap;color:var(--grey)}
+  .foot .lic a{color:inherit;text-decoration:none}
+
+  @media print{
+    html,body{background:#fff}
+    .page{margin:0;box-shadow:none;page-break-after:always}
+    .page:last-child{page-break-after:auto}
+  }
+  @page{size:A4;margin:0}
+
+  /* ---- unit-review additions (same tokens) ---- */
+  table{direction:ltr}
+  table.vocab{font-size:13.5px;margin:4px 0}
+  table.vocab th{font-size:13px;padding:3px 5px}
+  table.vocab td{padding:2px 6px;line-height:1.3}
+  table.vocab td.n{width:22px;color:var(--red);font-family:'Caveat',cursive;font-weight:700;font-size:16px}
+  table.vocab td.w{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:15.5px;color:var(--blue);white-space:nowrap}
+  table.vocab td.m{direction:rtl;text-align:right;font-size:14px}
+  table.vocab td.sa{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:14px;color:#333}
+  table.vocab tr:nth-child(even) td{background:#f7faff}
+  .sy{color:#1b7a3a;font-weight:700} .an{color:var(--red);font-weight:700}
+  .legend{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:13.5px;color:var(--grey);margin:2px 0 0}
+  .passage{border:2px solid #c9b9a0;border-radius:14px 225px 14px 255px/255px 14px 225px 14px;padding:10px 16px;background:#fff;direction:ltr;text-align:left;
+    font-family:'Patrick Hand',cursive;font-size:15.5px;line-height:1.62;color:#222}
+  .passage .pt{font-family:'Caveat',cursive;font-weight:700;color:var(--blue);font-size:25px;text-align:center;margin:0 0 2px}
+  .passage p{margin:0 0 5px;text-indent:18px} .passage p:last-child{margin-bottom:0}
+  .passage .pn{font-family:'Caveat',cursive;color:var(--red);font-weight:700;margin-right:4px}
+  ol.enlist.tight{line-height:1.6}
+  .tf{display:inline-block;margin-left:8px;font-family:'Patrick Hand',cursive;color:var(--blue-d);white-space:nowrap}
+  .ans{display:block;border-bottom:2px dotted var(--blue);height:24px;margin:0 0 3px}
+  .rule-ex{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:15px;line-height:1.5;color:var(--blue);margin:3px 0 0;padding-left:4px}
+  .rule-ex b{color:var(--red)}
+  .box .def + .formula{margin-top:6px}
+  .gtitle{font-family:'Caveat',cursive;font-weight:700;color:var(--red);font-size:24px;direction:ltr;text-align:left;margin:2px 0 0}
+  .ak-row .v b{color:var(--red)}
+  #flow{position:absolute;left:-9999px;top:0;width:210mm}
+  .wtask{border:2px dashed var(--blue);border-radius:15px 225px 15px 255px/255px 15px 225px 15px;padding:6px 12px;margin:6px 0;background:#fff}
+  .wtask .wt-h{font-family:'Marhey',cursive;color:var(--red);font-size:15px;direction:ltr;text-align:left}
+  ol.steps{direction:ltr;text-align:left;margin:3px 0;padding-left:22px}
+  ol.steps li{margin:2px 0;line-height:1.3}
+  .en-step{display:block;font-family:'Patrick Hand',cursive;font-size:15px;color:var(--blue-d)}
+  .ar-step{display:block;direction:rtl;text-align:left;font-size:13.5px;color:#444}
+  .para.frame{font-size:15px;line-height:1.7;padding:7px 12px}
+  .wlines .writeline{height:26px;margin:4px 0}
+  table.mini{width:auto;margin:2px auto;font-size:14px} table.mini td,table.mini th{padding:2px 10px}
+  .ak-row .n{unicode-bidi:isolate}
+</style>
+</head>
+<body>
+<template id="page-tpl"><div class="page">
+<div class="washi"></div>
+<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
+<div class="content">
+<div class="foot"><span class="nmslot"></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span class="pl" data-label="Unit 9 Review"></span></div>
+</div>
+</div>
+</template>
+<template id="first-head"><div class="lesson-head">
+<h1>Unit 9 Review</h1>
+<p class="subtitle">مراجعة الوحدة التاسعة — عالَمُ الطعام</p>
+<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#c22b1c" stroke-width="2.5" stroke-linecap="round"/></svg>
+<p class="levelline">English for Palestine 8 · The world of food</p>
+<div class="namedate"><span>Name: ______________</span><span>Date: ______________</span></div>
+</div>
+</template>
+<div id="flow">
+<div class="section">
+<div class="sec-head"><div class="badge red">1</div><div class="sec-title">Vocabulary · مفردات الوحدة</div></div>
+<table class="vocab"><tr><th>#</th><th>Word</th><th>المعنى</th><th>Synonym <span class="sy">=</span> / Antonym <span class="an">≠</span></th></tr><tr><td class="n">1</td><td class="w">can</td><td class="m">علبة (معدنيّة)</td><td class="sa">—</td></tr><tr><td class="n">2</td><td class="w">carton</td><td class="m">علبةٌ كرتونيّة</td><td class="sa">—</td></tr><tr><td class="n">3</td><td class="w">climate</td><td class="m">مُناخ</td><td class="sa">—</td></tr><tr><td class="n">4</td><td class="w">each</td><td class="m">كلّ</td><td class="sa"><span class="sy">=</span> every</td></tr><tr><td class="n">5</td><td class="w">export</td><td class="m">يُصدِّر</td><td class="sa"><span class="an">≠</span> import</td></tr><tr><td class="n">6</td><td class="w">ground meat</td><td class="m">لحمٌ مفروم</td><td class="sa">—</td></tr><tr><td class="n">7</td><td class="w">import</td><td class="m">يستورد</td><td class="sa"><span class="an">≠</span> export</td></tr><tr><td class="n">8</td><td class="w">jar</td><td class="m">مَرْطبان</td><td class="sa">—</td></tr><tr><td class="n">9</td><td class="w">list</td><td class="m">قائمة</td><td class="sa">—</td></tr><tr><td class="n">10</td><td class="w">litre</td><td class="m">لتر</td><td class="sa">—</td></tr><tr><td class="n">11</td><td class="w">probably</td><td class="m">على الأرجح</td><td class="sa"><span class="sy">=</span> perhaps</td></tr><tr><td class="n">12</td><td class="w">produce</td><td class="m">يُنتِج</td><td class="sa"><span class="sy">=</span> make</td></tr><tr><td class="n">13</td><td class="w">quality</td><td class="m">جودة</td><td class="sa">—</td></tr><tr><td class="n">14</td><td class="w">quantity</td><td class="m">كمّيّة</td><td class="sa"><span class="sy">=</span> amount</td></tr><tr><td class="n">15</td><td class="w">regular</td><td class="m">منتظم</td><td class="sa">—</td></tr><tr><td class="n">16</td><td class="w">spaghetti</td><td class="m">معكرونة</td><td class="sa">—</td></tr><tr><td class="n">17</td><td class="w">tomato paste</td><td class="m">معجونُ طماطم</td><td class="sa">—</td></tr><tr><td class="n">18</td><td class="w">tub</td><td class="m">علبةٌ بلاستيكيّة</td><td class="sa">—</td></tr><tr><td class="n">19</td><td class="w">wheat</td><td class="m">قمح</td><td class="sa">—</td></tr></table><p class="legend"><span class="sy">=</span> synonym (مرادف) &nbsp; · &nbsp; <span class="an">≠</span> antonym (ضدّ)</p></div>
+<div data-title="<div class=&quot;ptitle&quot;>Let's Practise!</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
+<div class="sec-head"><div class="badge blue">2</div><div class="sec-title">Fill in the blanks · املأ الفراغ</div></div>
+<p class="q-instr"><span class="en-line">Fill in the blanks with words from the word bank.</span><span class="ar-line">املأ/ي الفراغاتِ بكلماتٍ مناسبةٍ من بنكِ الكلمات.</span></p>
+<div class="wordbank"><b>بنك الكلمات · Word bank</b>export &nbsp;·&nbsp; import &nbsp;·&nbsp; climate &nbsp;·&nbsp; wheat &nbsp;·&nbsp; quality &nbsp;·&nbsp; quantity &nbsp;·&nbsp; jar &nbsp;·&nbsp; carton</div><ol class="enlist"><li>Palestine <span class="blank"></span> olive oil to many countries.</li><li>Some desert countries <span class="blank"></span> almost all their food.</li><li>The <span class="blank"></span> in Jericho is hot and dry.</li><li>Bread is made from <span class="blank"></span>.</li><li>The <span class="blank"></span> of Palestinian olive oil is excellent.</li><li>We need a large <span class="blank"></span> of rice for the party.</li><li>Can you open this <span class="blank"></span> of honey for me?</li><li>I bought a <span class="blank"></span> of milk from the shop.</li></ol></div>
+<div class="section">
+<div class="sec-head"><div class="badge red">3</div><div class="sec-title">Reading · القطعة</div></div>
+<p class="q-instr"><span class="en-line">Read the passage carefully, then answer the questions.</span><span class="ar-line">اقرأ/ي القطعةَ بعناية، ثمَّ أجب/أجيبي عن الأسئلةِ التي تليها.</span></p><div class="passage"><div class="pt">Where Does Our Food Come From?</div><p><span class="pn">1</span>Have you ever looked at the labels on the food in your kitchen? You will probably find food from all over the world. The rice may come from India, the tea from China and the spaghetti from Italy.</p><p><span class="pn">2</span>Every country produces some food, but no country produces everything. The climate decides a lot. Kuwait is a desert country, so it can’t produce much food and has to import almost everything. Brazil has a warm, wet climate, so it produces a lot of coffee and exports it all over the world.</p><p><span class="pn">3</span>Palestine is famous for the quality of its olives and olive oil. Palestinians export large quantities of them. We also grow wheat, tomatoes and many kinds of fruit.</p><p><span class="pn">4</span>How much of your food comes from your own country? Try this: make a list of the food in your kitchen — a carton of milk, a jar of honey, a can of tomato paste. How many things are from Palestine? You may be surprised!</p></div></div>
+<div data-title="<div class=&quot;ptitle&quot;>Reading Check</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
+<div class="sec-head"><div class="badge blue">4</div><div class="sec-title">True or False · صح أم خطأ</div></div>
+<p class="q-instr"><span class="en-line">Write ✔ for true or ✘ for false. Correct the false sentences.</span><span class="ar-line">ضع/ي ✔ للعبارةِ الصحيحة و✘ للخاطئة، ثمَّ صحّح/ي الخاطئة.</span></p>
+<ol class="enlist tight"><li>You will probably find food from all over the world in your kitchen. <span class="tf">( ✔ / ✘ )</span></li><li>Every country produces everything it needs. <span class="tf">( ✔ / ✘ )</span></li><li>Kuwait imports almost all its food. <span class="tf">( ✔ / ✘ )</span></li><li>Brazil has a cold, dry climate. <span class="tf">( ✔ / ✘ )</span></li><li>Palestine exports large quantities of olives and olive oil. <span class="tf">( ✔ / ✘ )</span></li><li>Palestinians don’t grow wheat. <span class="tf">( ✔ / ✘ )</span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">5</div><div class="sec-title">Choose · اختر</div></div>
+<p class="q-instr"><span class="en-line">Choose the correct answer according to the passage.</span><span class="ar-line">اختر/ي الإجابةَ الصحيحةَ حسبَ القطعة.</span></p>
+<ol class="enlist tight"><li>Where may the spaghetti come from?<br><span class="choices"><span class="opt">a) India</span><span class="opt">b) China</span><span class="opt">c) Italy</span></span></li><li>Why can’t Kuwait produce much food?<br><span class="choices"><span class="opt">a) It is a desert country.</span><span class="opt">b) It is too cold.</span><span class="opt">c) It has no people.</span></span></li><li>What does Brazil export all over the world?<br><span class="choices"><span class="opt">a) tea</span><span class="opt">b) coffee</span><span class="opt">c) rice</span></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">6</div><div class="sec-title">Comprehension · أسئلة الفهم</div></div>
+<p class="q-instr"><span class="en-line">Answer the questions from the passage.</span><span class="ar-line">أجب/أجيبي عن الأسئلةِ من القطعة.</span></p>
+<ol class="enlist tight"><li>Where may the rice come from?<span class="ans"></span></li><li>What decides a lot about the food a country produces?<span class="ans"></span></li><li>What is Palestine famous for?<span class="ans"></span></li><li>Name three things Palestinians grow.<span class="ans"></span></li><li>What should you make a list of?<span class="ans"></span></li><li>Give two examples of food containers in the text.<span class="ans"></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">7</div><div class="sec-title">What does it refer to? · على مَن/ماذا يعود؟</div></div>
+<p class="q-instr"><span class="en-line">What do the words in “ ” refer to?</span><span class="ar-line">على مَن أو على ماذا تعودُ الكلماتُ بين علامتَي التنصيص؟</span></p>
+<ol class="enlist tight"><li>“it” in “has to import almost everything” (paragraph 2): ____________</li><li>“it” in “exports it all over the world” (paragraph 2): ____________</li><li>“them” in “export large quantities of them” (paragraph 3): ____________</li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">8</div><div class="sec-title">Synonyms & Antonyms · المرادف والضدّ</div></div>
+<p class="q-instr"><span class="en-line">Find words in the passage that mean the same or the opposite.</span><span class="ar-line">استخرج/ي من القطعةِ كلماتٍ بمعنى الكلماتِ التالية أو بعكسِها.</span></p>
+<ol class="enlist tight"><li>A word that means “perhaps” (paragraph 1): ____________</li><li>A word that means “makes / grows” (paragraph 2): ____________</li><li>The opposite of “export” (paragraph 2): ____________</li><li>The opposite of “cold, dry” (paragraph 2): ____________</li><li>A word that means “amounts” (paragraph 3): ____________</li><li>The opposite of “few” (paragraph 3): ____________</li></ol></div>
+<div data-title="<div class=&quot;ptitle&quot;>Grammar · القواعد</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="section">
+<div class="sec-head"><div class="badge red">9</div><div class="sec-title">Countable & uncountable nouns · المعدودُ وغيرُ المعدود</div></div>
+<div class="box"><p class="def">الأسماءُ المعدودةُ لها جمع (<span class="en">apples, jars</span>)، وغيرُ المعدودةِ لا جمعَ لها (<span class="en">rice, milk, oil</span>). <span class="en">some</span> في المثبت، و<span class="en">any</span> في النفيِ والسؤال. <span class="en">many / How many</span> للمعدود، و<span class="en">much / How much</span> لغيرِ المعدود.<span class="en-fact">some (positive) · any (negative & questions) · many / How many (countable) · much / How much (uncountable).</span></p></div><table><tr><th>Countable</th><th>Uncountable</th></tr><tr><td class="en">How many eggs?</td><td class="en">How much rice?</td></tr><tr><td class="en">There aren’t many tomatoes.</td><td class="en">There isn’t much milk.</td></tr><tr><td class="en">a jar, two cans</td><td class="en">some oil, a carton of milk</td></tr></table></div>
+<div class="section">
+<div class="sec-head"><div class="badge red">10</div><div class="sec-title">Articles · a / an / the / —</div></div>
+<div class="box"><p class="def"><span class="en">a / an</span> مع المفردِ المعدودِ أوّلَ مرّة، و<span class="en">the</span> لشيءٍ معروفٍ أو ذُكرَ من قبل أو وحيد. ولا نستعملُ أداةً مع الأشياءِ بشكلٍ عامّ: <span class="en">Wheat is important.</span><span class="en-fact">a / an: one, first mention · the: known / already mentioned / only one · no article: things in general.</span></p><div class="formula">I bought <span class="ing">a</span> jar of honey. <span class="ing">The</span> honey is from Hebron. <span class="ing">—</span> Honey is good for you.</div></div></div>
+<div class="sticky"><div class="lbl">&#10022; تذكّر/ي دائمًا · Remember</div><div class="txt"><span class="en">some / any</span> · معدود ← <span class="en">many</span> · غيرُ معدود ← <span class="en">much</span> · <span class="en">a / an / the / —</span><span class="en-fact">some / any · many / much · How many / How much · a / an / the / no article.</span></div></div><div data-title="<div class=&quot;ptitle&quot;>Grammar Practice</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
+<div class="sec-head"><div class="badge blue">11</div><div class="sec-title">Choose · اختر</div></div>
+<p class="q-instr"><span class="en-line">Choose the correct word.</span><span class="ar-line">اختر/ي الكلمةَ الصحيحة.</span></p>
+<ol class="enlist tight"><li>How (much / many) rice do we need?</li><li>There aren’t (much / many) eggs in the fridge.</li><li>Is there (some / any) milk?</li><li>I’d like (some / any) tea, please.</li><li>How (much / many) cans of tomato paste have we got?</li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">12</div><div class="sec-title">a, an, the or —?</div></div>
+<p class="q-instr"><span class="en-line">Complete with a, an, the or — (no article).</span><span class="ar-line">أكمل/ي بـ a أو an أو the أو — (بدونِ أداة).</span></p>
+<ol class="enlist"><li>I ate <span class="blank"></span> apple and <span class="blank"></span> banana.</li><li><span class="blank"></span> apple was sweet, but <span class="blank"></span> banana wasn’t.</li><li><span class="blank"></span> rice is very popular in Asia.</li><li>Can you close <span class="blank"></span> fridge, please?</li><li>My sister wants to be <span class="blank"></span> engineer.</li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">13</div><div class="sec-title">Make questions · كوّن أسئلة</div></div>
+<p class="q-instr"><span class="en-line">Make questions with How much or How many.</span><span class="ar-line">كوِّن/ي أسئلةً بـ How much أو How many.</span></p>
+<ol class="enlist"><li>oil / do we need?<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>jars of honey / did you buy?<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>wheat / does Palestine produce?<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">14</div><div class="sec-title">Correct the words · صحّح الكلمات</div></div>
+<p class="q-instr"><span class="en-line">Correct the words between brackets.</span><span class="ar-line">صحّح/ي الكلماتِ بين القوسين حسبَ القاعدة.</span></p>
+<ol class="enlist"><li>How (many) <span class="blank"></span> milk is in the carton?</li><li>There isn’t (some) <span class="blank"></span> bread left.</li><li>I’d like (any) <span class="blank"></span> juice, please.</li><li>We haven’t got (much) <span class="blank"></span> apples.</li><li>She bought (a) <span class="blank"></span> orange.</li><li>(A) <span class="blank"></span> sun is very hot today.</li><li>How (much) <span class="blank"></span> litres do you need?</li><li>Palestine (export) <span class="blank"></span> olive oil every year.</li></ol></div>
+<div data-title="<div class=&quot;ptitle&quot; style=&quot;color:var(--red)&quot;>Writing · الكتابة</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#c22b1c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="section">
+<div class="sec-head"><div class="badge red">15</div><div class="sec-title">Writing · الكتابة — Our class picnic</div></div>
+<div class="box"><p class="def">اكتبْ رسالةً إلكترونيّةً إلى زملائِك تخطّطُ فيها لنزهةِ الصفّ: المكانُ والوقتُ والطعامُ والكمّيّات.<span class="en-fact">Write an email to your classmates to plan a class picnic: where, when, what food and how much.</span></p></div><div class="wtask"><div class="wt-h">What do I need to do? · ماذا أكتب؟</div><ol class="steps"><li><span class="en-step">Say where and when the picnic will be.</span><span class="ar-step">أين ومتى؟</span></li><li><span class="en-step">List the food and drinks with quantities (two cartons of juice, some bread…).</span><span class="ar-step">الطعامُ والشرابُ بالكمّيّات.</span></li><li><span class="en-step">Ask who can bring what (Can anyone bring …? How many … do we need?).</span><span class="ar-step">مَن يُحضِرُ ماذا؟</span></li><li><span class="en-step">Finish: See you there! + your name.</span><span class="ar-step">الخاتمة.</span></li></ol></div><div class="wordbank"><b>عباراتٌ تساعدُك · Useful language</b>Our picnic will be at … on … &nbsp;·&nbsp; We need some … &nbsp;·&nbsp; We don’t need any … &nbsp;·&nbsp; How many … ? &nbsp;·&nbsp; Can anyone bring …? &nbsp;·&nbsp; See you there!</div></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">16</div><div class="sec-title">Write · اكتب</div></div>
+<p class="q-instr"><span class="en-line">Write your email (8–10 sentences).</span><span class="ar-line">اكتبْ رسالتَك (8–10 جمل).</span></p>
+<div class="para frame">To: Class 8A &nbsp;&nbsp; Subject: Our class picnic<br>Hi everyone,</div><div class="wlines"><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div></div></div>
+</div>
+<script>
+(function(){
+  function paginate(){
+    var flow=document.getElementById('flow'); if(!flow) return;
+    var tpl=document.getElementById('page-tpl').innerHTML, blocks=[].slice.call(flow.children), pages=[], cur=null, title='';
+    function newPage(t, first){
+      var w=document.createElement('div'); w.innerHTML=tpl; var pg=w.firstElementChild; document.body.insertBefore(pg, flow);
+      var c=pg.querySelector('.content'), f=c.querySelector('.foot');
+      if(first){ var h=document.getElementById('first-head'); c.insertBefore(h.content.cloneNode(true), f); }
+      else { var d=document.createElement('div'); d.innerHTML=t; while(d.firstChild) c.insertBefore(d.firstChild, f); }
+      cur={pg:pg,c:c,f:f,n:0}; pages.push(cur); return cur;
+    }
+    function over(p){ return p.c.scrollHeight > p.c.clientHeight + 1; }
+    newPage('', true);
+    blocks.forEach(function(b){
+      if(b.dataset.title){ title=b.dataset.title; if(cur.n) newPage(title); }
+      cur.c.insertBefore(b, cur.f); cur.n++;
+      if(over(cur) && cur.n>1){ cur.c.removeChild(b); cur.n--; newPage(title); cur.c.insertBefore(b, cur.f); cur.n++; }
+    });
+    flow.remove();
+    var total=pages.length, ar=function(n){ return String(n).replace(/[0-9]/g,function(d){ return '٠١٢٣٤٥٦٧٨٩'[d]; }); };
+    pages.forEach(function(p,i){
+      p.f.querySelector('.pl').innerHTML=p.f.querySelector('.pl').dataset.label+' · <span dir="rtl" style="unicode-bidi:isolate">صفحة '+ar(i+1)+' من '+ar(total)+'</span>';
+      if(i===0||i===total-1) p.f.querySelector('.nmslot').innerHTML='<span class="nm">T. Wad Refae</span>';
+    });
+    document.body.dataset.paginated='1';
+  }
+  (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(paginate);
+})();
+</script>
+</body>
+</html>

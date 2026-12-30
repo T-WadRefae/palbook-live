@@ -472,6 +472,18 @@ export const PALBOOK_META = {
         12: { page: 75, skill: 'Writing' },
       },
     },
+    8: {
+      title: 'Different people, different clothes',
+      emoji: '🧥',
+      pageStart: 69, pageEnd: 78,
+      periods: {},
+    },
+    9: {
+      title: 'The world of food',
+      emoji: '🍝',
+      pageStart: 79, pageEnd: 88,
+      periods: {},
+    },
     10: {
       title: 'Back home in Palestine',
       emoji: '🏡',
@@ -480,6 +492,12 @@ export const PALBOOK_META = {
         5: { skill: 'Reading comprehension' },
         7: { skill: 'Vocabulary — word families' },
       },
+    },
+    11: {
+      title: 'A Palestinian wedding',
+      emoji: '💍',
+      pageStart: 98, pageEnd: 106,
+      periods: {},
     },
     12: {
       title: 'Finding out about names',

@@ -80,6 +80,12 @@
 | `g8-u4-review` | Grade 8 · Unit 4 — How to get healthy |
 | `g8-u5-review` | Grade 8 · Unit 5 — People and games |
 | `g8-u6-review` | Grade 8 · Unit 6 — Friends |
+| `g8-u8-review` | Grade 8 · Unit 8 — Different people, different clothes |
+| `g8-u9-review` | Grade 8 · Unit 9 — The world of food |
+| `g8-u10-review` | Grade 8 · Unit 10 — Back home in Palestine |
+| `g8-u11-review` | Grade 8 · Unit 11 — A Palestinian wedding |
+| `g8-u12-review` | Grade 8 · Unit 12 — Finding out about names |
+| `g8-u13-review` | Grade 8 · Unit 13 — When Islam came to Spain |
 | `g9-u1-review` | Grade 9 · Unit 1 — Getting to Palestine |
 | `g9-u2-review` | Grade 9 · Unit 2 — A Guest Is Coming |
 | `g9-u3-review` | Grade 9 · Unit 3 — Something Is Not Right |
