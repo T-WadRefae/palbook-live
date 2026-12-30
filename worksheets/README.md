@@ -60,6 +60,13 @@
 | `g5-u6-review` | Grade 5 · Unit 6 — Basketball |
 | `g5-u7-review` | Grade 5 · Unit 7 — Things around us |
 | `g5-u8-review` | Grade 5 · Unit 8 — What I like doing and why |
+| `g5-u10-review` | Grade 5 · Unit 10 — Ben and Amy’s holiday |
+| `g5-u11-review` | Grade 5 · Unit 11 — The wolf’s shoes |
+| `g5-u12-review` | Grade 5 · Unit 12 — Omar and Rania’s visit to Qalqilya |
+| `g5-u13-review` | Grade 5 · Unit 13 — Ben’s blog |
+| `g5-u15-review` | Grade 5 · Unit 15 — The ‘Best of Palestine’ tour |
+| `g5-u16-review` | Grade 5 · Unit 16 — Can I use it? |
+| `g5-u17-review` | Grade 5 · Unit 17 — What will happen? |
 | `g6-u1-review` | Grade 6 · Unit 1 — My summer holiday |
 | `g6-u2-review` | Grade 6 · Unit 2 — Good friends |
 | `g6-u3-review` | Grade 6 · Unit 3 — Summer adventures |

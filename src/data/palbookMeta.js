@@ -142,6 +142,48 @@ export const PALBOOK_META = {
         4: { page: 67, skill: 'Integrated skills' },
       },
     },
+    10: {
+      title: 'Ben and Amy’s holiday',
+      emoji: '💒',
+      pageStart: 4, pageEnd: 11,
+      periods: {},
+    },
+    11: {
+      title: 'The wolf’s shoes',
+      emoji: '🐺',
+      pageStart: 12, pageEnd: 19,
+      periods: {},
+    },
+    12: {
+      title: 'Omar and Rania’s visit to Qalqilya',
+      emoji: '🦒',
+      pageStart: 20, pageEnd: 27,
+      periods: {},
+    },
+    13: {
+      title: 'Ben’s blog',
+      emoji: '📝',
+      pageStart: 28, pageEnd: 35,
+      periods: {},
+    },
+    15: {
+      title: 'The ‘Best of Palestine’ tour',
+      emoji: '🚌',
+      pageStart: 40, pageEnd: 47,
+      periods: {},
+    },
+    16: {
+      title: 'Can I use it?',
+      emoji: '💻',
+      pageStart: 48, pageEnd: 55,
+      periods: {},
+    },
+    17: {
+      title: 'What will happen?',
+      emoji: '🚀',
+      pageStart: 56, pageEnd: 63,
+      periods: {},
+    },
   },
   6: {
     1: {
