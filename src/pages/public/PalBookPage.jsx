@@ -10,7 +10,7 @@ import Loader from '../../components/common/Loader';
 import EmptyState from '../../components/common/EmptyState';
 import { getMergedLessons } from '../../data/lessonsService';
 import { getUnitMeta } from '../../data/palbookMeta';
-import { getUnitReview } from '../../data/unitReviews';
+import { getUnitReview, getReviewUnits } from '../../data/unitReviews';
 import useUrlState from '../../hooks/useUrlState';
 import { GRADES } from '../../utils/constants';
 
@@ -52,6 +52,8 @@ const PalBookPage = () => {
     const units = new Set(
       lessons.filter((l) => Number(l.grade) === Number(grade)).map((l) => Number(l.unit))
     );
+    // A unit whose review PDF is ready is listed even before its lessons are.
+    getReviewUnits(grade).forEach((u) => units.add(Number(u)));
     return Array.from(units).sort((a, b) => a - b);
   }, [lessons, grade]);
 
@@ -234,7 +236,7 @@ const PalBookPage = () => {
                         </div>
                         <div className="text-3xl font-extrabold">{u}</div>
                         <div className="text-xs mt-2 px-2 py-0.5 rounded-full bg-black/10 dark:bg-white/15 backdrop-blur inline-block">
-                          {count} lessons
+                          {count > 0 ? `${count} lessons` : `📝 ${t('palbook.unitReview')}`}
                         </div>
                       </motion.button>
                     );
@@ -269,7 +271,7 @@ const PalBookPage = () => {
                   </span>
                 </h2>
               </div>
-              {lessonsForUnit.length === 0 ? (
+              {lessonsForUnit.length === 0 && !unitReview ? (
                 <EmptyState emoji="📭" title={t('palbook.noLessons')} />
               ) : (
                 <div className="max-w-3xl mx-auto flex flex-col gap-2.5">

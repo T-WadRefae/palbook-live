@@ -7,7 +7,7 @@ const REVIEW_UNITS = {
   6: [1, 2, 3, 4, 6, 7, 8],
   7: [1, 2, 3, 4, 6, 7, 8],
   8: [1, 2, 3, 4, 5, 6],
-  9: [1, 2, 3, 4, 5, 6],
+  9: [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13],
 };
 
 export const getUnitReview = (grade, unit) => {
@@ -17,3 +17,6 @@ export const getUnitReview = (grade, unit) => {
   const base = `/worksheets/unit-reviews/g${g}-u${u}-review`;
   return { pdf: `${base}.pdf`, html: `${base}.html` };
 };
+
+// Units of a grade that have a review PDF (listed even before their lessons exist).
+export const getReviewUnits = (grade) => REVIEW_UNITS[Number(grade)] || [];

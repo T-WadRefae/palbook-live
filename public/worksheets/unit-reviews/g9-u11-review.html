@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 11 Review — A garden for all | Grade 9 | T. Wad Refae</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Patrick+Hand&family=Aref+Ruqaa:wght@400;700&family=Marhey:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#ffffff; --outer:#e8e2d2;
+    --rule:#cfe0f2; --margin:#f0a8a4;
+    --blue:#1e4e9c; --blue-d:#173e7e; --red:#c22b1c;
+    --hl-y:#fff3a1; --hl-p:#ffd9e0; --hl-g:#d8f3c9;
+    --grey:#6d6a63;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--outer)}
+  body{font-family:'Aref Ruqaa',serif;color:#222;direction:rtl}
+
+  .page{
+    position:relative;width:210mm;height:297mm;margin:12px auto;background:var(--paper);
+    background-image:repeating-linear-gradient(to bottom,transparent 0 32px,var(--rule) 32px 33px);
+    box-shadow:0 6px 22px rgba(0,0,0,.18);overflow:hidden;padding:13mm 13mm 9mm 19mm;
+  }
+  .page::before{content:"";position:absolute;top:0;bottom:0;right:13mm;width:2px;background:var(--margin)}
+  .holes{position:absolute;left:5mm;top:0;bottom:0;width:8mm;display:flex;flex-direction:column;justify-content:space-around;align-items:center;padding:22px 0}
+  .holes span{width:11px;height:11px;border-radius:50%;background:var(--outer);box-shadow:inset 0 0 0 2px #d8d1bf}
+  .washi{position:absolute;top:4mm;left:50%;transform:translateX(-50%) rotate(-2deg);width:140px;height:22px;background:repeating-linear-gradient(45deg,#bcd7c4 0 10px,#a9c9b3 10px 20px);opacity:.85;border-radius:2px;box-shadow:0 2px 4px rgba(0,0,0,.12)}
+
+  .content{position:relative;z-index:2;height:100%;display:flex;flex-direction:column}
+
+  .lesson-head{text-align:center;margin-top:4px}
+  h1{font-family:'Caveat',cursive;color:var(--blue);font-size:42px;margin:2px 0 1px;text-align:center;direction:ltr;line-height:1.05}
+  .subtitle{font-family:'Marhey',cursive;text-align:center;color:var(--red);font-size:15px;margin:0 0 2px}
+  .squiggle{display:block;margin:0 auto 5px;width:280px;height:11px}
+  .levelline{font-family:'Caveat',cursive;color:var(--red);font-weight:700;font-size:23px;direction:ltr;margin:1px 0 4px;text-align:center}
+  .namedate{display:flex;justify-content:center;gap:46px;direction:ltr;font-family:'Patrick Hand',cursive;font-size:16px;color:#333;
+    border-top:1px dashed #cbb8b5;border-bottom:1px dashed #cbb8b5;padding:5px 0;margin:0 0 3px}
+
+  .ptitle{font-family:'Caveat',cursive;color:var(--blue);font-size:30px;text-align:center;direction:ltr;margin:4px 0 1px}
+
+  .section,.q{position:relative;margin:6px 0;break-inside:avoid;page-break-inside:avoid}
+  .sec-head{display:flex;align-items:center;gap:9px;margin-bottom:4px;direction:ltr;text-align:left}
+  .badge{flex:none;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    font-family:'Caveat',cursive;font-weight:700;font-size:18px;color:#fff;box-shadow:0 2px 4px rgba(0,0,0,.2)}
+  .badge.red{background:var(--red)} .badge.blue{background:var(--blue)}
+  .sec-title{font-family:'Marhey',cursive;font-size:18px;color:var(--blue-d)}
+
+  .box{background:#fff;border:2px solid var(--blue);padding:8px 12px;margin:5px 0;break-inside:avoid;
+    border-radius:255px 15px 225px 15px/15px 225px 15px 255px}
+  .box.soft{border-color:#c9b9a0;border-style:solid}
+  .formula{font-family:'Patrick Hand',cursive;direction:ltr;text-align:center;font-size:18px;color:var(--red);
+    border:2px dashed var(--red);padding:5px 10px;border-radius:15px 225px 15px 255px/255px 15px 225px 15px;background:#fff;margin-top:5px}
+  .def{font-size:15.5px;line-height:1.54;color:#333;margin:0}
+  .def .en-fact{margin-top:2px}
+
+  .hl-y{background:var(--hl-y);padding:0 3px;border-radius:4px}
+  .hl-p{background:var(--hl-p);padding:0 3px;border-radius:4px}
+  .hl-g{background:var(--hl-g);padding:0 3px;border-radius:4px}
+  .en{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive}
+  .ing{color:var(--red);font-weight:700}
+  .en-fact{display:block;direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;color:var(--blue-d);font-size:13px;line-height:1.25}
+
+  ul.facts{list-style:none;margin:4px 0;padding:0}
+  ul.facts li{position:relative;padding:2px 20px 3px 0;font-size:14px;line-height:1.35}
+  ul.facts li::before{content:"\2605";position:absolute;right:0;color:var(--red);font-size:13px;top:4px}
+
+  table{width:100%;border-collapse:collapse;margin:6px 0;font-size:13px;background:#fff}
+  th,td{border:2px solid var(--blue);padding:3px 6px;text-align:center}
+  th{background:#eaf1fb;font-family:'Marhey',cursive;color:var(--blue-d)}
+  td .en{display:inline-block}
+
+  .examples{display:flex;flex-direction:column;gap:5px;margin-top:5px}
+  .ex{position:relative;border:2px dashed var(--blue);border-radius:14px;padding:10px 12px 6px;background:#fff;break-inside:avoid}
+  .ex .tag{position:absolute;top:-12px;right:14px;background:var(--red);color:#fff;font-family:'Marhey',cursive;
+    font-size:12px;padding:2px 10px;border-radius:10px;box-shadow:0 2px 3px rgba(0,0,0,.2)}
+  .ex .flow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;direction:ltr}
+  .ex .base{font-family:'Patrick Hand',cursive;font-size:15px;color:#555}
+  .ex .arrow{color:var(--red);font-size:19px}
+  .ex .after{font-family:'Patrick Hand',cursive;font-size:16px;color:var(--blue)}
+
+  .sticky{background:var(--hl-y);width:84%;margin:7px auto 2px;padding:9px 16px;transform:rotate(-1.5deg);
+    box-shadow:2px 4px 8px rgba(0,0,0,.18);border-radius:4px 4px 10px 4px}
+  .sticky .lbl{font-family:'Marhey',cursive;color:var(--red);font-size:15px;margin-bottom:3px}
+  .sticky .txt{font-size:15px;line-height:1.63}
+
+  .q-instr{margin-bottom:4px;direction:ltr;text-align:left}
+  .q-instr .en-line{display:block;font-family:'Patrick Hand',cursive;color:var(--blue-d);font-size:14.5px;line-height:1.3}
+  .q-instr .ar-line{display:block;direction:rtl;text-align:left;font-size:14.5px;line-height:1.35;color:#333;margin-top:1px}
+  .q-instr .en{display:inline}
+  ol.enlist{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:16px;line-height:1.83;padding-left:24px;margin:4px 0}
+  ol.enlist li{margin-bottom:1px}
+  .choices{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:15px}
+  .choices .opt{display:inline-block;margin-right:15px}
+  .blank{display:inline-block;min-width:82px;border-bottom:2px dotted var(--blue);margin:0 4px}
+  .wordbank{border:2px dashed var(--red);border-radius:12px;padding:6px 12px;margin:6px 0;background:#fff;
+    direction:ltr;text-align:center;font-family:'Patrick Hand',cursive;font-size:15px;color:var(--blue-d)}
+  .wordbank b{font-family:'Marhey',cursive;color:var(--red);font-size:12px;display:block;margin-bottom:2px;direction:rtl}
+  .match{display:flex;gap:20px;direction:ltr;font-family:'Patrick Hand',cursive;font-size:16px}
+  .match .col{flex:1}
+  .match .col .row{padding:5px 0;border-bottom:1px dotted #bbb;display:flex;justify-content:space-between}
+  .writeline{border-bottom:2px dotted var(--blue);height:21px;margin:7px 0}
+  .para{border:2px solid #c9b9a0;border-radius:12px;padding:11px 14px;background:#fff;direction:ltr;text-align:left;
+    font-family:'Patrick Hand',cursive;font-size:16px;line-height:1.88;color:#333}
+
+  .answerkey{border:3px double var(--red);border-radius:14px;padding:14px 18px;margin-top:8px;background:#fffdf5;break-inside:avoid}
+  .answerkey .ak-title{font-family:'Marhey',cursive;color:var(--red);font-size:19px;margin-bottom:10px;text-align:center}
+  .ak-row{direction:ltr;text-align:left;margin-bottom:9px;font-size:15px;line-height:1.77;color:#333}
+  .ak-row .n{font-family:'Marhey',cursive;color:var(--blue);font-size:14px;direction:rtl;display:inline-block;margin-left:6px}
+  .ak-row .v{font-family:'Patrick Hand',cursive}
+
+  .foot{margin-top:auto;border-top:2px dashed #cbb8b5;padding-top:5px;display:flex;justify-content:space-between;align-items:center;
+    direction:ltr;font-family:'Marhey',cursive;font-size:12px;color:var(--grey)}
+  .foot .nm{font-family:'Caveat',cursive;color:var(--grey);font-size:18px}
+  .foot .lic{flex:1;text-align:center;font-size:10px;padding:0 8px;white-space:nowrap;color:var(--grey)}
+  .foot .lic a{color:inherit;text-decoration:none}
+
+  @media print{
+    html,body{background:#fff}
+    .page{margin:0;box-shadow:none;page-break-after:always}
+    .page:last-child{page-break-after:auto}
+  }
+  @page{size:A4;margin:0}
+
+  /* ---- unit-review additions (same tokens) ---- */
+  table{direction:ltr}
+  table.vocab{font-size:13.5px;margin:4px 0}
+  table.vocab th{font-size:13px;padding:3px 5px}
+  table.vocab td{padding:2px 6px;line-height:1.3}
+  table.vocab td.n{width:22px;color:var(--red);font-family:'Caveat',cursive;font-weight:700;font-size:16px}
+  table.vocab td.w{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:15.5px;color:var(--blue);white-space:nowrap}
+  table.vocab td.m{direction:rtl;text-align:right;font-size:14px}
+  table.vocab td.sa{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:14px;color:#333}
+  table.vocab tr:nth-child(even) td{background:#f7faff}
+  .sy{color:#1b7a3a;font-weight:700} .an{color:var(--red);font-weight:700}
+  .legend{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:13.5px;color:var(--grey);margin:2px 0 0}
+  .passage{border:2px solid #c9b9a0;border-radius:14px 225px 14px 255px/255px 14px 225px 14px;padding:10px 16px;background:#fff;direction:ltr;text-align:left;
+    font-family:'Patrick Hand',cursive;font-size:15.5px;line-height:1.62;color:#222}
+  .passage .pt{font-family:'Caveat',cursive;font-weight:700;color:var(--blue);font-size:25px;text-align:center;margin:0 0 2px}
+  .passage p{margin:0 0 5px;text-indent:18px} .passage p:last-child{margin-bottom:0}
+  .passage .pn{font-family:'Caveat',cursive;color:var(--red);font-weight:700;margin-right:4px}
+  ol.enlist.tight{line-height:1.6}
+  .tf{display:inline-block;margin-left:8px;font-family:'Patrick Hand',cursive;color:var(--blue-d);white-space:nowrap}
+  .ans{display:block;border-bottom:2px dotted var(--blue);height:24px;margin:0 0 3px}
+  .rule-ex{direction:ltr;text-align:left;font-family:'Patrick Hand',cursive;font-size:15px;line-height:1.5;color:var(--blue);margin:3px 0 0;padding-left:4px}
+  .rule-ex b{color:var(--red)}
+  .box .def + .formula{margin-top:6px}
+  .gtitle{font-family:'Caveat',cursive;font-weight:700;color:var(--red);font-size:24px;direction:ltr;text-align:left;margin:2px 0 0}
+  .ak-row .v b{color:var(--red)}
+  #flow{position:absolute;left:-9999px;top:0;width:210mm}
+  .wtask{border:2px dashed var(--blue);border-radius:15px 225px 15px 255px/255px 15px 225px 15px;padding:6px 12px;margin:6px 0;background:#fff}
+  .wtask .wt-h{font-family:'Marhey',cursive;color:var(--red);font-size:15px;direction:ltr;text-align:left}
+  ol.steps{direction:ltr;text-align:left;margin:3px 0;padding-left:22px}
+  ol.steps li{margin:2px 0;line-height:1.3}
+  .en-step{display:block;font-family:'Patrick Hand',cursive;font-size:15px;color:var(--blue-d)}
+  .ar-step{display:block;direction:rtl;text-align:left;font-size:13.5px;color:#444}
+  .para.frame{font-size:15px;line-height:1.7;padding:7px 12px}
+  .wlines .writeline{height:26px;margin:4px 0}
+  table.mini{width:auto;margin:2px auto;font-size:14px} table.mini td,table.mini th{padding:2px 10px}
+  .ak-row .n{unicode-bidi:isolate}
+</style>
+</head>
+<body>
+<template id="page-tpl"><div class="page">
+<div class="washi"></div>
+<div class="holes"><span></span><span></span><span></span><span></span><span></span></div>
+<div class="content">
+<div class="foot"><span class="nmslot"></span><span class="lic">© 2026 T. Wad Refae · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></span><span class="pl" data-label="Unit 11 Review"></span></div>
+</div>
+</div>
+</template>
+<template id="first-head"><div class="lesson-head">
+<h1>Unit 11 Review</h1>
+<p class="subtitle">مراجعة الوحدة الحادية عشرة — حديقةٌ للجميع</p>
+<svg class="squiggle" viewBox="0 0 280 11"><path d="M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6" fill="none" stroke="#c22b1c" stroke-width="2.5" stroke-linecap="round"/></svg>
+<p class="levelline">English for Palestine 9 · A garden for all</p>
+<div class="namedate"><span>Name: ______________</span><span>Date: ______________</span></div>
+</div>
+</template>
+<div id="flow">
+<div class="section">
+<div class="sec-head"><div class="badge red">1</div><div class="sec-title">Vocabulary · مفردات الوحدة</div></div>
+<table class="vocab"><tr><th>#</th><th>Word</th><th>المعنى</th><th>Synonym <span class="sy">=</span> / Antonym <span class="an">≠</span></th></tr><tr><td class="n">1</td><td class="w">aim</td><td class="m">هدف</td><td class="sa"><span class="sy">=</span> goal</td></tr><tr><td class="n">2</td><td class="w">comment</td><td class="m">تعليق · يعلّق</td><td class="sa">—</td></tr><tr><td class="n">3</td><td class="w">create</td><td class="m">يُنشئ</td><td class="sa"><span class="sy">=</span> make</td></tr><tr><td class="n">4</td><td class="w">fence</td><td class="m">سياج</td><td class="sa">—</td></tr><tr><td class="n">5</td><td class="w">lovely</td><td class="m">جميلٌ جدًّا</td><td class="sa"><span class="sy">=</span> beautiful</td></tr><tr><td class="n">6</td><td class="w">middle</td><td class="m">وسط</td><td class="sa"><span class="sy">=</span> centre</td></tr><tr><td class="n">7</td><td class="w">notice</td><td class="m">يلاحظ</td><td class="sa">—</td></tr><tr><td class="n">8</td><td class="w">rubbish</td><td class="m">قمامة</td><td class="sa"><span class="sy">=</span> litter</td></tr><tr><td class="n">9</td><td class="w">waste</td><td class="m">يهدرُ · نفايات</td><td class="sa">—</td></tr><tr><td class="n">10</td><td class="w">broken</td><td class="m">مكسور</td><td class="sa"><span class="an">≠</span> fixed</td></tr><tr><td class="n">11</td><td class="w">meeting</td><td class="m">اجتماع</td><td class="sa">—</td></tr><tr><td class="n">12</td><td class="w">ashamed</td><td class="m">خجلان (من فعلٍ خاطئ)</td><td class="sa"><span class="an">≠</span> proud</td></tr><tr><td class="n">13</td><td class="w">carpenter</td><td class="m">نجّار</td><td class="sa">—</td></tr><tr><td class="n">14</td><td class="w">clean up</td><td class="m">ينظِّف</td><td class="sa">—</td></tr><tr><td class="n">15</td><td class="w">committee</td><td class="m">لجنة</td><td class="sa">—</td></tr><tr><td class="n">16</td><td class="w">energy</td><td class="m">طاقة</td><td class="sa">—</td></tr><tr><td class="n">17</td><td class="w">gardener</td><td class="m">بستانيّ</td><td class="sa">—</td></tr><tr><td class="n">18</td><td class="w">look forward to</td><td class="m">يتطلّعُ إلى</td><td class="sa">—</td></tr><tr><td class="n">19</td><td class="w">repair</td><td class="m">يُصلح</td><td class="sa"><span class="sy">=</span> fix · <span class="an">≠</span> break</td></tr><tr><td class="n">20</td><td class="w">request</td><td class="m">طلب · يطلب</td><td class="sa">—</td></tr><tr><td class="n">21</td><td class="w">secretary</td><td class="m">أمينُ سرّ</td><td class="sa">—</td></tr><tr><td class="n">22</td><td class="w">discussion</td><td class="m">نقاش</td><td class="sa">—</td></tr><tr><td class="n">23</td><td class="w">lead</td><td class="m">يقود</td><td class="sa">—</td></tr></table><p class="legend"><span class="sy">=</span> synonym (مرادف) &nbsp; · &nbsp; <span class="an">≠</span> antonym (ضدّ)</p></div>
+<div data-title="<div class=&quot;ptitle&quot;>Let's Practise!</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
+<div class="sec-head"><div class="badge blue">2</div><div class="sec-title">Fill in the blanks · املأ الفراغ</div></div>
+<p class="q-instr"><span class="en-line">Fill in the blanks with words from the word bank.</span><span class="ar-line">املأ/ي الفراغاتِ بكلماتٍ مناسبةٍ من بنكِ الكلمات.</span></p>
+<div class="wordbank"><b>بنك الكلمات · Word bank</b>committee &nbsp;·&nbsp; fence &nbsp;·&nbsp; rubbish &nbsp;·&nbsp; carpenter &nbsp;·&nbsp; repair &nbsp;·&nbsp; aim &nbsp;·&nbsp; look forward to &nbsp;·&nbsp; meeting</div><ol class="enlist"><li>The garden <span class="blank"></span> meets every Monday to plan the work.</li><li>We need a <span class="blank"></span> around the garden to keep the goats out.</li><li>Please don’t leave <span class="blank"></span> in the park. Use the bins.</li><li>The <span class="blank"></span> made two wooden benches for the garden.</li><li>Can you <span class="blank"></span> the broken gate before Friday?</li><li>Our <span class="blank"></span> is to create a green place for everyone.</li><li>I <span class="blank"></span> seeing the garden full of flowers in spring.</li><li>The <span class="blank"></span> starts at six o’clock in the school hall.</li></ol></div>
+<div class="section">
+<div class="sec-head"><div class="badge red">3</div><div class="sec-title">Reading · القطعة</div></div>
+<p class="q-instr"><span class="en-line">Read the passage carefully, then answer the questions.</span><span class="ar-line">اقرأ/ي القطعةَ بعناية، ثمَّ أجب/أجيبي عن الأسئلةِ التي تليها.</span></p><div class="passage"><div class="pt">From Rubbish to Roses</div><p><span class="pn">1</span>In the middle of our village, there was an empty piece of land. For years, people used it to throw away their rubbish. It was ugly, wasn’t it? Everyone noticed it, but nobody did anything about it.</p><p><span class="pn">2</span>Then, last spring, a group of neighbours called a meeting. They created a committee, and Mr Saleh, who is a retired teacher, became the secretary. “Our aim is simple,” he said. “We want a lovely garden for everyone. We can do it, can’t we?”</p><p><span class="pn">3</span>Everyone had a job. The young people cleaned up the land and took away the waste. A carpenter repaired the broken fence and made benches, and a gardener showed the children how to plant roses and vegetables. There were many discussions, but the committee always listened to people’s comments and requests.</p><p><span class="pn">4</span>Today, the garden is full of colour and energy. Old people sit on the benches, and children play safely. “I used to feel ashamed of this place,” says one neighbour. “Now I’m proud of it. We’re all looking forward to the summer, aren’t we?”</p></div></div>
+<div data-title="<div class=&quot;ptitle&quot;>Reading Check</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
+<div class="sec-head"><div class="badge blue">4</div><div class="sec-title">True or False · صح أم خطأ</div></div>
+<p class="q-instr"><span class="en-line">Write ✔ for true or ✘ for false. Correct the false sentences.</span><span class="ar-line">ضع/ي ✔ للعبارةِ الصحيحة و✘ للخاطئة، ثمَّ صحّح/ي الخاطئة.</span></p>
+<ol class="enlist tight"><li>The empty land was in the middle of the village. <span class="tf">( ✔ / ✘ )</span></li><li>People used the land as a playground. <span class="tf">( ✔ / ✘ )</span></li><li>Mr Saleh became the secretary of the committee. <span class="tf">( ✔ / ✘ )</span></li><li>A gardener repaired the fence. <span class="tf">( ✔ / ✘ )</span></li><li>The committee listened to people’s comments and requests. <span class="tf">( ✔ / ✘ )</span></li><li>The neighbour is still ashamed of the place. <span class="tf">( ✔ / ✘ )</span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">5</div><div class="sec-title">Choose · اختر</div></div>
+<p class="q-instr"><span class="en-line">Choose the correct answer according to the passage.</span><span class="ar-line">اختر/ي الإجابةَ الصحيحةَ حسبَ القطعة.</span></p>
+<ol class="enlist tight"><li>When did the neighbours call a meeting?<br><span class="choices"><span class="opt">a) last spring</span><span class="opt">b) last winter</span><span class="opt">c) last summer</span></span></li><li>Who is Mr Saleh?<br><span class="choices"><span class="opt">a) a carpenter</span><span class="opt">b) a retired teacher</span><span class="opt">c) a gardener</span></span></li><li>Who sits on the benches today?<br><span class="choices"><span class="opt">a) old people</span><span class="opt">b) teachers</span><span class="opt">c) the carpenter</span></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">6</div><div class="sec-title">Comprehension · أسئلة الفهم</div></div>
+<p class="q-instr"><span class="en-line">Answer the questions from the passage.</span><span class="ar-line">أجب/أجيبي عن الأسئلةِ من القطعة.</span></p>
+<ol class="enlist tight"><li>What did people use the land for?<span class="ans"></span></li><li>What did the neighbours create?<span class="ans"></span></li><li>What was the committee’s aim?<span class="ans"></span></li><li>What did the young people do?<span class="ans"></span></li><li>What did the gardener show the children?<span class="ans"></span></li><li>How does the neighbour feel now?<span class="ans"></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">7</div><div class="sec-title">What does it refer to? · على مَن/ماذا يعود؟</div></div>
+<p class="q-instr"><span class="en-line">What do the words in “ ” refer to?</span><span class="ar-line">على مَن أو على ماذا تعودُ الكلماتُ بين علامتَي التنصيص؟</span></p>
+<ol class="enlist tight"><li>“it” in “people used it” (paragraph 1): ____________</li><li>“who” in “who is a retired teacher” (paragraph 2): ____________</li><li>“it” in “Now I’m proud of it” (paragraph 4): ____________</li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">8</div><div class="sec-title">Synonyms & Antonyms · المرادف والضدّ</div></div>
+<p class="q-instr"><span class="en-line">Find words in the passage that mean the same or the opposite.</span><span class="ar-line">استخرج/ي من القطعةِ كلماتٍ بمعنى الكلماتِ التالية أو بعكسِها.</span></p>
+<ol class="enlist tight"><li>The opposite of “beautiful” (paragraph 1): ____________</li><li>A word that means “goal” (paragraph 2): ____________</li><li>A word that means “beautiful” (paragraph 2): ____________</li><li>A word that means “fixed” (paragraph 3): ____________</li><li>The opposite of “dangerously” (paragraph 4): ____________</li><li>The opposite of “proud” (paragraph 4): ____________</li></ol></div>
+<div data-title="<div class=&quot;ptitle&quot;>Grammar · القواعد</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="section">
+<div class="sec-head"><div class="badge red">9</div><div class="sec-title">Tag questions (1) · be / will / can</div></div>
+<div class="box"><p class="def">أسئلةُ التذييلِ قصيرةٌ في آخرِ الجملة، نطلبُ بها <span class="hl-y">التأكيدَ أو الموافقة</span>. الجملةُ المثبتةُ يتبعُها تذييلٌ منفيّ، والمنفيّةُ يتبعُها تذييلٌ مثبت، ونكرّرُ الفعلَ المساعدَ نفسَه مع ضمير.<span class="en-fact">Positive sentence → negative tag; negative sentence → positive tag. Repeat the same auxiliary + pronoun.</span></p></div><table><tr><th>Sentence</th><th>Tag</th></tr><tr><td class="en">It was ugly,</td><td class="en">wasn’t it?</td></tr><tr><td class="en">We can do it,</td><td class="en">can’t we?</td></tr><tr><td class="en">You aren’t busy,</td><td class="en">are you?</td></tr><tr><td class="en">They will help,</td><td class="en">won’t they?</td></tr></table></div>
+<div class="section">
+<div class="sec-head"><div class="badge red">10</div><div class="sec-title">Tag questions (2) · do / did / would / should</div></div>
+<div class="box"><p class="def">إذا لم يكنْ في الجملةِ فعلٌ مساعد نستعملُ <span class="en">do / does / did</span> في التذييل. ومع <span class="en">would / should</span> نكرّرُهما.<span class="en-fact">Present / past simple → do / does / did in the tag. would / should → repeat them.</span></p></div><table><tr><th>Sentence</th><th>Tag</th></tr><tr><td class="en">You live here,</td><td class="en">don’t you?</td></tr><tr><td class="en">She planted roses,</td><td class="en">didn’t she?</td></tr><tr><td class="en">He wouldn’t mind,</td><td class="en">would he?</td></tr><tr><td class="en">We should start now,</td><td class="en">shouldn’t we?</td></tr></table></div>
+<div class="sticky"><div class="lbl">&#10022; تذكّر/ي دائمًا · Remember</div><div class="txt">مثبت ← تذييلٌ منفيّ · منفيّ ← تذييلٌ مثبت · لا فعلَ مساعد ← <span class="en">do / does / did</span><span class="en-fact">Positive → negative tag · negative → positive tag · no auxiliary → do / does / did.</span></div></div><div data-title="<div class=&quot;ptitle&quot;>Grammar Practice</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#1e4e9c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="q">
+<div class="sec-head"><div class="badge blue">11</div><div class="sec-title">Choose the tag · اختر التذييل</div></div>
+<p class="q-instr"><span class="en-line">Choose the correct tag.</span><span class="ar-line">اختر/ي التذييلَ الصحيح.</span></p>
+<ol class="enlist tight"><li>The garden is lovely, (isn’t it / is it)?</li><li>You can’t come tomorrow, (can you / can’t you)?</li><li>They will finish soon, (won’t they / will they)?</li><li>He wasn’t at the meeting, (was he / wasn’t he)?</li><li>We are late, (aren’t we / are we)?</li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">12</div><div class="sec-title">Complete · أكمل</div></div>
+<p class="q-instr"><span class="en-line">Add the tags.</span><span class="ar-line">أضف/أضيفي التذييل.</span></p>
+<ol class="enlist"><li>You live near the garden, <span class="blank"></span>?</li><li>She planted the roses, <span class="blank"></span>?</li><li>They didn’t repair the fence, <span class="blank"></span>?</li><li>We should clean up the park, <span class="blank"></span>?</li><li>He would help us, <span class="blank"></span>?</li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">13</div><div class="sec-title">Make it a question · حوّلها إلى سؤال</div></div>
+<p class="q-instr"><span class="en-line">Add a tag to each sentence.</span><span class="ar-line">أضف/أضيفي تذييلًا إلى كلِّ جملة.</span></p>
+<ol class="enlist"><li>Mr Saleh is the secretary.<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>The children don’t like rubbish.<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li><li>The carpenter made the benches.<br><span class="writeline" style="display:block;margin:2px 0 0"></span></li></ol></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">14</div><div class="sec-title">Correct the verbs · صحّح الأفعال</div></div>
+<p class="q-instr"><span class="en-line">Correct the verbs between brackets.</span><span class="ar-line">صحّح/ي الأفعالَ بين القوسين حسبَ القاعدة.</span></p>
+<ol class="enlist"><li>The committee (meet) <span class="blank"></span> every Monday, doesn’t it?</li><li>You (not / be) <span class="blank"></span> tired, are you?</li><li>She (repair) <span class="blank"></span> the fence last week, didn’t she?</li><li>They (create) <span class="blank"></span> a garden last spring.</li><li>We should (clean) <span class="blank"></span> up the park, shouldn’t we?</li><li>He (not / come) <span class="blank"></span> to the meeting yesterday, did he?</li><li>The gardener (show) <span class="blank"></span> the children how to plant roses.</li><li>The garden (be) <span class="blank"></span> lovely now, isn’t it?</li></ol></div>
+<div data-title="<div class=&quot;ptitle&quot; style=&quot;color:var(--red)&quot;>Writing · الكتابة</div>
+<svg class=&quot;squiggle&quot; viewBox=&quot;0 0 280 11&quot;><path d=&quot;M2 6 Q 16 0 30 6 T 58 6 T 86 6 T 114 6 T 142 6 T 170 6 T 198 6 T 226 6 T 254 6 T 278 6&quot; fill=&quot;none&quot; stroke=&quot;#c22b1c&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot;/></svg>
+" class="section">
+<div class="sec-head"><div class="badge red">15</div><div class="sec-title">Writing · الكتابة — A letter to my cousin</div></div>
+<div class="box"><p class="def">اكتبْ رسالةً شخصيّةً إلى ابنِ عمِّك في أستراليا عن مشروعِ حديقةٍ في بلدتِك، واذكرْ جدولَ الأعمالِ بعباراتِ الزمن.<span class="en-fact">Write a personal letter to your cousin in Australia about a garden project in your town. Report the schedule of tasks with time phrases.</span></p></div><div class="wtask"><div class="wt-h">What do I need to do? · ماذا أكتب؟</div><ol class="steps"><li><span class="en-step">Start with your address, the date and Dear …,</span><span class="ar-step">ابدأْ بعنوانِك والتاريخ ثمَّ التحيّة.</span></li><li><span class="en-step">Paragraph 1: What is the project? What is its aim?</span><span class="ar-step">الفقرةُ الأولى: ما المشروع؟ وما هدفُه؟</span></li><li><span class="en-step">Paragraph 2: The schedule: On Monday, … · Next week, … · By the end of the month, …</span><span class="ar-step">الفقرةُ الثانية: جدولُ الأعمالِ بعباراتِ الزمن.</span></li><li><span class="en-step">Finish: Best wishes, + your name.</span><span class="ar-step">الخاتمة.</span></li></ol></div><div class="wordbank"><b>عباراتٌ تساعدُك · Useful language</b>I’m writing to tell you about … &nbsp;·&nbsp; Our aim is to … &nbsp;·&nbsp; On Monday, … &nbsp;·&nbsp; Next week, … &nbsp;·&nbsp; By the end of the month, … &nbsp;·&nbsp; I’m looking forward to …</div></div>
+<div class="q">
+<div class="sec-head"><div class="badge blue">16</div><div class="sec-title">Write · اكتب</div></div>
+<p class="q-instr"><span class="en-line">Write your letter (two paragraphs).</span><span class="ar-line">اكتبْ رسالتَك (فقرتان).</span></p>
+<div class="para frame"><div style="text-align:right">______________ (your address)<br>______________ (date)</div>Dear ______________,</div><div class="wlines"><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div><div class="writeline"></div></div></div>
+</div>
+<script>
+(function(){
+  function paginate(){
+    var flow=document.getElementById('flow'); if(!flow) return;
+    var tpl=document.getElementById('page-tpl').innerHTML, blocks=[].slice.call(flow.children), pages=[], cur=null, title='';
+    function newPage(t, first){
+      var w=document.createElement('div'); w.innerHTML=tpl; var pg=w.firstElementChild; document.body.insertBefore(pg, flow);
+      var c=pg.querySelector('.content'), f=c.querySelector('.foot');
+      if(first){ var h=document.getElementById('first-head'); c.insertBefore(h.content.cloneNode(true), f); }
+      else { var d=document.createElement('div'); d.innerHTML=t; while(d.firstChild) c.insertBefore(d.firstChild, f); }
+      cur={pg:pg,c:c,f:f,n:0}; pages.push(cur); return cur;
+    }
+    function over(p){ return p.c.scrollHeight > p.c.clientHeight + 1; }
+    newPage('', true);
+    blocks.forEach(function(b){
+      if(b.dataset.title){ title=b.dataset.title; if(cur.n) newPage(title); }
+      cur.c.insertBefore(b, cur.f); cur.n++;
+      if(over(cur) && cur.n>1){ cur.c.removeChild(b); cur.n--; newPage(title); cur.c.insertBefore(b, cur.f); cur.n++; }
+    });
+    flow.remove();
+    var total=pages.length, ar=function(n){ return String(n).replace(/[0-9]/g,function(d){ return '٠١٢٣٤٥٦٧٨٩'[d]; }); };
+    pages.forEach(function(p,i){
+      p.f.querySelector('.pl').innerHTML=p.f.querySelector('.pl').dataset.label+' · <span dir="rtl" style="unicode-bidi:isolate">صفحة '+ar(i+1)+' من '+ar(total)+'</span>';
+      if(i===0||i===total-1) p.f.querySelector('.nmslot').innerHTML='<span class="nm">T. Wad Refae</span>';
+    });
+    document.body.dataset.paginated='1';
+  }
+  (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(paginate);
+})();
+</script>
+</body>
+</html>

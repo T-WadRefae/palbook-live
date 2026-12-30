@@ -86,3 +86,11 @@
 | `g9-u4-review` | Grade 9 · Unit 4 — A Great Leader |
 | `g9-u5-review` | Grade 9 · Unit 5 — A Day in Istanbul |
 | `g9-u6-review` | Grade 9 · Unit 6 — Palestinian Success Stories |
+| `g9-u8-review` | Grade 9 · Unit 8 — What if? |
+| `g9-u9-review` | Grade 9 · Unit 9 — Helping hands: making friends |
+| `g9-u10-review` | Grade 9 · Unit 10 — Wildlife in danger |
+| `g9-u11-review` | Grade 9 · Unit 11 — A garden for all |
+| `g9-u12-review` | Grade 9 · Unit 12 — Be happy! |
+| `g9-u13-review` | Grade 9 · Unit 13 — Good news from the hospital |
+
+- الفصل الثاني: مصدرُ المفرداتِ والقواعدِ ومهمّةِ الكتابة هو جدولُ «Language overview» في دليلِ المعلّمِ لكلِّ صفّ، لأنّ أغلبَ دروسِه لم تُبنَ بعد. الوحدةُ التي لها مراجعةٌ تظهرُ في التطبيقِ حتّى قبلَ نشرِ دروسِها، ولها مدخلٌ (العنوانُ والصفحات) في `palbookMeta.js`.

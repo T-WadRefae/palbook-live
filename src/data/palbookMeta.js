@@ -616,6 +616,18 @@ export const PALBOOK_META = {
         12: { page: 75, skill: 'Unit task: Speaking & Writing' },
       },
     },
+    8: {
+      title: 'What if?',
+      emoji: '🤔',
+      pageStart: 4, pageEnd: 15,
+      periods: {},
+    },
+    9: {
+      title: 'Helping hands: making friends',
+      emoji: '🤝',
+      pageStart: 16, pageEnd: 27,
+      periods: {},
+    },
     10: {
       title: 'Wildlife in danger',
       emoji: '🐋',
@@ -623,6 +635,12 @@ export const PALBOOK_META = {
       periods: {
         5: { page: 32, skill: 'Reading comprehension' },
       },
+    },
+    11: {
+      title: 'A garden for all',
+      emoji: '🌻',
+      pageStart: 40, pageEnd: 51,
+      periods: {},
     },
     12: {
       title: 'Be happy!',
@@ -633,6 +651,12 @@ export const PALBOOK_META = {
         7: { page: 58, skill: 'Grammar — prepositions' },
         8: { page: 59, skill: 'Grammar — connectors of cause & result' },
       },
+    },
+    13: {
+      title: 'Good news from the hospital',
+      emoji: '🏥',
+      pageStart: 64, pageEnd: 75,
+      periods: {},
     },
   },
 };
