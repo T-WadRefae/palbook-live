@@ -67,6 +67,13 @@
 | `g6-u6-review` | Grade 6 · Unit 6 — Healthy food |
 | `g6-u7-review` | Grade 6 · Unit 7 — The olive trees of Palestine |
 | `g6-u8-review` | Grade 6 · Unit 8 — Signs around us |
+| `g6-u10-review` | Grade 6 · Unit 10 — A visit to the Dead Sea |
+| `g6-u11-review` | Grade 6 · Unit 11 — Exciting things to do |
+| `g6-u12-review` | Grade 6 · Unit 12 — At the clinic |
+| `g6-u13-review` | Grade 6 · Unit 13 — Where does rain come from? |
+| `g6-u15-review` | Grade 6 · Unit 15 — Great explorers |
+| `g6-u16-review` | Grade 6 · Unit 16 — My friends and why I love them |
+| `g6-u17-review` | Grade 6 · Unit 17 — Good manners |
 | `g7-u1-review` | Grade 7 · Unit 1 — Oh, hello! |
 | `g7-u2-review` | Grade 7 · Unit 2 — World languages |
 | `g7-u3-review` | Grade 7 · Unit 3 — Animal magic |

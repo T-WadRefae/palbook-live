@@ -249,6 +249,48 @@ export const PALBOOK_META = {
         8: { page: 63, skill: 'Spelling & Project' },
       },
     },
+    10: {
+      title: 'A visit to the Dead Sea',
+      emoji: '🏜️',
+      pageStart: 4, pageEnd: 11,
+      periods: {},
+    },
+    11: {
+      title: 'Exciting things to do',
+      emoji: '🤿',
+      pageStart: 12, pageEnd: 19,
+      periods: {},
+    },
+    12: {
+      title: 'At the clinic',
+      emoji: '🩺',
+      pageStart: 20, pageEnd: 27,
+      periods: {},
+    },
+    13: {
+      title: 'Where does rain come from?',
+      emoji: '🌧️',
+      pageStart: 28, pageEnd: 35,
+      periods: {},
+    },
+    15: {
+      title: 'Great explorers',
+      emoji: '🧭',
+      pageStart: 40, pageEnd: 47,
+      periods: {},
+    },
+    16: {
+      title: 'My friends and why I love them',
+      emoji: '💛',
+      pageStart: 48, pageEnd: 55,
+      periods: {},
+    },
+    17: {
+      title: 'Good manners',
+      emoji: '🙏',
+      pageStart: 56, pageEnd: 63,
+      periods: {},
+    },
   },
   7: {
     1: {
