@@ -195,9 +195,18 @@ export const PALBOOK_META = {
     },
     15: {
       title: 'The ‘Best of Palestine’ tour',
-      emoji: '🚌',
+      emoji: '🗺️',
       pageStart: 40, pageEnd: 47,
-      periods: {},
+      periods: {
+        1: { page: 40, skill: 'Vocabulary & Listening' },
+        2: { page: 41, skill: 'Reading' },
+        3: { page: 42, skill: 'Reading comprehension' },
+        4: { page: 43, skill: 'Speaking' },
+        5: { page: 44, skill: 'Grammar & Writing' },
+        6: { page: 45, skill: 'Listening & Chant' },
+        7: { page: 46, skill: 'Writing' },
+        8: { page: 47, skill: 'Spelling & Project' },
+      },
     },
     16: {
       title: 'Can I use it?',
