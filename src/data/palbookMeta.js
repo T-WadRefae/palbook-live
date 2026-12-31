@@ -425,7 +425,16 @@ export const PALBOOK_META = {
       title: 'Where does rain come from?',
       emoji: '🌧️',
       pageStart: 28, pageEnd: 35,
-      periods: {},
+      periods: {
+        1: { page: 28, skill: 'Vocabulary & Listening' },
+        2: { page: 29, skill: 'Reading' },
+        3: { page: 30, skill: 'Reading comprehension' },
+        4: { page: 31, skill: 'Speaking' },
+        5: { page: 32, skill: 'Writing' },
+        6: { page: 33, skill: 'Listening & Poem' },
+        7: { page: 34, skill: 'Writing' },
+        8: { page: 35, skill: 'Spelling & Project' },
+      },
     },
     15: {
       title: 'Great explorers',
