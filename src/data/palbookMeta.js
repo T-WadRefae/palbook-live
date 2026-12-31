@@ -436,6 +436,17 @@ export const PALBOOK_META = {
         8: { page: 35, skill: 'Spelling & Project' },
       },
     },
+    14: {
+      title: 'Revision: Snow and the water cycle',
+      emoji: '⛄',
+      pageStart: 36, pageEnd: 39,
+      periods: {
+        1: { page: 36, skill: 'Listening & Reading' },
+        2: { page: 37, skill: 'Comprehension & Writing' },
+        3: { page: 38, skill: 'Vocabulary & Grammar' },
+        4: { page: 39, skill: 'Integrated skills' },
+      },
+    },
     15: {
       title: 'Great explorers',
       emoji: '🧭',
