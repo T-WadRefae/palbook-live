@@ -644,7 +644,16 @@ export const PALBOOK_META = {
       title: 'The arts and crafts of Palestine',
       emoji: '🏺',
       pageStart: 20, pageEnd: 27,
-      periods: {},
+      periods: {
+        1: { page: 20, skill: 'Vocabulary & Listening' },
+        2: { page: 21, skill: 'Vocabulary & Reading' },
+        3: { page: 22, skill: 'Vocabulary & Reading' },
+        4: { page: 23, skill: 'Vocabulary & Poem' },
+        5: { page: 24, skill: 'Functions: Asking for directions' },
+        6: { page: 25, skill: 'Listening & Speaking: Directions' },
+        7: { page: 26, skill: 'Dictionary & Writing directions' },
+        8: { page: 27, skill: 'Spelling & Unit task' },
+      },
     },
     13: {
       title: 'Table manners',
