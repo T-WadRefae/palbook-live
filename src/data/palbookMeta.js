@@ -967,6 +967,19 @@ export const PALBOOK_META = {
         12: { page: 75, skill: 'Unit task: a paragraph about Al-Aqsa Mosque' },
       },
     },
+    14: {
+      title: 'Revision 2: Omar’s last day',
+      emoji: '🫙',
+      pageStart: 76, pageEnd: 81,
+      periods: {
+        1: { page: 76, skill: 'Revision: Listening & Reading' },
+        2: { page: 77, skill: 'Revision: Reading comprehension' },
+        3: { page: 78, skill: 'Revision: Comparisons & food' },
+        4: { page: 79, skill: 'Revision: Describing people, You’d better & in order to' },
+        5: { page: 80, skill: 'Revision: Reported questions, expressions & dictation' },
+        6: { page: 81, skill: 'Revision: Listening & the revision task' },
+      },
+    },
   },
   9: {
     1: {
