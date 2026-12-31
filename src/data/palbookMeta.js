@@ -410,7 +410,16 @@ export const PALBOOK_META = {
       title: 'At the clinic',
       emoji: '🩺',
       pageStart: 20, pageEnd: 27,
-      periods: {},
+      periods: {
+        1: { page: 20, skill: 'Vocabulary & Listening' },
+        2: { page: 21, skill: 'Reading' },
+        3: { page: 22, skill: 'Reading comprehension' },
+        4: { page: 23, skill: 'Speaking' },
+        5: { page: 24, skill: 'Writing' },
+        6: { page: 25, skill: 'Listening & Song' },
+        7: { page: 26, skill: 'Writing' },
+        8: { page: 27, skill: 'Spelling & Project' },
+      },
     },
     13: {
       title: 'Where does rain come from?',
