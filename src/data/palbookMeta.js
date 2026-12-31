@@ -481,7 +481,16 @@ export const PALBOOK_META = {
       title: 'Good manners',
       emoji: '🙏',
       pageStart: 56, pageEnd: 63,
-      periods: {},
+      periods: {
+        1: { page: 56, skill: 'Vocabulary & Listening' },
+        2: { page: 57, skill: 'Reading' },
+        3: { page: 58, skill: 'Reading comprehension' },
+        4: { page: 59, skill: 'Vocabulary & Grammar' },
+        5: { page: 60, skill: 'Grammar & Speaking' },
+        6: { page: 61, skill: 'Listening & Chant' },
+        7: { page: 62, skill: 'Writing' },
+        8: { page: 63, skill: 'Spelling & Project' },
+      },
     },
   },
   7: {
