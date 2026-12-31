@@ -614,7 +614,16 @@ export const PALBOOK_META = {
       title: 'Technology',
       emoji: '💻',
       pageStart: 4, pageEnd: 11,
-      periods: {},
+      periods: {
+        1: { page: 4, skill: 'Vocabulary & Listening' },
+        2: { page: 5, skill: 'Vocabulary & Reading' },
+        3: { page: 6, skill: 'Reading' },
+        4: { page: 7, skill: 'Vocabulary & Poem' },
+        5: { page: 8, skill: 'Grammar: Reported speech' },
+        6: { page: 9, skill: 'Listening & Speaking' },
+        7: { page: 10, skill: 'Dictionary & Writing' },
+        8: { page: 11, skill: 'Spelling & Unit task' },
+      },
     },
     11: {
       title: 'Visiting a city',
