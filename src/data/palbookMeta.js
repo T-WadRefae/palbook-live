@@ -726,6 +726,17 @@ export const PALBOOK_META = {
         8: { page: 63, skill: 'Spelling & Unit task: Plan a picnic' },
       },
     },
+    18: {
+      title: 'Revision: A visit to Grandmother',
+      emoji: '🎉',
+      pageStart: 64, pageEnd: 67,
+      periods: {
+        1: { page: 64, skill: 'Revision: Listening & Reading' },
+        2: { page: 65, skill: 'Revision: Comprehension & Correction contest' },
+        3: { page: 66, skill: 'Revision: Vocabulary & Role-play' },
+        4: { page: 67, skill: 'Revision: Crossword & End-of-year party' },
+      },
+    },
   },
   8: {
     1: {
