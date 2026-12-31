@@ -894,10 +894,20 @@ export const PALBOOK_META = {
     10: {
       title: 'Back home in Palestine',
       emoji: '🏡',
-      pageStart: 89, pageEnd: 97,
+      pageStart: 28, pageEnd: 39,
       periods: {
-        5: { skill: 'Reading comprehension' },
-        7: { skill: 'Vocabulary — word families' },
+        1: { page: 28, skill: 'Vocabulary & Listening' },
+        2: { page: 29, skill: 'Vocabulary & Reading' },
+        3: { page: 30, skill: 'Grammar: in & with to describe people' },
+        4: { page: 31, skill: 'Vocabulary & Listening' },
+        5: { page: 32, skill: 'Reading' },
+        6: { page: 33, skill: 'Reading & Speaking' },
+        7: { page: 34, skill: 'Vocabulary: -ist, -er & -ing' },
+        8: { page: 35, skill: 'Grammar: relative clauses with who, which & that' },
+        9: { page: 36, skill: 'Speaking & Writing: who, which & that' },
+        10: { page: 37, skill: 'Listening & Pronunciation' },
+        11: { page: 38, skill: 'Dictation & pronouns: one & ones' },
+        12: { page: 39, skill: 'Unit task: describing a ‘photo’ of friends' },
       },
     },
     11: {
