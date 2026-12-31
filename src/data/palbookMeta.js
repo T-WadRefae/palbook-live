@@ -856,8 +856,21 @@ export const PALBOOK_META = {
     8: {
       title: 'Different people, different clothes',
       emoji: '🧥',
-      pageStart: 69, pageEnd: 78,
-      periods: {},
+      pageStart: 4, pageEnd: 15,
+      periods: {
+        1: { page: 4, skill: 'Vocabulary & Listening' },
+        2: { page: 5, skill: 'Vocabulary & Reading' },
+        3: { page: 6, skill: 'Grammar: comparatives & as … as' },
+        4: { page: 7, skill: 'Vocabulary & Listening' },
+        5: { page: 8, skill: 'Reading' },
+        6: { page: 9, skill: 'Reading & Speaking' },
+        7: { page: 10, skill: 'Grammar: adjective order & adverbs' },
+        8: { page: 11, skill: 'Grammar: comparing with adverbs' },
+        9: { page: 12, skill: 'Grammar: as … as & superlative adverbs' },
+        10: { page: 13, skill: 'Listening & Pronunciation' },
+        11: { page: 14, skill: 'Listening & Writing notes' },
+        12: { page: 15, skill: 'Unit task: a public announcement' },
+      },
     },
     9: {
       title: 'The world of food',
