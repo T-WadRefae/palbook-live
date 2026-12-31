@@ -913,8 +913,21 @@ export const PALBOOK_META = {
     11: {
       title: 'A Palestinian wedding',
       emoji: '💍',
-      pageStart: 98, pageEnd: 106,
-      periods: {},
+      pageStart: 40, pageEnd: 51,
+      periods: {
+        1: { page: 40, skill: 'Vocabulary & Listening' },
+        2: { page: 41, skill: 'Vocabulary & Reading' },
+        3: { page: 42, skill: 'Grammar: would like, I’d love & I’d prefer' },
+        4: { page: 43, skill: 'Vocabulary & Listening' },
+        5: { page: 44, skill: 'Reading' },
+        6: { page: 45, skill: 'Reading & Speaking' },
+        7: { page: 46, skill: 'Vocabulary: plurals' },
+        8: { page: 47, skill: 'Grammar: to & in order to' },
+        9: { page: 48, skill: 'Speaking: planning a trip with to & in order to' },
+        10: { page: 49, skill: 'Listening & Pronunciation' },
+        11: { page: 50, skill: 'Dictation, commas & apostrophes' },
+        12: { page: 51, skill: 'Unit task: planning a wedding' },
+      },
     },
     12: {
       title: 'Finding out about names',
