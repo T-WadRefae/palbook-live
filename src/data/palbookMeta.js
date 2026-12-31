@@ -378,9 +378,18 @@ export const PALBOOK_META = {
     },
     10: {
       title: 'A visit to the Dead Sea',
-      emoji: '🏜️',
+      emoji: '🌊',
       pageStart: 4, pageEnd: 11,
-      periods: {},
+      periods: {
+        1: { page: 4, skill: 'Vocabulary & Listening' },
+        2: { page: 5, skill: 'Reading' },
+        3: { page: 6, skill: 'Reading comprehension' },
+        4: { page: 7, skill: 'Speaking' },
+        5: { page: 8, skill: 'Writing' },
+        6: { page: 9, skill: 'Listening & Song' },
+        7: { page: 10, skill: 'Writing' },
+        8: { page: 11, skill: 'Spelling & Project' },
+      },
     },
     11: {
       title: 'Exciting things to do',
