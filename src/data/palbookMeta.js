@@ -659,7 +659,16 @@ export const PALBOOK_META = {
       title: 'Table manners',
       emoji: '🍽️',
       pageStart: 28, pageEnd: 35,
-      periods: {},
+      periods: {
+        1: { page: 28, skill: 'Vocabulary & Listening' },
+        2: { page: 29, skill: 'Vocabulary & Reading' },
+        3: { page: 30, skill: 'Vocabulary & Reading' },
+        4: { page: 31, skill: 'Vocabulary & Poem' },
+        5: { page: 32, skill: 'Functions: Offering food' },
+        6: { page: 33, skill: 'Listening & Speaking: In a restaurant' },
+        7: { page: 34, skill: 'Dictionary & Writing: however' },
+        8: { page: 35, skill: 'Spelling & Unit task' },
+      },
     },
     15: {
       title: 'Embroidery',
