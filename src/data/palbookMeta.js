@@ -685,7 +685,16 @@ export const PALBOOK_META = {
       title: 'Embroidery',
       emoji: '🧵',
       pageStart: 40, pageEnd: 47,
-      periods: {},
+      periods: {
+        1: { page: 40, skill: 'Vocabulary & Listening' },
+        2: { page: 41, skill: 'Vocabulary & Reading' },
+        3: { page: 42, skill: 'Vocabulary & Reading: Embroidery in Palestine' },
+        4: { page: 43, skill: 'Vocabulary, Poem & Intonation' },
+        5: { page: 44, skill: 'Grammar: going to / intend to / promise to' },
+        6: { page: 45, skill: 'Listening & Speaking: Intentions and promises' },
+        7: { page: 46, skill: 'Word families & therefore / however' },
+        8: { page: 47, skill: 'Spelling & Unit task: A letter' },
+      },
     },
     16: {
       title: 'The talking world',
