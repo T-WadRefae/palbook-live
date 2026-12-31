@@ -715,7 +715,16 @@ export const PALBOOK_META = {
       title: 'Let’s go for a picnic',
       emoji: '🧺',
       pageStart: 56, pageEnd: 63,
-      periods: {},
+      periods: {
+        1: { page: 56, skill: 'Vocabulary & Listening' },
+        2: { page: 57, skill: 'Vocabulary & Reading' },
+        3: { page: 58, skill: 'Vocabulary & Reading: Majed’s picnic place' },
+        4: { page: 59, skill: 'Vocabulary, Poem & Pronunciation' },
+        5: { page: 60, skill: 'Grammar: may / might' },
+        6: { page: 61, skill: 'Listening & Speaking: Future jobs' },
+        7: { page: 62, skill: 'Dictionary, before / after & Writing a paragraph' },
+        8: { page: 63, skill: 'Spelling & Unit task: Plan a picnic' },
+      },
     },
   },
   8: {
