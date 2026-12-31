@@ -629,7 +629,16 @@ export const PALBOOK_META = {
       title: 'Visiting a city',
       emoji: '🏙️',
       pageStart: 12, pageEnd: 19,
-      periods: {},
+      periods: {
+        1: { page: 12, skill: 'Vocabulary & Listening' },
+        2: { page: 13, skill: 'Vocabulary & Reading' },
+        3: { page: 14, skill: 'Vocabulary & Reading' },
+        4: { page: 15, skill: 'Vocabulary & Poem' },
+        5: { page: 16, skill: 'Grammar: Question tags' },
+        6: { page: 17, skill: 'Listening & Speaking' },
+        7: { page: 18, skill: 'Dictionary & Letter writing' },
+        8: { page: 19, skill: 'Spelling & Unit task' },
+      },
     },
     12: {
       title: 'The arts and crafts of Palestine',
