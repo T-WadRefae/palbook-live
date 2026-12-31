@@ -492,6 +492,17 @@ export const PALBOOK_META = {
         8: { page: 63, skill: 'Spelling & Project' },
       },
     },
+    18: {
+      title: 'Revision: The farmer and the donkey',
+      emoji: '🫏',
+      pageStart: 64, pageEnd: 67,
+      periods: {
+        1: { page: 64, skill: 'Listening & Reading' },
+        2: { page: 65, skill: 'Comprehension & Writing' },
+        3: { page: 66, skill: 'Vocabulary & Grammar' },
+        4: { page: 67, skill: 'Integrated skills' },
+      },
+    },
   },
   7: {
     1: {
