@@ -700,7 +700,16 @@ export const PALBOOK_META = {
       title: 'The talking world',
       emoji: '📡',
       pageStart: 48, pageEnd: 55,
-      periods: {},
+      periods: {
+        1: { page: 48, skill: 'Vocabulary & Listening' },
+        2: { page: 49, skill: 'Vocabulary & Reading' },
+        3: { page: 50, skill: 'Vocabulary & Reading: The talking world' },
+        4: { page: 51, skill: 'Vocabulary & Jazz chant' },
+        5: { page: 52, skill: 'Grammar: have to / don’t have to' },
+        6: { page: 53, skill: 'Listening & Speaking: Making a video call' },
+        7: { page: 54, skill: 'Dictionary & Conjunctions: although' },
+        8: { page: 55, skill: 'Spelling & Unit task: An advert' },
+      },
     },
     17: {
       title: 'Let’s go for a picnic',
