@@ -875,8 +875,21 @@ export const PALBOOK_META = {
     9: {
       title: 'The world of food',
       emoji: '🍝',
-      pageStart: 79, pageEnd: 88,
-      periods: {},
+      pageStart: 16, pageEnd: 27,
+      periods: {
+        1: { page: 16, skill: 'Vocabulary & Listening' },
+        2: { page: 17, skill: 'Vocabulary & Reading' },
+        3: { page: 18, skill: 'Grammar: some & any, much & many' },
+        4: { page: 19, skill: 'Vocabulary & Listening' },
+        5: { page: 20, skill: 'Reading' },
+        6: { page: 21, skill: 'Reading & Speaking' },
+        7: { page: 22, skill: 'Vocabulary: countable & uncountable nouns' },
+        8: { page: 23, skill: 'Grammar: a / an, the & no article' },
+        9: { page: 24, skill: 'Grammar: quantities & articles' },
+        10: { page: 25, skill: 'Poem & Listening' },
+        11: { page: 26, skill: 'Listening & Writing' },
+        12: { page: 27, skill: 'Unit task: planning a class picnic' },
+      },
     },
     10: {
       title: 'Back home in Palestine',
