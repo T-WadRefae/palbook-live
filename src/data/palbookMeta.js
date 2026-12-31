@@ -670,6 +670,17 @@ export const PALBOOK_META = {
         8: { page: 35, skill: 'Spelling & Unit task' },
       },
     },
+    14: {
+      title: 'Revision: A day in Ramallah',
+      emoji: '🎁',
+      pageStart: 36, pageEnd: 39,
+      periods: {
+        1: { page: 36, skill: 'Revision: Listening & Reading' },
+        2: { page: 37, skill: 'Revision: Reading & Grammar' },
+        3: { page: 38, skill: 'Revision: Vocabulary & Conversation' },
+        4: { page: 39, skill: 'Revision: Crossword & Project' },
+      },
+    },
     15: {
       title: 'Embroidery',
       emoji: '🧵',
