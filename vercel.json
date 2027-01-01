@@ -2,6 +2,7 @@
   "rewrites": [
     { "source": "/sitemap.xml", "destination": "/sitemap.xml" },
     { "source": "/robots.txt", "destination": "/robots.txt" },
+    { "source": "/games/english-heist", "destination": "/games/english-heist/index.html" },
     { "source": "/((?!api|assets|.*\\..*).*)", "destination": "/" }
   ],
   "headers": [

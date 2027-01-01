@@ -117,4 +117,19 @@ export const GAMES = [
     fileUrl: `${BASE}/WhichWordFirst.html`,
     static: true,
   },
+  // Served from this site (public/games/english-heist), and also opens on its
+  // own at /games/english-heist for the classroom projector.
+  {
+    id: 'game-english-heist',
+    title: 'The English Heist 🔐',
+    titleAr: 'عمليّة: افتح أبواب الإنجليزية',
+    description:
+      'A whole-class mission for the projector: five sealed rooms — listening, vocabulary, grammar, reading and a mixed final escape. Solve the locks, collect five keys and open the vault. The teacher can edit the questions, the time and the missions.',
+    thumbnail: '🔐',
+    section: 'games',
+    grades: [5, 6, 7, 8, 9],
+    fileUrl: '/games/english-heist/index.html',
+    fullAccess: true, // has its own fullscreen, print and download buttons
+    static: true,
+  },
 ];

@@ -109,8 +109,10 @@ const LessonViewer = ({ lesson, onClose }) => {
           <iframe
             src={lesson.fileUrl}
             title={title}
-            sandbox="allow-scripts allow-same-origin allow-popups allow-forms"
-            allow="autoplay; encrypted-media"
+            sandbox={`allow-scripts allow-same-origin allow-popups allow-forms${
+              lesson.fullAccess ? ' allow-modals allow-downloads' : ''
+            }`}
+            allow={`autoplay; encrypted-media${lesson.fullAccess ? '; fullscreen' : ''}`}
             className="w-full h-full border-0"
             onLoad={() => setLoading(false)}
           />
